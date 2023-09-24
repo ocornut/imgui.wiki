@@ -294,6 +294,7 @@ Help us complete this list!
 | Lib | Intermediate Graphics Library | | Meta | [github](https://github.com/facebook/igl)
 | Lib | IYFThreading | | | [github](https://github.com/manvis/IYFThreading) / [shot](https://raw.githubusercontent.com/wiki/manvis/IYFThreading/images/profiler.png)
 | App | JangaFX | JangaFX | | [homepage](https://jangafx.com/) / [video](https://twitter.com/JangaFX/status/1031357366711803910)
+| Engine | jle | @mormert | | [github](https://github.com/mormert/jle) |
 | App | karmaMapper | Karma Kusala | | [github](https://github.com/Karma-Kusala/karmaMapper) / [shot](https://raw.githubusercontent.com/Karma-Kusala/karmaMapper/master/karmaMapper-cover-GIF.gif)
 | App | Karnaugh Studio | | | [homepage](https://sevcikdaniel.github.io/karnaugh-studio/) / [shot](https://user-images.githubusercontent.com/51830734/60018216-0e892400-968b-11e9-94cf-91444d6a0d8f.png)
 | Engine | KESTD Ronin | KerboGames | | [homepage](http://www.kerbogames.com/) / [youtube](https://www.youtube.com/channel/UC6ySgw2VTP4fd0rCsO5DWIA) |
@@ -437,4 +438,3 @@ Help us complete this list!
 | Engine | XT | | | [github](https://github.com/invghost/XT) |
 | App | Yaze | @scawful | | [github](https://github.com/scawful/yaze) / [shots](https://github.com/ocornut/imgui/issues/6478#issuecomment-1693108362)
 | Misc | Zep | | | [github](https://github.com/cmaughan/zep) |
-| Engine | jle | @mormert | | [github](https://github.com/mormert/jle) |
