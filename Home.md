@@ -98,7 +98,7 @@ New to Dear ImGui? Check out the [[Getting Started guide|Getting-Started]].
 
 ### Debug Tools
 
-- See [[Debug Tools|Debug-Tools]] wiki page explaining `ShowMetricsWindow()`, `ShowDebugLogWindow()`, `ShowStackToolWindow()`, Item Picker..
+- See [[Debug Tools|Debug-Tools]] wiki page explaining `ShowMetricsWindow()`, `ShowDebugLogWindow()`, `ShowIdStackToolWindow()`, Item Picker..
 
 ### Images
 
