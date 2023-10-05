@@ -10,61 +10,61 @@ Help us complete this list!
 
 - The library is also used by many smaller personal, research or throwaway projects that are difficult to track and not listed here. 
 
-- Noted in bold teams/companies who financially contributed to Dear ImGui in the past ([Sponsors](https://github.com/ocornut/imgui/wiki/Sponsors)). A small amount of sponsors chose to not disclose their sponsorship.
+- Noted in bold and with a 💛 the teams/companies who financially contributed to Dear ImGui in the past ([Sponsors](https://github.com/ocornut/imgui/wiki/Sponsors)). A small amount of sponsors chose to not disclose their sponsorship.
 
 ----
 
 ## Games
 
-| Type | Title | By | Sponsor | Links |
+| Type | Title | By | Sp | Links |
 | ---- | ------ | ----- | ------ | ----- |
 | Game | 22 Racing Series | GOATi | | [homepage](http://www.22series.com/)
 | Game | Age of Empires II: Definitive Edition | | | [steam](https://store.steampowered.com/app/813780/Age_of_Empires_II_Definitive_Edition/)
 | Game | Age of Empires III: Definitive Edition | | | [steam](https://store.steampowered.com/app/933110/Age_of_Empires_III_Definitive_Edition)
 | Game | Agents of Mayhem | Volition | | [homepage](https://www.aomthegame.com/)
 | Game | Apex Legends | EA | | [homepage](https://www.ea.com/games/apex-legends)
-| Game | A Plague Tale: Requiem | **Asobo** | Sponsor | [homepage](https://www.focus-entmt.com/en/games/a-plague-tale-requiem)
+| Game | A Plague Tale: Requiem | **Asobo** | 💛 | [homepage](https://www.focus-entmt.com/en/games/a-plague-tale-requiem)
 | Game | American Truck Simulator | | | [steam](https://store.steampowered.com/app/270880/American_Truck_Simulator/)
 | Game | Arcane Worlds | Ranmantaru Games | | [steam](http://steamcommunity.com/app/269610) / [patch note](http://steamcommunity.com/app/269610/discussions/0/357288572127498771)
 [ Game | Art of the Rail | RocketWerkz | | [steam](https://store.steampowered.com/app/1286190/Art_of_the_Rail)
-| Game | Assassin's Creed Odyssey | **Ubisoft** | Sponsor | [blog](https://montreal.ubisoft.com/en/ubisoft-sponsors-user-interface-library-for-c-dear-imgui/)
-| Game | Assassin's Creed Origins | **Ubisoft** | Sponsor | [blog](https://montreal.ubisoft.com/en/ubisoft-sponsors-user-interface-library-for-c-dear-imgui/)
-| Game | Assassin's Creed Valhalla | **Ubisoft** | Sponsor | [blog](https://montreal.ubisoft.com/en/ubisoft-sponsors-user-interface-library-for-c-dear-imgui/)
+| Game | Assassin's Creed Odyssey | **Ubisoft** | 💛 | [blog](https://montreal.ubisoft.com/en/ubisoft-sponsors-user-interface-library-for-c-dear-imgui/)
+| Game | Assassin's Creed Origins | **Ubisoft** | 💛 | [blog](https://montreal.ubisoft.com/en/ubisoft-sponsors-user-interface-library-for-c-dear-imgui/)
+| Game | Assassin's Creed Valhalla | **Ubisoft** | 💛 | [blog](https://montreal.ubisoft.com/en/ubisoft-sponsors-user-interface-library-for-c-dear-imgui/)
 | Game | Astro Bot Rescue Mission | Sony/SIE | | [homepage](https://www.playstation.com/en-us/games/astro-bot-rescue-mission-ps4/) / [shot](https://user-images.githubusercontent.com/8225057/56029150-0f601a00-5d1a-11e9-9615-f4fd04a1d734.JPG)
-| Game | Avoyd | **Enkisoftware** | Sponsor | [homepage](https://www.enkisoftware.com) / [shot](https://github.com/ocornut/imgui/issues/707#issuecomment-226993714)
+| Game | Avoyd | **Enkisoftware** | 💛 | [homepage](https://www.enkisoftware.com) / [shot](https://github.com/ocornut/imgui/issues/707#issuecomment-226993714)
 | Game | AV-Racer | | | [steam](https://store.steampowered.com/app/1978850/AVRacer/)
 | Game | Azure Striker Gunvolt | INTI Creates | | [homepage](http://gunvolt.com/en/) / [shot](https://user-images.githubusercontent.com/8225057/225102441-f0b1a97b-4acd-484b-bdf4-8749685bd389.png), [shot](https://user-images.githubusercontent.com/8225057/225102569-9399ef4d-00ec-4a5f-b6d5-b3b0fb55cb8d.png)
 | Game | Barbearian | Gimblll | | [homepage](http://www.gimblll.com/barbearian/) / [shot](https://user-images.githubusercontent.com/8225057/45208439-deeb6580-b28a-11e8-8e65-bcc93254e515.png)
-| Game | BeamNG.drive | **BeamNG** | Sponsor | [homepage](https://www.beamng.com) / [steam](https://store.steampowered.com/app/284160/BeamNGdrive/)
+| Game | BeamNG.drive | **BeamNG** | 💛 | [homepage](https://www.beamng.com) / [steam](https://store.steampowered.com/app/284160/BeamNGdrive/)
 | Game | Below | Capybara Games | | [homepage](http://www.whatliesbelow.com) / [shots](https://github.com/ocornut/imgui/issues/973#issuecomment-301079827)
-| Game | Beyond Good and Evil 2 | **Ubisoft** | Sponsor | [blog](https://montreal.ubisoft.com/en/ubisoft-sponsors-user-interface-library-for-c-dear-imgui/)
+| Game | Beyond Good and Evil 2 | **Ubisoft** | 💛 | [blog](https://montreal.ubisoft.com/en/ubisoft-sponsors-user-interface-library-for-c-dear-imgui/)
 | Game | Blightmare | | | [steam](https://store.steampowered.com/app/859160/Blightmare/) / [blog](https://blightmare.com/2020/08/18/immediate-mode-user-interface/)
 | Game | Blood & Truth | SCEE Studio London | | [homepage](https://www.playstation.com/en-us/games/blood-and-truth-ps4/) / [credits](https://www.mobygames.com/game/playstation-4/blood-truth/credits)
 | Game | Boundless | Wonderstruck Games | | [homepage](http://playboundless.com) / [shots 1](https://github.com/ocornut/imgui/issues/539#issuecomment-234486231) [2](https://github.com/ocornut/imgui/issues/973#issuecomment-276030982)
-| Game | Brigador | **Stellar Jockeys** | Sponsor | [steam](http://store.steampowered.com/app/274500/Brigador_UpArmored_Edition)
-| Game | Brigador Killers | **Stellar Jockeys** | Sponsor | [steam](https://store.steampowered.com/app/903930/Brigador_Killers/) / [shots](https://store.steampowered.com/news/app/903930/view/3712700495650530761)
+| Game | Brigador | **Stellar Jockeys** | 💛 | [steam](http://store.steampowered.com/app/274500/Brigador_UpArmored_Edition)
+| Game | Brigador Killers | **Stellar Jockeys** | 💛 | [steam](https://store.steampowered.com/app/903930/Brigador_Killers/) / [shots](https://store.steampowered.com/news/app/903930/view/3712700495650530761)
 | Game | Burning Knight | Rexcellent Games | | [steam](https://store.steampowered.com/app/851150/Burning_Knight/)
 | Game | Call of Duty Black Ops Cold War | Treyarch | | [tech talk](https://research.activision.com/publications/2021/10/shadows-of-cold-war--a-scalable-approach-to-shadowing) / [shots](https://github.com/ocornut/imgui/issues/4451#issuecomment-1025179064)
 | Game | Chrono-Drive | | | [video](https://www.youtube.com/watch?v=gFbh4wxZ6DE&feature=youtu.be&t=2m3s) |
-| Game | Clash of Clans | **Supercell** | Sponsor | [homepage](https://supercell.com/en/games/clashofclans/) / [shot](https://user-images.githubusercontent.com/8225057/81696947-e3572100-9464-11ea-8f96-d88db7379420.PNG)
+| Game | Clash of Clans | **Supercell** | 💛 | [homepage](https://supercell.com/en/games/clashofclans/) / [shot](https://user-images.githubusercontent.com/8225057/81696947-e3572100-9464-11ea-8f96-d88db7379420.PNG)
 | Game | Clockwork Aquario | Westone, United Games Entertainment | | [homepage](https://www.iningames.com/games/clockwork-aquario)
-| Game | Control | **Remedy Entertainment** | Sponsor | [homepage](https://www.remedygames.com)
+| Game | Control | **Remedy Entertainment** | 💛 | [homepage](https://www.remedygames.com)
 | Game | Counter-Strike 2 | Valve Software | | [shot](https://user-images.githubusercontent.com/8225057/226986982-6b7a8924-ebfb-4b0a-9dbd-26a4cb6308ef.JPG)
-| Game | Crayta | **Unit 2 Games** | Sponsor | [web](https://crayta.com/) / [video](https://www.youtube.com/watch?v=yWArxAPI8Jg)
+| Game | Crayta | **Unit 2 Games** | 💛 | [web](https://crayta.com/) / [video](https://www.youtube.com/watch?v=yWArxAPI8Jg)
 | Game | Crossout | Targem Games | | [web](https://crossout.net) / [shot](https://user-images.githubusercontent.com/8225057/51042368-65f37600-15bc-11e9-99cf-36e9f9822610.jpg)
 | Game | Cyberpunk 2077 | CD Projekt Red | | [homepage](https://www.cyberpunk.net/)
 | Game | DCS World | Eagle Dynamics | | [homepage](https://www.digitalcombatsimulator.com/)
 | Game | Deathloop | **Arkane Studios** | | [homepage](https://bethesda.net/fr/game/deathloop)
 | Game | Deformers | Ready at Dawn | | [homepage](https://www.deformers.com/)
 | Game | Devil Daggers | Sorath | | [homepage](http://devildaggers.com/) / [steam](https://store.steampowered.com/app/422970/Devil_Daggers/)
-| Game | Diablo IV | **Blizzard** | Sponsor | [homepage](https://diablo4.blizzard.com) / [shot](https://github.com/ocornut/imgui/assets/8225057/bb89c8bb-9244-438c-928f-659a92a18176)
-| Game | Dishonored 2 | **Arkane Studios** | | [homepage](https://bethesda.net/fr/game/dishonored)
-| Game | Dishonored: Death of the Outsider | **Arkane Studios** | | [homepage](https://bethesda.net/fr/game/dishonored)
+| Game | Diablo IV | **Blizzard** | 💛 | [homepage](https://diablo4.blizzard.com) / [shot](https://github.com/ocornut/imgui/assets/8225057/bb89c8bb-9244-438c-928f-659a92a18176)
+| Game | Dishonored 2 | **Arkane Studios** | 💛 | [homepage](https://bethesda.net/fr/game/dishonored)
+| Game | Dishonored: Death of the Outsider | **Arkane Studios** | 💛 | [homepage](https://bethesda.net/fr/game/dishonored)
 | Game | Doom Eternal | id Software | | [shot](https://user-images.githubusercontent.com/8225057/77301209-93bf6900-6cef-11ea-9e89-9b4334ef6f53.jpg) / [credits](https://www.mobygames.com/game/windows/doom-eternal/credits)
 | Game | Don't Starve Together | Klei || [steam](https://store.steampowered.com/app/322330/Dont_Starve_Together/)
 | Game | Door Kickers 2 | KillHouse | | [video](https://twitter.com/inthekillhouse/status/1243610799979089921)
-| Game | Dreams | **Media Molecule** | Sponsor | [homepage](http://dreams.mediamolecule.com) / [shot](https://github.com/ocornut/imgui/assets/8225057/e9629b4c-33c9-4bcd-bec1-4c7fc9faba8b) |
-| Game | Druidstone: The Secret of the Menhir Forest | **Ctrl Alt Ninja** | Sponsor | [credits](https://www.mobygames.com/game/windows/druidstone-the-secret-of-the-menhir-forest/credits)
+| Game | Dreams | **Media Molecule** | 💛 | [homepage](http://dreams.mediamolecule.com) / [shot](https://github.com/ocornut/imgui/assets/8225057/e9629b4c-33c9-4bcd-bec1-4c7fc9faba8b) |
+| Game | Druidstone: The Secret of the Menhir Forest | **Ctrl Alt Ninja** | 💛 | [credits](https://www.mobygames.com/game/windows/druidstone-the-secret-of-the-menhir-forest/credits)
 | Game | Dual Universe | Novaquark | | [homepage](https://www.dualthegame.com) / [video](https://www.youtube.com/watch?v=WTvT4BAg7RI) |
 | Game | Dungeons of Everchange | Dark Gnosis | | [homepage](http://www.darkgnosis.com/game/dungeons-of-everchange/) / [shots](https://github.com/ocornut/imgui/issues/1607#issuecomment-387039874) |
 | Game | Earthblade | Extremely OK Games | | [shot](https://user-images.githubusercontent.com/8225057/179963524-c42cbee7-7b95-4882-9fe3-def07de0b8e4.jpg)
@@ -82,8 +82,8 @@ Help us complete this list!
 | Game | Final Fantasy X/X-2 HD Remaster | SquareEnix | | [ref](https://finalfantasyxhd.square-enix-games.com/de-de/license/)
 | Game | Fishdom | Playrix | | [video](https://www.youtube.com/watch?v=siGNaiytfRo&t=77s)
 | Game | Fisherboy | | | [shot](https://github.com/ocornut/imgui/issues/973#issuecomment-315665148) |
-| Game | Flight Simulator | **Asobo** | Sponsor | [homepage](https://www.flightsimulator.com/) / [video](https://youtu.be/10P21oFOxAU?t=481)
-| Game | For Honor | **Ubisoft** | Sponsor | [blog](https://montreal.ubisoft.com/en/ubisoft-sponsors-user-interface-library-for-c-dear-imgui/)
+| Game | Flight Simulator | **Asobo** | 💛 | [homepage](https://www.flightsimulator.com/) / [video](https://youtu.be/10P21oFOxAU?t=481)
+| Game | For Honor | **Ubisoft** | 💛 | [blog](https://montreal.ubisoft.com/en/ubisoft-sponsors-user-interface-library-for-c-dear-imgui/)
 | Game | Fugl | Team Fugl | | [steam](https://store.steampowered.com/app/643810/Fugl/) / [homepage](http://fuglgame.com) |
 | Game | Future Unfolding | Spaces of Play | | [credits](https://www.mobygames.com/game/playstation-4/future-unfolding/credits)
 | Game | GOATi Traffic Simulation | GOATi | | [video](https://www.youtube.com/watch?v=A0ZdyzekVBo)
@@ -99,7 +99,7 @@ Help us complete this list!
 | Game | Hexterminate | | | [homepage](https://www.pedro-nunes.net/hexterminate/)
 | Game | Hogs of War Lardcore | Urbanscan | | [homepage](https://www.hogsofwar.org/lardcore) / [video](https://www.youtube.com/watch?v=WPbHhDVaT74&t=126s)
 | Game | Homescapes | Playrix | | [video](https://www.youtube.com/watch?v=siGNaiytfRo&t=77s)
-| Game | Hyper Scape | **Ubisoft** | Sponsor | [blog](https://montreal.ubisoft.com/en/ubisoft-sponsors-user-interface-library-for-c-dear-imgui/) / [video](https://www.youtube.com/watch?v=Q9gBfhZWQ6E)
+| Game | Hyper Scape | **Ubisoft** | 💛 | [blog](https://montreal.ubisoft.com/en/ubisoft-sponsors-user-interface-library-for-c-dear-imgui/) / [video](https://www.youtube.com/watch?v=Q9gBfhZWQ6E)
 | Game | Indivisible | Lab Zero Games | | [homepage](http://www.indivisiblegame.com/)
 | Game | Into the Breach | Subset Games | | [homepage](https://subsetgames.com/itb.html)
 | Game | iRacing | iRacing.com<br>Motorsport Simulations | | [blog](https://www.iracing.com/road-new-damage/)
@@ -113,7 +113,7 @@ Help us complete this list!
 | Game | Marvel's Spider-Man | Insomniac Games | | [homepage](https://insomniac.games/game/spider-man-ps4/) / [shot](https://user-images.githubusercontent.com/8225057/72074984-2a84a800-32f3-11ea-9380-e43dc599a356.jpg)
 | Game | Marvel's Spider-Man: Miles Morales | Insomniac Games | | [homepage](https://www.playstation.com/fr-fr/games/marvels-spider-man-miles-morales/)
 | Game | Minecraft Bedrock | Mojang, Xbox Game Studios | | [homepage](http://www.minecraft.net) / [video](https://www.youtube.com/watch?v=Hi9Uv1EYFmQ)
-| Game | Monaco II | **Pocketwatch Games** | Sponsor | [homepage](https://www.monacotwo.com)
+| Game | Monaco II | **Pocketwatch Games** | 💛 | [homepage](https://www.monacotwo.com)
 | Game | Monster Boy & The Cursed Kingdom | Game Atelier | | [homepage](http://www.monsterboy.com)
 | Game | Moonman/MoonQuest | @eigenbom | | [kickstarter](https://www.kickstarter.com/projects/eigenbom/moonman) / [blog](http://discuss.moonman.io/t/june-12-2016/1478)
 | Game | Mount & Blade II Bannerlord | TaleWorlds | | [blog](https://www.taleworlds.com/en/Games/Bannerlord/Blog/25) / [shot](https://user-images.githubusercontent.com/8225057/30460822-b4e9cadc-99b9-11e7-97fd-377a615b1e4e.jpg)
@@ -123,14 +123,14 @@ Help us complete this list!
 | Game | Onrush | Codemasters | | [homepage](http://www.codemasters.com/game/onrush/) / [video](https://www.youtube.com/watch?v=rC9wmXDzAX0&feature=youtu.be&t=18m42s)
 | Game | Openblack | | | [github](https://github.com/openblack/openblack) / [shot](https://user-images.githubusercontent.com/1013356/67159752-54a87880-f349-11e9-9df5-628594b3a745.gif)
 | Game | Overgrowth | Wolfire Games | | [homepage](http://www.wolfire.com/overgrowth) / [shots](https://github.com/ocornut/imgui/issues/973#issuecomment-277081512)
-| Game | Overwatch 2 | **Blizzard** | Sponsor | [blog](https://playoverwatch.com/en-us/news/23674944/) / [shot](https://user-images.githubusercontent.com/8225057/121402149-d784a980-c959-11eb-8617-b3e41c60c8c5.jpg)
+| Game | Overwatch 2 | **Blizzard** | 💛 | [blog](https://playoverwatch.com/en-us/news/23674944/) / [shot](https://user-images.githubusercontent.com/8225057/121402149-d784a980-c959-11eb-8617-b3e41c60c8c5.jpg)
 | Game | Oxygen Not Included | Klei || [steam](https://store.steampowered.com/app/457140/Oxygen_Not_Included)
 | Game | Particubes | | | [homepage](https://particubes.com/) / [shots](https://github.com/ocornut/imgui/issues/3075#issuecomment-604307758)
-| Game | Path of Exile Legion | Grinding Gear Games | **Sponsor** | [homepage](https://www.pathofexile.com/legion) / [video](https://github.com/ocornut/imgui/issues/2529#issuecomment-494933892)
+| Game | Path of Exile Legion | Grinding Gear Games | 💛 | [homepage](https://www.pathofexile.com/legion) / [video](https://github.com/ocornut/imgui/issues/2529#issuecomment-494933892)
 | Game | Portal with RTX | Lightspeed Studios / NVIDIA | | [homepage](https://www.nvidia.com/en-us/geforce/campaigns/play-portal-with-rtx/) / [screenshot](https://user-images.githubusercontent.com/278957/206586315-2f8a8f80-b468-4236-a510-453e6a63d77d.png)
 | Game | Pikmin 4 | Nintendo | | [homepage](https://www.nintendo.com/store/products/pikmin-4-switch/)
 | Game | Pioneer Space Sim | | | [homepage](https://pioneerspacesim.net/) / [github](https://github.com/pioneerspacesim/pioneer)
-| Game | Pirate Power | **Godzilab** | Sponsor | [app store](https://itunes.apple.com/us/app/pirate-power/id605057245) / [android](https://play.google.com/store/apps/details?id=com.godzilab.happypirate&hl=en)
+| Game | Pirate Power | **Godzilab** | 💛 | [app store](https://itunes.apple.com/us/app/pirate-power/id605057245) / [android](https://play.google.com/store/apps/details?id=com.godzilab.happypirate&hl=en)
 | Game | Planet Coaster: Console Edition | Frontier | | [homepage](https://console.planetcoaster.com)
 | Game | Planet Zoo | Frontier | | [homepage](https://www.planetzoogame.com/)
 | Game | Pokémon Legends: Arceus | Game Freak | | [homepage](https://legends.pokemon.com/en-us/)
@@ -144,7 +144,7 @@ Help us complete this list!
 | Game | Receiver 2 | Wolfire Games | | [homepage](https://store.steampowered.com/app/1129310/Receiver_2/) / [shots](https://github.com/ocornut/imgui/issues/3075#issuecomment-675511275)
 | Game | Re:creation | @eliasdaler | | [blog](https://eliasdaler.github.io/) |
 | Game | Red Dead Redemption 2 | Rockstar Games | | [homepage](https://www.rockstargames.com/reddeadredemption2) / [credits](https://github.com/ocornut/imgui/issues/2847#issuecomment-568252670)
-| Game | Return to Monkey Island | **Terrible Toybox** | Sponsor | [homepage](https://returntomonkeyisland.com)
+| Game | Return to Monkey Island | **Terrible Toybox** | 💛 | [homepage](https://returntomonkeyisland.com)
 | Game | Returnal | Housemarque | | | [steam](https://store.steampowered.com/app/1649240/Returnal/)
 | Game | Rise of the Tomb Raider | Feral Interactive | | [video](https://www.youtube.com/watch?v=ptakmFGcIRU&feature=youtu.be&t=638)
 | Game | Rise of the Triad: Ludicrious Edition | | | [steam](https://store.steampowered.com/app/1421490/Rise_of_the_Triad_Ludicrous_Edition/) / [shot](https://github.com/ocornut/imgui/issues/6478#issuecomment-1668606409)
@@ -167,42 +167,42 @@ Help us complete this list!
 | Game | Super Crush KO | Vertex Pop | | [homepage](http://www.vertexpop.com/supercrushko/)
 | Game | Swords of Calengal | United Lines Studio | | [homepage](https://www.unitedlinesstudio.com/)
 | Game | Teamfight Tactics | Riot Games | | [blog](https://www.upcomer.com/the-three-innovators-how-the-tft-live-balance-team-built-patch-11-24/) / [shot](https://user-images.githubusercontent.com/2294209/145396948-c7ee3944-2925-4d2e-b83c-c5cd69fce621.png)
-| Game | Tearaway | **Media Molecule** | Sponsor | [homepage](http://tearaway.mediamolecule.com/)
-| Game | Tearaway Unfolded | **Media Molecule** | Sponsor | [homepage](http://tearaway.mediamolecule.com/) / [shots](https://github.com/ocornut/imgui/issues/539#issuecomment-193710713)
+| Game | Tearaway | **Media Molecule** | 💛 | [homepage](http://tearaway.mediamolecule.com/)
+| Game | Tearaway Unfolded | **Media Molecule** | 💛 | [homepage](http://tearaway.mediamolecule.com/) / [shots](https://github.com/ocornut/imgui/issues/539#issuecomment-193710713)
 | Game | Teardown | Tuxedo Labs | | [homepage](http://teardowngame.com) / [shot](https://user-images.githubusercontent.com/8225057/79001463-d3d77600-7b4e-11ea-9d7c-7469157f5feb.jpg)
 | Game | Territory Control 2 | | | [steam](https://store.steampowered.com/app/690290/Territory_Control_2/)
 | Game | The Big Catch | Filet Group | | [shots](https://github.com/ocornut/imgui/issues/5243#issuecomment-1258825665)
 | Game | The Riftbreaker: Prologue | EXOR Studios | | [steam](https://store.steampowered.com/app/1293860/The_Riftbreaker_Prologue/)
 | Game | The Sinking City | Frogwares | | [steam](https://store.steampowered.com/app/750130/The_Sinking_City/)
 | Game | The Surge 2 | Deck 13 | | [web](http://thesurge-game.com) / [video](https://www.youtube.com/watch?v=WjPiJn9dkxs)
-| Game | Tom Clancy's Ghost Recon Breakpoint | **Ubisoft** | Sponsor | [homepage](https://ghost-recon.ubisoft.com/game/en-us/breakpoint)
-| Game | Tom Clancy's Rainbow Six Siege | **Ubisoft** | Sponsor | [blog](https://montreal.ubisoft.com/en/ubisoft-sponsors-user-interface-library-for-c-dear-imgui/) / [shots](https://github.com/ocornut/imgui/issues/2847#issuecomment-567692465)
-| Game | TT Isle of Man: Ride of the Edge | **Kylotonn** | Sponsor | [shots](https://github.com/ocornut/imgui/issues/1269#issuecomment-322049726)
+| Game | Tom Clancy's Ghost Recon Breakpoint | **Ubisoft** | 💛 | [homepage](https://ghost-recon.ubisoft.com/game/en-us/breakpoint)
+| Game | Tom Clancy's Rainbow Six Siege | **Ubisoft** | 💛 | [blog](https://montreal.ubisoft.com/en/ubisoft-sponsors-user-interface-library-for-c-dear-imgui/) / [shots](https://github.com/ocornut/imgui/issues/2847#issuecomment-567692465)
+| Game | TT Isle of Man: Ride of the Edge | **Kylotonn** | 💛 | [shots](https://github.com/ocornut/imgui/issues/1269#issuecomment-322049726)
 | Game | Unravel Two | Coldwood Interactive | | [shot](https://user-images.githubusercontent.com/8225057/41195062-e06fcb4e-6c26-11e8-9ef3-0a00c9541029.jpg)
-| Game | V-Rally 4 | **Kylotonn** | Sponsor | 
+| Game | V-Rally 4 | **Kylotonn** | 💛 | 
 | Game | VRMONLINE-NX | | | [homepage](https://vrmcloud.net/nx/beta) 
-| Game | Watch Dogs: Legion | **Ubisoft** | Sponsor | [homepage](https://www.ubisoft.com/en-gb/game/watch-dogs/legion) / [credits](https://www.mobygames.com/game/windows/watch-dogs-legion/credits)
-| Game | Warcraft III: Reforged | **Blizzard** | Sponsor | [homepage](https://playwarcraft3.com)
+| Game | Watch Dogs: Legion | **Ubisoft** | 💛 | [homepage](https://www.ubisoft.com/en-gb/game/watch-dogs/legion) / [credits](https://www.mobygames.com/game/windows/watch-dogs-legion/credits)
+| Game | Warcraft III: Reforged | **Blizzard** | 💛 | [homepage](https://playwarcraft3.com)
 | Game | Warfork | | | [steam](https://store.steampowered.com/app/671610/Warfork/)
 | Game | Warhammer: Chaosbane | Eko Software | | [steam](https://store.steampowered.com/app/774241/Warhammer_Chaosbane/) / [shots](https://github.com/ocornut/imgui/issues/2847#issuecomment-560856396)
-| Game | Windjammers 2 | **Dotemu** | Sponsor | [homepage](http://www.dotemu.com/game/windjammers-2/)
-| Game | WiLD | **Wild Sheep Studio** | Sponsor | [homepage](http://www.wildsheepstudio.com) / [shots](https://github.com/ocornut/imgui/issues/539#issuecomment-193720307) |
-| Game | Wonder Boy: The Dragon's Trap | **Lizardcube** | Sponsor | [homepage](http://www.TheDragonsTrap.com) / [shot](https://github.com/ocornut/imgui/issues/772#issuecomment-262975159) |
+| Game | Windjammers 2 | **Dotemu** | 💛 | [homepage](http://www.dotemu.com/game/windjammers-2/)
+| Game | WiLD | **Wild Sheep Studio** | 💛 | [homepage](http://www.wildsheepstudio.com) / [shots](https://github.com/ocornut/imgui/issues/539#issuecomment-193720307) |
+| Game | Wonder Boy: The Dragon's Trap | **Lizardcube** | 💛 | [homepage](http://www.TheDragonsTrap.com) / [shot](https://github.com/ocornut/imgui/issues/772#issuecomment-262975159) |
 | Game | World Racing 2 - Champion Edition | | | [steam](https://store.steampowered.com/app/1301010/World_Racing_2__Champion_Edition/)
 | Game | World of Tanks Blitz | Wargaming | | [homepage](https://wotblitz.com/)
-| Game | World of Warcraft | **Blizzard** | Sponsor | [blog](https://worldofwarcraft.com/en-us/news/23507730/engineers-workshop-developing-for-mobile-and-pc)
+| Game | World of Warcraft | **Blizzard** | 💛 | [blog](https://worldofwarcraft.com/en-us/news/23507730/engineers-workshop-developing-for-mobile-and-pc)
 | Game | World of Warships | Wargaming | | [homepage](https://worldofwarships.eu/)
-| Game | WRC 7 | **Kylotonn** | Sponsor | |
-| Game | WRC 8 | **Kylotonn** | Sponsor | |
-| Game | WRC 9 | **Kylotonn** | Sponsor | |
-| Game | WRC 10 FIA World Rally Championship | **Kylotonn** | Sponsor | |
+| Game | WRC 7 | **Kylotonn** | 💛 | |
+| Game | WRC 8 | **Kylotonn** | 💛 | |
+| Game | WRC 9 | **Kylotonn** | 💛 | |
+| Game | WRC 10 FIA World Rally Championship | **Kylotonn** | 💛 | |
 | Game | Yo-Kai Watch 4 | Level-5 | | [shot](https://user-images.githubusercontent.com/8225057/97118313-a24c8380-1709-11eb-812d-c0bff0a3bc17.png)
-| Game | Zombie Tsunami | **Mobigame** | Sponsor | [appstore](https://itunes.apple.com/us/app/zombie-tsunami/id529652920?mt=8)
+| Game | Zombie Tsunami | **Mobigame** | 💛 | [appstore](https://itunes.apple.com/us/app/zombie-tsunami/id529652920?mt=8)
 | Game | Ma'am Popcorn | | | [homepage](https://www.jsr-productions.com/maam-popcorn.html) / [play](https://www.jsr-productions.com/maamPopcorn/index.html) / [video](https://www.youtube.com/watch?v=eoGgYbHBJa0) |
 
 ## Applications, Engines and others
 
-| Type | Title | By | Sponsor | Links |
+| Type | Title | By | Sp | Links |
 | ---- | ------ | ----- | ----- | ----- |
 | App | 6SigmaRoom | | | [homepage](https://www.futurefacilities.com/products/6sigmaroom/)
 | App | 3d Object Scatter | | | [homepage](https://cubebrush.co/3dobjectscatter?product_id=jyheqw)
@@ -231,7 +231,7 @@ Help us complete this list!
 | App | Cisco Modelling Labs | Cisco | |
 | App | Clavicula | | | [homepage](https://clavicula.link/)
 | App | clownmdemu-frontend | @clownacy | | [github](https://github.com/clownacy/clownmdemu-frontend) / [shot](https://raw.githubusercontent.com/Clownacy/clownmdemu-frontend/712b4744f78ec0ebd903feed49cdca509531e1bb/screenshot-debug.png)
-| App | CortexRecognition | **Recognition Robotics** | Sponsor | [homepage](http://www.recognitionrobotics.com) / [shots](https://github.com/ocornut/imgui/issues/123#issuecomment-114941904) / [photos](https://github.com/ocornut/imgui/issues/973#issuecomment-303784406)
+| App | CortexRecognition | **Recognition Robotics** | 💛 | [homepage](http://www.recognitionrobotics.com) / [shots](https://github.com/ocornut/imgui/issues/123#issuecomment-114941904) / [photos](https://github.com/ocornut/imgui/issues/973#issuecomment-303784406)
 | App | CodeNect | @flamendless | | [homepage](https://flamendless.itch.io/codenect) / [github](https://github.com/flamendless/CodeNect-VPS)
 | App | Codeperfect 95 | | | [homepage](https://codeperfect95.com/) / [shot](https://user-images.githubusercontent.com/8225057/121209006-c9139080-c87a-11eb-9f33-63bebdfc86a9.png)
 | App | ContExt | | | [github](https://github.com/RafaelCasamaximo/contExt)
@@ -253,9 +253,9 @@ Help us complete this list!
 | Engine | Enjon | | | [shot](https://user-images.githubusercontent.com/7358367/39782964-3dc7eb6c-52d9-11e8-8029-723ea5fa5546.png) / [video](https://www.youtube.com/watch?v=fHUdVhmsi6s&t=855s)
 | Tech | Euclideon Vault | Euclideon | | [homepage](https://www.euclideon.com/vaultinfo/) / [shot](https://user-images.githubusercontent.com/8225057/53256670-b6381a80-36c8-11e9-9c3e-f0a73af84e0d.JPG)
 | Engine | EtherealEngine | | | [github](https://github.com/volcoma/EtherealEngine) / [shot](https://github.com/ocornut/imgui/issues/973#issuecomment-276082731)
-| Misc | Falcor | **Nvidia** | Sponsor | [github](https://github.com/NVIDIAGameWorks/Falcor)
+| Misc | Falcor | **NVIDIA** | 💛 | [github](https://github.com/NVIDIAGameWorks/Falcor)
 | App | F.E.I.S.: Jubeat chart editor | @Stepland | | [github](https://github.com/Stepland/F.E.I.S.)
-| Engine | Filament | **Google** | Sponsor | [github](https://github.com/google/filament)
+| Engine | Filament | **Google** | 💛 | [github](https://github.com/google/filament)
 | Engine | FishEngine | @yushroom | | [github](https://github.com/yushroom/FishEngine) / [shot](https://github.com/ocornut/imgui/issues/973#issuecomment-282622054)
 | App | FlexBV | pldaniels | | [homepage](https://pldaniels.com/flexbv/)
 | App | Flipper Zero Animation Manager | @Ooggle | | [github](https://github.com/Ooggle/FlipperAnimationManager) |
@@ -271,13 +271,13 @@ Help us complete this list!
 | App | GlslOptimizerV2 | @Aiekick | | [github](https://github.com/aiekick/GlslOptimizerV2)
 | App | GL-Z | | | [homepage](https://www.geeks3d.com/glz/)
 | App | GNOMIC | C.Potena B.Della Corte | | [bitbucket](https://bitbucket.org/gnomicSolver/gnomic/src/master/)
-| App | Goxel | | Sponsor | [homepage](https://guillaumechereau.github.io/goxel)
+| App | Goxel | | 💛 | [homepage](https://guillaumechereau.github.io/goxel)
 | App | gputop | @rib | | [github](https://github.com/rib/gputop/) / [web demo](http://www.gputop.com/)
 | App | gpuvis | Valve Software | | [github](https://github.com/mikesart/gpuvis) / [shot](https://github.com/ocornut/imgui/issues/1269#issuecomment-325657871)
 | App | graph based noise tool | | | [shot](https://github.com/ocornut/imgui/issues/973#issuecomment-288334906)
 | App | Graphic Depictions | | | [github](https://github.com/blackhole89/graphicdepictions) / [shot](https://github.com/ocornut/imgui/issues/772#issuecomment-254023884)
 | Demo | Guberniya | Macau Exports | | [homepage](http://www.pouet.net/prod.php?which=69652) / [shot](https://github.com/ocornut/imgui/issues/973#issuecomment-298192944) / [blog](http://www.lofibucket.com/articles/64k_intro.html#the-tool)
-| Engine | Harfang 3d | **Movida Prod/NWNC** | Sponsor | [homepage](https://www.harfang3d.com) / [shot](https://github.com/harfang3d/image-storage/raw/main/portfolio/3.2.2/harfang-studio-cyber-city.png) / [reel](https://www.youtube.com/watch?v=dOekEPljR7k) / [github](https://github.com/harfang3d/harfang3d)
+| Engine | Harfang 3d | **Movida Prod/NWNC** | 💛 | [homepage](https://www.harfang3d.com) / [shot](https://github.com/harfang3d/image-storage/raw/main/portfolio/3.2.2/harfang-studio-cyber-city.png) / [reel](https://www.youtube.com/watch?v=dOekEPljR7k) / [github](https://github.com/harfang3d/harfang3d)
 | Engine | Hazel | TheCherno | | [github](https://github.com/TheCherno/Hazel)
 | App | HCK_ | | | [shot](https://github.com/ocornut/imgui/issues/973#issuecomment-274636854)
 | App | OpenDiablo 2 HellSpawner | | | [github](https://github.com/OpenDiablo2/HellSpawner)
@@ -292,7 +292,7 @@ Help us complete this list!
 | App | Imogen | @CedricGuillemet | | [github](https://github.com/CedricGuillemet/Imogen)
 | App | InkyBlackness HackEd | | | [homepage](https://inkyblackness.github.io/) / [github](https://github.com/inkyblackness/hacked) / [shot](https://user-images.githubusercontent.com/1508944/43354138-a4676cc4-9246-11e8-883f-46ddde4aba25.png)
 | Misc | Inori-Prayer | | | [homepage](http://www.k2.t.u-tokyo.ac.jp/vision/WOW_TOKYO_AYABAMBI/index-e.html) 
-| Lib | Intermediate Graphics Library | | Meta | [github](https://github.com/facebook/igl)
+| Lib | Intermediate Graphics Library | Meta | | [github](https://github.com/facebook/igl)
 | Lib | IYFThreading | | | [github](https://github.com/manvis/IYFThreading) / [shot](https://raw.githubusercontent.com/wiki/manvis/IYFThreading/images/profiler.png)
 | App | JangaFX | JangaFX | | [homepage](https://jangafx.com/) / [video](https://twitter.com/JangaFX/status/1031357366711803910)
 | Engine | jle | @mormert | | [github](https://github.com/mormert/jle) |
@@ -301,7 +301,7 @@ Help us complete this list!
 | App | Karnaugh Studio | | | [homepage](https://sevcikdaniel.github.io/karnaugh-studio/) / [shot](https://user-images.githubusercontent.com/51830734/60018216-0e892400-968b-11e9-94cf-91444d6a0d8f.png)
 | Engine | KESTD Ronin | KerboGames | | [homepage](http://www.kerbogames.com/) / [youtube](https://www.youtube.com/channel/UC6ySgw2VTP4fd0rCsO5DWIA) |
 | App | Keytap/kbd-audio | | | [homepage](https://ggerganov.github.io/jekyll/update/2018/11/24/keytap.html) / [shot](https://camo.githubusercontent.com/00e50db2d5e64f98c168afcae7ad8d95dfd20653/68747470733a2f2f692e696d6775722e636f6d2f4c526e546b50412e6a7067)
-| Engine | Kit Framework | | Sponsor | [shot](https://github.com/ocornut/imgui/issues/539#issuecomment-226131049)
+| Engine | Kit Framework | | 💛 | [shot](https://github.com/ocornut/imgui/issues/539#issuecomment-226131049)
 | App | LabSound GraphToy | @meshula | | [github](https://github.com/LabSound/LabSoundGraphToy)
 | App | ledSynthMaster | @olekristensen | | [github](https://github.com/olekristensen/ledSynthMaster) / [shot](https://github.com/ocornut/imgui/issues/539#issuecomment-233914952)
 | Lib | Libigl | | | [github](https://github.com/libigl/libigl)
@@ -311,7 +311,7 @@ Help us complete this list!
 | App | Linebaby | @winduptoy | | [homepage](https://winduptoy.itch.io/linebaby)
 | Misc | Linear algebra and collision detection | @gszauer | | [github](https://github.com/gszauer/GamePhysicsCookbook)
 | Lib | LIONant Property System | @TomasArce | | [gitlab](https://gitlab.com/LIONant/properties) / [shot](https://user-images.githubusercontent.com/7424060/56275269-ffd63c00-6132-11e9-8562-8aea040caac1.png)
-| Misc | Lullaby | **Google** | Sponsor | [github](https://github.com/google/lullaby)
+| Misc | Lullaby | **Google** | 💛 | [github](https://github.com/google/lullaby)
 | Engine | Lumix Engine | @nem0 | | [github](https://github.com/nem0/LumixEngine) / [shots](https://github.com/ocornut/imgui/issues/1269#issuecomment-322048463)
 | App | Lumo | @aiekick | | [github](https://github.com/aiekick/Lumo)
 | App | LumoMotion | | | [twitter](https://twitter.com/LumoMotion)
@@ -331,13 +331,12 @@ Help us complete this list!
 | App | Nodable | @berdal84 | | [github](https://github.com/berdal84/Nodable) / [video](https://www.youtube.com/watch?v=_9_wzS7Hme8)
 | App | Nomad Sculpt | Hexanomad | | [homepage](https://nomadsculpt.com/) / [shot 1](https://user-images.githubusercontent.com/8225057/217941357-c141fdb3-eb25-47e2-b990-9774d62aa59b.png) [2](https://user-images.githubusercontent.com/8225057/217941364-f5a5fe63-b9f5-441d-81c6-5f4f102b6148.png)
 | App | NoodlesPlate | @aiekick | | [github](https://github.com/aiekick/NoodlesPlate) / [videos](https://twitter.com/search?src=typd&q=noodlesplate)
-| Engine | Northlight | **Remedy Entertainment** | Sponsor | [homepage](https://www.remedygames.com/northlight)
+| Engine | Northlight | **Remedy Entertainment** | 💛 | [homepage](https://www.remedygames.com/northlight)
 | App | npp-trener | | | [homepage](http://npp-trener.ru/) / [shot](https://user-images.githubusercontent.com/8225057/61595512-03071b00-abad-11e9-8a64-a7f59f2cdf3b.jpg)
 | App | NST | @martinpetkovski | | [homepage](https://www.najjak.com/nst) / [shots](https://github.com/ocornut/imgui/issues/4451#issuecomment-955198217)
-| App | NVIDIA Omniverse viewer | **Nvidia** | Sponsor | [homepage](https://developer.nvidia.com/nvidia-omniverse) / [video](https://github.com/ocornut/imgui/issues/2529#issuecomment-495553527)
-| App | NVIDIA Texture Tools Exporter | **Nvidia** | Sponsor | [homepage](https://developer.nvidia.com/nvidia-texture-tools-exporter) / [shot](https://user-images.githubusercontent.com/8225057/78002103-f8ee0c80-7336-11ea-9fe6-660e22f3e3f0.jpg)
+| App | NVIDIA Omniverse | **NVIDIA** | 💛 | [homepage](https://developer.nvidia.com/nvidia-omniverse) / [video](https://github.com/ocornut/imgui/issues/2529#issuecomment-495553527)
+| App | NVIDIA Texture Tools Exporter | **NVIDIA** | 💛 | [homepage](https://developer.nvidia.com/nvidia-texture-tools-exporter) / [shot](https://user-images.githubusercontent.com/8225057/78002103-f8ee0c80-7336-11ea-9fe6-660e22f3e3f0.jpg)
 | App | Oculus Home | Oculus | | 
-| App | Oculus Medium | Oculus | | [homepage](https://www.oculus.com/medium/)
 | App | Oculus Monitor | @rajetic | | [post](https://forums.oculusvr.com/community/discussion/69471/oculus-monitor) / [github](https://github.com/rajetic/OculusMonitor)
 | App | OdinVR | OdinVR | | [homepage](http://odenvr.com)
 | App | Old School Player | @notnotme | | [github](https://github.com/notnotme/osp) / [shot](https://user-images.githubusercontent.com/3787595/79979969-abcb0980-84a2-11ea-8516-1f0be79badf6.png)
@@ -391,6 +390,7 @@ Help us complete this list!
 | App | SpookyGhost | @encelo | | [homepage](https://encelo.itch.io/spookyghost) / [video](https://www.youtube.com/watch?v=04KZe4M_4Is)
 | App | SpriteMancer | | | [homepage](https://spritemancer.com) / [shots](https://github.com/ocornut/imgui/issues/5886#issuecomment-1380262213)
 | App | Stagemaster | | | [homepage](http://cityboundsim.com/devblog/introducing-stagemaster) / [shot](https://github.com/ocornut/imgui/issues/973#issuecomment-299647845)
+| App | Substance 3D Modeler | **Adobe** | 💛 | [homepage](https://www.oculus.com/medium/) (was Oculus Medium)
 | App | Syntacts | @epezent | | [homepage](https://www.syntacts.org)
 | App | tacit-texview | @bluescan | | [github](https://github.com/bluescan/tacit-texview) / [shots](https://github.com/ocornut/imgui/issues/2847#issuecomment-570201599)
 | App | Tejotron | | | [homepage](https://www.tejotron.com)
@@ -434,7 +434,7 @@ Help us complete this list!
 | App | What The Loop | | | [homepage](https://whattheloop.net/) / [shot](https://github.com/ocornut/imgui/issues/1269#issuecomment-332807951)
 | App | WhiteBox | | | [homepage](https://whitebox.systems/)
 | Engine | WickedEngine | | | [github](https://github.com/plemsoft)
-| Engine | Wonderland Engine | Vhite Rabbit | | [web](https://www.wonderlandengine.com) / [shot](https://user-images.githubusercontent.com/8225057/76844857-3bdfb880-683e-11ea-979a-29e36e9e3d74.png)
+| Engine | Wonderland Engine | Vhite Rabbit | 💛 | [web](https://www.wonderlandengine.com) / [shot](https://user-images.githubusercontent.com/8225057/76844857-3bdfb880-683e-11ea-979a-29e36e9e3d74.png)
 | App | WonderLeak | Relyze Software Limited | | [web](https://www.relyze.com/wonderleak_overview.html) / [shot](https://www.relyze.com/images/img/sliders/wonderleak-slider1.png) |
 | Plugin | XSquawkBox 2.0 | | | [homepage](http://xsb.xsquawkbox.net/) / [shot](http://xsb.xsquawkbox.net/wp-content/uploads/sites/6/2018/03/XSB-NewUI-WIP.png) / [github](https://github.com/kuroneko/xsb_public/) |
 | Engine | XT | | | [github](https://github.com/invghost/XT) |
