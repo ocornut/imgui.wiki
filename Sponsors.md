@@ -40,6 +40,7 @@ Individuals: support continued development and maintenance [here](https://www.pa
 - [Wonderland Engine](https://wonderlandengine.com/)
 - [Terrible Toybox](https://terribletoybox.com/)
 - [Tuxedo Labs](https://www.tuxedolabs.com/)
+- [Esoterica Engine](https://www.esotericaengine.com/)
 - [Dirk Gregorius](https://www.google.com/search?q=dirk+gregorius)
 - Dotemu
 - Framefield
