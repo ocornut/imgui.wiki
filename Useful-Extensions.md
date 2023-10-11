@@ -381,10 +381,9 @@ Many more Node Editors at [#306](https://github.com/ocornut/imgui/issues/306).
 <BR> [github/Half-People/ImGui-2D-HArrow](https://github.com/Half-People/ImGui-2D-HArrow)
 <BR> ![](https://user-images.githubusercontent.com/56476339/215034490-99ab6ae4-cdc5-44bc-a863-eeb8f7de8e18.gif)
 
-
-**imgui-notify**: header-only wrapper made to create notifications** (2021)
+**imgui-notify**: header-only wrapper made to create toast notifications** (2021-2023)
 <BR> [github/patrickcjk/imgui-notify](https://github.com/patrickcjk/imgui-notify)
-<BR> ![](https://user-images.githubusercontent.com/8225057/122738845-a625ab00-d282-11eb-8c9f-d4c7138cf815.png)
+<BR> ![image](https://github.com/ocornut/imgui/assets/8225057/37aeb7a7-4a99-4b66-a471-aa2e8462975b)
 
 **ImHotKey**: hotkey editor
 <BR> [github/CedricGuillemet/ImHotKey](https://github.com/CedricGuillemet/ImHotKey)
@@ -411,7 +410,7 @@ Many more Node Editors at [#306](https://github.com/ocornut/imgui/issues/306).
 <BR> ![](https://github.com/ocornut/imgui/assets/918081/4cbe4055-0ae2-4ebb-957d-4e0907cdc9c7)
 
 **ImCoolBar** : a MacOs Dockbar Like for Dear ImGui
-<BR> [[ImCoolBar](https://github.com/aiekick/ImCoolBar)](https://github.com/aiekick/ImCoolBar)
+<BR> [github/aiekick/ImCoolBar](https://github.com/aiekick/ImCoolBar)
 <BR> <img src="https://github.com/aiekick/ImCoolBar/blob/DemoApp/doc/DemoApp.gif" width="500">
 
 Also [Useful Widgets](https://github.com/ocornut/imgui/labels/useful%20widgets) Tag in Issues.
