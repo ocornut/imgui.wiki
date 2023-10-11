@@ -379,7 +379,7 @@ Many more Node Editors at [#306](https://github.com/ocornut/imgui/issues/306).
 
 **ImGui-2D-HArrow** :2D Mobile Components
 <BR> [github/Half-People/ImGui-2D-HArrow](https://github.com/Half-People/ImGui-2D-HArrow)
-<BR> ![](https://user-images.githubusercontent.com/56476339/215034490-99ab6ae4-cdc5-44bc-a863-eeb8f7de8e18.gif)
+<BR> <img src="https://user-images.githubusercontent.com/56476339/215034490-99ab6ae4-cdc5-44bc-a863-eeb8f7de8e18.gif" width="500">
 
 **imgui-notify**: header-only wrapper made to create toast notifications** (2021-2023)
 <BR> [github/patrickcjk/imgui-notify](https://github.com/patrickcjk/imgui-notify)
