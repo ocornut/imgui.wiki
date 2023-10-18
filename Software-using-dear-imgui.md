@@ -319,6 +319,7 @@ Help us complete this list!
 | App | LumoMotion | | | [twitter](https://twitter.com/LumoMotion)
 | App | LuxCoreUI | | | [github](https://github.com/LuxCoreRender/LuxCore) / [shots](https://github.com/ocornut/imgui/issues/123#issuecomment-163197372)
 | Misc | Magic Leap SDK | Magic Leap | | [homepage](https://creator.magicleap.com/home)
+| App | Meta XR Simulator | Meta | | [homepage](https://developer.oculus.com/downloads/package/meta-xr-simulator)
 | App | MAME (alternate debugger) | | | [homepage](http://mamedev.org/) / [shot](https://github.com/ocornut/imgui/issues/539#issuecomment-211326923)
 | App | MetalNES | @iaddis | | [github](https://github.com/iaddis/metalnes)
 | App | Milton | | | [homepage](https://www.miltonpaint.com/)
