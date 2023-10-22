@@ -201,7 +201,7 @@ Many more Node Editors at [#306](https://github.com/ocornut/imgui/issues/306).
 
 **HImGuiEditor (2020-2023 The purpose is to make editing ImGui clearer and easier for users. thus speeding up development)**
 <BR> [issue #6157](https://github.com/ocornut/imgui/issues/6157)
-<BR>![](https://github.com/ocornut/imgui/assets/56476339/df725289-165e-47f8-b5ec-2bd500446ee4)
+<BR> ![](https://github.com/ocornut/imgui/assets/56476339/1d8c2942-9c41-4a48-a942-7cdb6acfc384)
 
 **ImRAD** (2023)
 <BR> [github/tpecholt/imrad](https://github.com/tpecholt/imrad)
