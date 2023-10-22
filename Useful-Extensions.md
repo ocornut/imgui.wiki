@@ -200,7 +200,7 @@ Many more Node Editors at [#306](https://github.com/ocornut/imgui/issues/306).
 # GUI/Layout Editor/Generator
 
 **HImGuiEditor (2020-2023 The purpose is to make editing ImGui clearer and easier for users. thus speeding up development)**
-<BR> [issue #6157](https://github.com/ocornut/imgui/issues/6157)
+<BR> [issue #6157](https://github.com/ocornut/imgui/issues/6157) / [GitHub/HalfPeople/HImGuiEditor](https://github.com/Half-People/HImGuiEditor/tree/main)
 <BR> ![](https://github.com/ocornut/imgui/assets/56476339/1d8c2942-9c41-4a48-a942-7cdb6acfc384)
 
 **ImRAD** (2023)
