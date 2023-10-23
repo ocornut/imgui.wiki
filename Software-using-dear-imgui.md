@@ -433,6 +433,7 @@ Help us complete this list!
 | App | VK Pipeline Layout Editor | | | [shot](https://github.com/ocornut/imgui/issues/539#issuecomment-236273659)
 | App | Volumetric Capture | | | [github](https://github.com/VCL3D/VolumetricCapture)
 | Demo | VX2 | Spectrals | | [homepage](http://www.pouet.net/prod.php?which=85304) / [shot](https://github.com/ocornut/imgui/issues/3075#issuecomment-613415534)
+| App | Wallet | | | [homepage](https://wallet.wiimag.com/) / [shots](https://github.com/ocornut/imgui/issues/6897#issuecomment-1775955920)
 | App | WaveEdit | | | [homepage](http://synthtech.com/waveedit/) / [github](https://github.com/AndrewBelt/WaveEdit)
 | App | wave-gui | | | [github](https://github.com/ggerganov/wave-gui)
 | App | Waver: Data Over Sound | Georgi Gerganov | | [appstore](https://apps.apple.com/us/app/waver-data-over-sound/id1543607865#?platform=iphone)
