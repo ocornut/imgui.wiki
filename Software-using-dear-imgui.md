@@ -110,7 +110,7 @@ Help us complete this list!
 | Game | Librelancer | @CallumDev | | [shot](https://camo.githubusercontent.com/746f970dbd4f0b2fb64df8e188cce35e023fbd5c/68747470733a2f2f692e696d6775722e636f6d2f666b344f6164382e706e67) / [github](https://github.com/Librelancer/Librelancer)
 | Game | Limit Theory | Procedural Reality | | [homepage](http://ltheory.com/) / [blog](http://forums.ltheory.com/viewtopic.php?f=30&t=6459#p160975) / [shots](https://github.com/ocornut/imgui/issues/1607#issuecomment-372018336)
 | Game | Lumote | Luminawesome Games | | [homepage](http://www.luminawesome.com) / [shot](https://github.com/ocornut/imgui/issues/539#issuecomment-199952613)
-| Game | Ma'am Popcorn | JST Productions | | [homepage](https://www.jsr-productions.com/maam-popcorn.html) / [play](https://www.jsr-productions.com/maamPopcorn/index.html) / [video](https://www.youtube.com/watch?v=eoGgYbHBJa0) |
+| Game | Ma'am Popcorn | JSR-Productions | | [homepage](https://www.jsr-productions.com/maam-popcorn.html) / [play](https://www.jsr-productions.com/maamPopcorn/index.html) / [video](https://www.youtube.com/watch?v=eoGgYbHBJa0) |
 | Game | Marvel's Spider-Man | Insomniac Games | | [homepage](https://insomniac.games/game/spider-man-ps4/) / [shot](https://user-images.githubusercontent.com/8225057/72074984-2a84a800-32f3-11ea-9380-e43dc599a356.jpg)
 | Game | Marvel's Spider-Man: Miles Morales | Insomniac Games | | [homepage](https://www.playstation.com/fr-fr/games/marvels-spider-man-miles-morales/)
 | Game | Minecraft Bedrock | Mojang, Xbox Game Studios | | [homepage](http://www.minecraft.net) / [video](https://www.youtube.com/watch?v=Hi9Uv1EYFmQ)
@@ -268,7 +268,7 @@ Help us complete this list!
 | Engine | GeeXLab | | | [homepage](http://www.geeks3d.com/geexlab/)
 | App | Geocod/Geogram | Loria | | [homepage](http://homepages.loria.fr/BLevy/GEOGRAM) / [shot](https://github.com/ocornut/imgui/issues/772#issuecomment-249678740) / [shot](https://github.com/ocornut/imgui/issues/772#issuecomment-270942101) |
 | App | Geo::Math | brbl | | [homepage](https://brbl.itch.io/geomath)
-| App | git-whale | | | [homepage](https://www.jsr-productions.com/git-whale.html) / [shot](https://user-images.githubusercontent.com/55633089/232242767-c1b5535a-fb61-47b6-8e8e-dd7b89ce1232.jpg)
+| App | git-whale | JSR-Productions | | [homepage](https://www.jsr-productions.com/git-whale.html) / [shot](https://user-images.githubusercontent.com/55633089/232242767-c1b5535a-fb61-47b6-8e8e-dd7b89ce1232.jpg)
 | App | glChAoS.P | @BrutPitt | | [homepage](https://www.michelemorrone.eu/glchaosp/) / [shots](https://www.michelemorrone.eu/glchaosp/screenshots.html)  
 | App | Glimpse | | | [github](https://github.com/glimpse-project/glimpse) / [shot](https://raw.githubusercontent.com/wiki/glimpse-project/glimpse/images/screenshot-2017-12-07.png)
 | App | GlslOptimizerV2 | @Aiekick | | [github](https://github.com/aiekick/GlslOptimizerV2)
