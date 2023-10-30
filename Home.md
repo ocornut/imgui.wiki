@@ -179,6 +179,7 @@ Other:
 - giu: Cross platform rapid GUI framework for golang based on Dear ImGui. [github/AllenDang/giu](https://github.com/AllenDang/giu)
 - Dear PyGui: A Simple Python GUI framework [github/hoffstadt/DearPyGui](https://github.com/hoffstadt/DearPyGui)
 - ImGui Javascript Sandbox: [web](https://codepen.io/flyovergames/pen/xYPBaj)
+- DarknessFX Zig projects, templates, programs, libs and tools: [github.com/DarknessFX/zig_workbench](https://github.com/DarknessFX/zig_workbench)
 
 ### Notable forks
 
