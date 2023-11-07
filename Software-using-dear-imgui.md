@@ -22,6 +22,7 @@ Help us complete this list!
 | Game | Age of Empires II: Definitive Edition | | | [steam](https://store.steampowered.com/app/813780/Age_of_Empires_II_Definitive_Edition/)
 | Game | Age of Empires III: Definitive Edition | | | [steam](https://store.steampowered.com/app/933110/Age_of_Empires_III_Definitive_Edition)
 | Game | Agents of Mayhem | Volition | | [homepage](https://www.aomthegame.com/)
+| Game | Alan Wake 2 | Remedy Entertainment | | [shots](https://github.com/ocornut/imgui/issues/6478#issuecomment-1706218873)
 | Game | Apex Legends | EA | | [homepage](https://www.ea.com/games/apex-legends)
 | Game | A Plague Tale: Requiem | **Asobo** | 💛 | [homepage](https://www.focus-entmt.com/en/games/a-plague-tale-requiem)
 | Game | American Truck Simulator | | | [steam](https://store.steampowered.com/app/270880/American_Truck_Simulator/)
