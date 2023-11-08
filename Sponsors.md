@@ -19,11 +19,10 @@ Individuals: support continued development and maintenance [here](https://www.pa
 
 **Double-chocolate sponsors**
 - [Supercell](http://www.supercell.com)
-- [NVIDIA](https://developer.nvidia.com/nvidia-omniverse)
+- NVIDIA
 - Ubisoft
 
 **Chocolate sponsors**
-- [Asobo Studio](https://www.asobostudio.com/)
 - [BeamNG](https://www.beamng.com/game/)
 - [G3Dvu]()
 - [Planestate Software](http://www.plane9.com)
@@ -32,6 +31,7 @@ Individuals: support continued development and maintenance [here](https://www.pa
 - Adobe
 - Aras Pranckevičius
 - Arkane Studios
+- Asobo Studio
 - Epic
 - Google
 - RAD Game Tools
