@@ -24,6 +24,7 @@ Individuals: support continued development and maintenance [here](https://www.pa
 
 **Chocolate sponsors**
 - [BeamNG](https://www.beamng.com/game/)
+- [Avalanche Studios Group](https://avalanchestudios.com/)
 - [G3Dvu]()
 - [Planestate Software](http://www.plane9.com)
 - [Pocketwatch Games](https://pocketwatchgames.com)
