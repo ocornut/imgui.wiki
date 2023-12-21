@@ -18,6 +18,7 @@ New to Dear ImGui? Check out the [[Getting Started guide|Getting-Started]].
   - [Images](#images)
   - [Fonts/Text](#fontstext)
   - [Tables](#tables)
+  - [Multi-Select](#multi-Select)
   - [Docking](#docking)
   - [Multi-viewports](#multi-viewports)
   - [Inputs](#inputs)
@@ -114,6 +115,10 @@ New to Dear ImGui? Check out the [[Getting Started guide|Getting-Started]].
 
 - [#3740](https://github.com/ocornut/imgui/issues/3740) Main Tables Topic
 - Search in Issues: [tables/columns](https://github.com/ocornut/imgui/issues?q=label%3Atables%2Fcolumns+)
+
+### Multi-Select
+
+- [[About Multi-Select|Multi-Select]]
 
 ### Docking
 
