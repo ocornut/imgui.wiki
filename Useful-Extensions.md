@@ -374,6 +374,10 @@ Many more Node Editors at [#306](https://github.com/ocornut/imgui/issues/306).
 <BR> [github/ocornut/imgui_club](https://github.com/ocornut/imgui_club)
 <BR> ![](https://user-images.githubusercontent.com/1193295/96868227-081cdf00-146e-11eb-996b-35134ba8bd3c.png)
 
+**ImGuiTextSelect**: a text selection implementation for Dear ImGui (2024)
+<BR> [github/AidanSun05/ImGuiTextSelect](https://github.com/AidanSun05/ImGuiTextSelect)
+<BR> ![](https://github.com/ocornut/imgui/assets/8225057/601c3171-0409-46fe-b0e8-26ab5c4f6c0b)
+
 **ImZoomSlider**: Range/Zooming Slider (2020-20220
 <BR> [github/CedricGuillemet/ImGuizmo](https://github.com/CedricGuillemet/ImGuizmo)
 
