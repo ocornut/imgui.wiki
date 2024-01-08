@@ -194,6 +194,10 @@ Many more Node Editors at [#306](https://github.com/ocornut/imgui/issues/306).
 
 # Layout
 
+**Splitters**
+<BR> [issue #319](https://github.com/ocornut/imgui/issues/319)
+<BR> ![](https://user-images.githubusercontent.com/8225057/97189595-0ff9bd80-17a5-11eb-871a-d423d1ecffb1.png)
+
 **Stack Layout implementation**
 <BR> https://github.com/ocornut/imgui/pull/846
 
@@ -380,10 +384,6 @@ Many more Node Editors at [#306](https://github.com/ocornut/imgui/issues/306).
 
 **ImZoomSlider**: Range/Zooming Slider (2020-20220
 <BR> [github/CedricGuillemet/ImGuizmo](https://github.com/CedricGuillemet/ImGuizmo)
-
-**Splitters**
-<BR> [issue #319](https://github.com/ocornut/imgui/issues/319)
-<BR> ![](https://user-images.githubusercontent.com/8225057/97189595-0ff9bd80-17a5-11eb-871a-d423d1ecffb1.png)
 
 **Slider 2D and Slider 3D**
 <BR> [issue #3484](https://github.com/ocornut/imgui/issues/3484)
