@@ -198,8 +198,9 @@ Many more Node Editors at [#306](https://github.com/ocornut/imgui/issues/306).
 <BR> [issue #319](https://github.com/ocornut/imgui/issues/319)
 <BR> ![](https://user-images.githubusercontent.com/8225057/97189595-0ff9bd80-17a5-11eb-871a-d423d1ecffb1.png)
 
-**Stack Layout implementation**
+**Stack Layout (pr/branch)**
 <BR> https://github.com/ocornut/imgui/pull/846
+<BR> ![](https://github.com/ocornut/imgui/assets/8225057/b66a0f5c-3f8a-4dec-8d7d-4f0173f99bf9)
 
 # GUI/Layout Editor/Generator
 
