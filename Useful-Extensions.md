@@ -6,6 +6,7 @@ _(wiki editors: the images on this page are 500x250 pixels. please try to keep n
 - [Automation / Testing](#automation--testing)
 - [Text Editors](#text-editors)
 - [Node Editors](#node-editors)
+- [Memory Editors](#memory-editors)
 - [Plotting, Graph](#plotting-graph)
 - [Curves, Animations, Gradients Editors](#curves-animations-gradients-editors)
 - [File Browsers / File Dialog](#file-browsers--file-dialog)
@@ -64,6 +65,12 @@ _(wiki editors: the images on this page are 500x250 pixels. please try to keep n
 <BR> ![](https://user-images.githubusercontent.com/1193295/96736995-78b7f300-13bd-11eb-84a1-6b8f0e4ac064.png)
 
 Many more Node Editors at [#306](https://github.com/ocornut/imgui/issues/306).
+
+# Memory Editors
+
+**imgui_memory_editor**: hexadecinal editor (2017-2022)
+<BR> [github/ocornut/imgui_club](https://github.com/ocornut/imgui_club)
+<BR> ![](https://user-images.githubusercontent.com/1193295/96868227-081cdf00-146e-11eb-996b-35134ba8bd3c.png)
 
 # Plotting, Graph
 
@@ -378,10 +385,6 @@ Many more Node Editors at [#306](https://github.com/ocornut/imgui/issues/306).
 
 **Combos with custom filtering and preview**
 <BR> [issue #1658](https://github.com/ocornut/imgui/issues/1658)
-
-**imgui_memory_editor**: hexadecinal editor (2017-2022)
-<BR> [github/ocornut/imgui_club](https://github.com/ocornut/imgui_club)
-<BR> ![](https://user-images.githubusercontent.com/1193295/96868227-081cdf00-146e-11eb-996b-35134ba8bd3c.png)
 
 **ImGuiTextSelect**: a text selection implementation for Dear ImGui (2024)
 <BR> [github/AidanSun05/ImGuiTextSelect](https://github.com/AidanSun05/ImGuiTextSelect)
