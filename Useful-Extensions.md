@@ -23,7 +23,7 @@ _(wiki editors: the images on this page are 500x250 pixels. please try to keep n
 - [Midi/OSC interfacing](#midiosc-interfacing)
 - [Virtual Reality (VR) / Reprojected UI plane](#virtual-reality-vr--reprojected-ui-plane)
 - [Image manipulation](#image-manipulation)
-- [2D/3D manipulation Gizmos](#2d-3d-manipulation-gizmos)
+- [2D/3D manipulation Gizmos](#2d3d-manipulation-gizmos)
 - [Inspectors, Serialization](#inspectors-serialization)
 - [C++ness](#cness)
 - [Unreal Engine specific](#unreal-engine-specific)
