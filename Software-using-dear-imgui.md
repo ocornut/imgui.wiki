@@ -340,7 +340,7 @@ Help us complete this list!
 | Engine | NAP Framework | NAP Labs | | [homepage](https://www.napframework.com)
 | Engine | nCine | @encelo | | [homepage](https://ncine.github.io/) / [shot](https://ncine.github.io/img/gallery/ncParticleEditor.png) / [shot](https://ncine.github.io/img/gallery/ImGui_overlay.png)
 | App | Neuro-OCT | | | [homepage](https://mll-luebeck.com/en/public-projects/neuro-oct/)
-| App | ngscopeclient | | | [homepage](http://www.ngscopeclient.org/) / [shot](https://github.com/ocornut/imgui/assets/8225057/fc5745a8-b6f5-4ba3-af31-78ef69442671)
+| App | ngscopeclient | @azonenberg | | [homepage](http://www.ngscopeclient.org/) / [shot](https://github.com/ocornut/imgui/assets/8225057/fc5745a8-b6f5-4ba3-af31-78ef69442671)
 | App | nnview | @syoyo | | [github](https://github.com/lighttransport/nnview) / [shot](https://user-images.githubusercontent.com/8225057/61595449-37c6a280-abac-11e9-991a-1c4246c9ccc3.jpg)
 | App | Nodable | @berdal84 | | [github](https://github.com/berdal84/Nodable) / [video](https://www.youtube.com/watch?v=_9_wzS7Hme8)
 | App | Nomad Sculpt | Hexanomad | | [homepage](https://nomadsculpt.com/) / [shot 1](https://user-images.githubusercontent.com/8225057/217941357-c141fdb3-eb25-47e2-b990-9774d62aa59b.png) [2](https://user-images.githubusercontent.com/8225057/217941364-f5a5fe63-b9f5-441d-81c6-5f4f102b6148.png)
