@@ -18,12 +18,12 @@ Individuals: support continued development and maintenance [here](https://www.pa
 - [Blizzard](https://careers.blizzard.com/en-us/openings/engineering/all/all/all/1)
 
 **Double-chocolate sponsors**
+- [BeamNG](https://www.beamng.com/game/)
 - [Supercell](http://www.supercell.com)
 - NVIDIA
 - Ubisoft
 
 **Chocolate sponsors**
-- [BeamNG](https://www.beamng.com/game/)
 - [Avalanche Studios Group](https://avalanchestudios.com/)
 - [G3Dvu]()
 - [Planestate Software](http://www.plane9.com)
