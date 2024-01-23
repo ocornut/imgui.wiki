@@ -24,8 +24,8 @@ Individuals: support continued development and maintenance [here](https://www.pa
 - Ubisoft
 
 **Chocolate sponsors**
-- [Avalanche Studios Group](https://avalanchestudios.com/)
-- [G3Dvu]()
+- [Avalanche Studios Group](https://avalanchestudios.com)
+- [G3Dvu](https://www.g3dvu.com)
 - [Planestate Software](http://www.plane9.com)
 - [Pocketwatch Games](https://pocketwatchgames.com)
 - Activision
