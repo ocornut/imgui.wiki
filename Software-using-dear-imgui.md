@@ -144,6 +144,7 @@ Help us complete this list!
 | Game | Pokémon: Let's Go, Pikachu! / Eevee! | Game Freak | | [homepage](https://pokemonletsgo.pokemon.com/) / [shot 1](https://user-images.githubusercontent.com/8225057/51388476-d274f480-1b29-11e9-9573-f5986f3833dc.jpg) [2](https://user-images.githubusercontent.com/8225057/51388479-d4d74e80-1b29-11e9-8368-8ccbc09b6f25.jpg)
 | Game | Pokémon Sword and Shield | Game Freak | | [shots](https://github.com/ocornut/imgui/issues/3488#issuecomment-714048146)
 | Game | Pokémon Scarlet and Violet | Game Freak | | [homepage](https://scarletviolet.pokemon.com/en-us/)
+| Game | Prince of Persia: The Lost Crown | **Ubisoft** | 💛 |
 | Game | Puzzle Catcher | BlitWise Productions | | [homepage](https://www.puzzlecatcher.com)
 | Game | Quake (2021 remaster) | Bethesda | | [homepage](https://bethesda.net/en/game/quake)
 | Game | Quake II (2023 remaster) | | | [blog](https://bethesda.net/en/article/6NIyBxapXOurTKtF4aPiF4/enhancing-quake-ii)
