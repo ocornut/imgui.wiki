@@ -64,6 +64,10 @@ _(wiki editors: the images on this page are 500x250 pixels. please try to keep n
 <BR> [github/Nelarius/imnodes](https://github.com/Nelarius/imnodes)
 <BR> ![](https://user-images.githubusercontent.com/1193295/96736995-78b7f300-13bd-11eb-84a1-6b8f0e4ac064.png)
 
+**ImNodeFlow**: Node based editor/blueprints for Dear ImGui (2024)
+<BR> [github/Fattorino/ImNodeFlow](https://github.com/Fattorino/ImNodeFlow)
+<BR> ![](https://github.com/Fattorino/ImNodeFlow/assets/90210751/aa3fe37a-74a3-47e4-8b3d-830d9329f3a6)
+
 Many more Node Editors at [#306](https://github.com/ocornut/imgui/issues/306).
 
 # Memory Editors
