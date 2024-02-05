@@ -40,6 +40,7 @@ Individuals: support continued development and maintenance [here](https://www.pa
 **Salty-caramel sponsors**
 - [Wonderland Engine](https://wonderlandengine.com/)
 - [Terrible Toybox](https://terribletoybox.com/)
+- [Mobigame](https://www.mobigame.net)
 - [Tuxedo Labs](https://www.tuxedolabs.com/)
 - [Esoterica Engine](https://www.esotericaengine.com/)
 - [Dirk Gregorius](https://www.google.com/search?q=dirk+gregorius)
@@ -50,7 +51,6 @@ Individuals: support continued development and maintenance [here](https://www.pa
 - Kylotonn
 - Media Molecule
 - Mesh Consultants
-- Mobigame
 - O-Net Communications (USA)
 - Nadeo
 - Next Level Games
