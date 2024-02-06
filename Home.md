@@ -93,7 +93,7 @@ New to Dear ImGui? Check out the [[Getting Started guide|Getting-Started]].
 - [master](https://github.com/ocornut/imgui/tree/master) branch
 - [docking](https://github.com/ocornut/imgui/tree/docking) branch (fully maintained): include [Docking](https://github.com/ocornut/imgui/wiki/docking) + [Multi-Viewports](https://github.com/ocornut/imgui/wiki/multi-viewports) features.
 
-##### [Return to Index](#index)
+[Return to Index](#index)
 
 # Features
 
@@ -140,7 +140,7 @@ New to Dear ImGui? Check out the [[Getting Started guide|Getting-Started]].
 - 1.87 new IO event queue API [#4921](https://github.com/ocornut/imgui/issues/4921)
 - ~~Input / IO queue for very low framerate applications: [gist](https://gist.github.com/ocornut/8417344f3506790304742b07887adf9f)~~
 
-##### [Return to Index](#index)
+[Return to Index](#index)
 
 # Miscellaneous
 
@@ -210,11 +210,11 @@ Other:
 - An immediate mode 3D gizmo (translation, rotation, scale for scene editing) https://github.com/meshula/tinygizmo
 - small libraries with minimal dependencies https://github.com/nothings/single_file_libs
 
-##### [Return to Index](#index)
-
 ### Job Board
 
 See https://github.com/ocornut/imgui/issues/5031 for industry job offers relating to use of Dear ImGui.
+
+[Return to Index](#index)
 
 # Articles, Videos
 
@@ -310,4 +310,4 @@ Dear ImGui is one possible implementation of an idea generally described as the 
 
 Another notable uses of IMGUI paradigm include [Unity's own IMGUI widget library](https://docs.unity3d.com/Manual/GUIScriptingGuide.html), often informally referred to as `OnGUI()`, which powers the Unity editor and its extensions. This library is unrelated from Dear ImGui. The IMGUI library used by Unity has in the past received mixed feedback from its users, presumably because it may have been perceived as a potential candidate for game-facing UI solutions, which it doesn't excel at. However Unity has since provided separate libraries to tackle that case, and their IMGUI library is still very much in use for the Unity Editor and has been its UI backbone for the past 15+ years.
 
-##### [Return to Index](#index)
+[Return to Index](#index)
