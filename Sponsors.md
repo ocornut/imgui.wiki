@@ -24,8 +24,8 @@ Individuals: support continued development and maintenance [here](https://www.pa
 - Ubisoft
 
 **Chocolate sponsors**
-- [Avalanche Studios Group](https://avalanchestudios.com)
 - [G3Dvu](https://www.g3dvu.com)
+- [Avalanche Studios Group](https://avalanchestudios.com)
 - [Planestate Software](http://www.plane9.com)
 - [Pocketwatch Games](https://pocketwatchgames.com)
 - Activision
@@ -38,9 +38,9 @@ Individuals: support continued development and maintenance [here](https://www.pa
 - RAD Game Tools
 
 **Salty-caramel sponsors**
+- [Mobigame](https://www.mobigame.net)
 - [Wonderland Engine](https://wonderlandengine.com/)
 - [Terrible Toybox](https://terribletoybox.com/)
-- [Mobigame](https://www.mobigame.net)
 - [Tuxedo Labs](https://www.tuxedolabs.com/)
 - [Esoterica Engine](https://www.esotericaengine.com/)
 - [Dirk Gregorius](https://www.google.com/search?q=dirk+gregorius)
