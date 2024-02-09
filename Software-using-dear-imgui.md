@@ -117,6 +117,7 @@ Help us complete this list!
 | Game | Ma'am Popcorn | JSR-Productions | | [homepage](https://www.jsr-productions.com/maam-popcorn.html) / [play](https://www.jsr-productions.com/maamPopcorn/index.html) / [video](https://www.youtube.com/watch?v=eoGgYbHBJa0) |
 | Game | Marvel's Spider-Man | Insomniac Games | | [homepage](https://insomniac.games/game/spider-man-ps4/) / [shot](https://user-images.githubusercontent.com/8225057/72074984-2a84a800-32f3-11ea-9380-e43dc599a356.jpg)
 | Game | Marvel's Spider-Man: Miles Morales | Insomniac Games | | [homepage](https://www.playstation.com/fr-fr/games/marvels-spider-man-miles-morales/)
+| Game | Marvel's Spider-Man 2 | Insomniac Games | | [homepage](https://insomniac.games/game/marvels-spider-man-2/) / [shot](https://github.com/ocornut/imgui/assets/8225057/dbef7fef-7d31-4f81-9dd7-c7073703fc08)
 | Game | MicroWorks | Agiriko | | [steam](https://store.steampowered.com/app/1233410/MicroWorks) / [shots](https://store.steampowered.com/news/app/1233410/view/6413755401138265292)
 | Game | Minecraft Bedrock | Mojang, Xbox Game Studios | | [homepage](http://www.minecraft.net) / [video](https://www.youtube.com/watch?v=Hi9Uv1EYFmQ)
 | Game | Monaco II | **Pocketwatch Games** | 💛 | [homepage](https://www.monacotwo.com)
