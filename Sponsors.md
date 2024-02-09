@@ -28,6 +28,7 @@ Individuals: support continued development and maintenance [here](https://www.pa
 - [Arkane Lyon](https://www.arkane-studios.com)
 - [Asobo Studio](https://www.asobostudio.com)
 - [Avalanche Studios Group](https://avalanchestudios.com)
+- [Noel Berry](https://noelberry.ca)
 - [Planestate Software](http://www.plane9.com)
 - [Pocketwatch Games](https://pocketwatchgames.com)
 - Activision
