@@ -25,6 +25,7 @@ Individuals: support continued development and maintenance [here](https://www.pa
 
 **Chocolate sponsors**
 - [G3Dvu](https://www.g3dvu.com)
+- [Arkane Lyon](https://www.arkane-studios.com]
 - [Asobo Studio](https://www.asobostudio.com)
 - [Avalanche Studios Group](https://avalanchestudios.com)
 - [Planestate Software](http://www.plane9.com)
@@ -32,7 +33,6 @@ Individuals: support continued development and maintenance [here](https://www.pa
 - Activision
 - Adobe
 - Aras Pranckevičius
-- Arkane Studios
 - Epic
 - Google
 - RAD Game Tools
