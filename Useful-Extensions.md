@@ -66,7 +66,8 @@ _(wiki editors: the images on this page are 500x250 pixels. please try to keep n
 
 **ImNodeFlow**: Node based editor/blueprints for Dear ImGui (2024)
 <BR> [github/Fattorino/ImNodeFlow](https://github.com/Fattorino/ImNodeFlow)
-<BR> ![](https://github.com/Fattorino/ImNodeFlow/assets/90210751/aa3fe37a-74a3-47e4-8b3d-830d9329f3a6)
+<BR> ![](https://github.com/ocornut/imgui/assets/90210751/c961fc33-9ee3-4874-ba67-07c6bfe83824)
+
 
 Many more Node Editors at [#306](https://github.com/ocornut/imgui/issues/306).
 
