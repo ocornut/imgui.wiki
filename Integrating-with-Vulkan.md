@@ -1,3 +1,6 @@
+
+(*Note* This page is not maintained. Consider referring to [Getting Started](https://github.com/ocornut/imgui/wiki/Getting-Started) article.)
+
 # Introduction
 
 Vulkan is a modern low level graphics api. With vulkan there are changes that is different from OpenGL and DirectX.
