@@ -136,7 +136,6 @@ Help us complete this list!
 | Game | Palworld | Pocketpair || [steam](https://store.steampowered.com/app/1623730/Palworld/) / [shots](https://twitter.com/perchbird_/status/1748421087635861747)
 | Game | Particubes | | | [homepage](https://particubes.com/) / [shots](https://github.com/ocornut/imgui/issues/3075#issuecomment-604307758)
 | Game | Path of Exile Legion | Grinding Gear Games | 💛 | [homepage](https://www.pathofexile.com/legion) / [video](https://github.com/ocornut/imgui/issues/2529#issuecomment-494933892)
-| Game | Portal with RTX | Lightspeed Studios / NVIDIA | | [homepage](https://www.nvidia.com/en-us/geforce/campaigns/play-portal-with-rtx/) / [hot](https://user-images.githubusercontent.com/278957/206586315-2f8a8f80-b468-4236-a510-453e6a63d77d.png)
 | Game | Pikmin 4 | Nintendo | | [homepage](https://www.nintendo.com/store/products/pikmin-4-switch/)
 | Game | Pioneer Space Sim | | | [homepage](https://pioneerspacesim.net/) / [github](https://github.com/pioneerspacesim/pioneer)
 | Game | Pirate Power | **Godzilab** | 💛 | [app store](https://itunes.apple.com/us/app/pirate-power/id605057245) / [android](https://play.google.com/store/apps/details?id=com.godzilab.happypirate&hl=en)
@@ -146,7 +145,9 @@ Help us complete this list!
 | Game | Pokémon: Let's Go, Pikachu! / Eevee! | Game Freak | | [homepage](https://pokemonletsgo.pokemon.com/) / [shot 1](https://user-images.githubusercontent.com/8225057/51388476-d274f480-1b29-11e9-9573-f5986f3833dc.jpg) [2](https://user-images.githubusercontent.com/8225057/51388479-d4d74e80-1b29-11e9-8368-8ccbc09b6f25.jpg)
 | Game | Pokémon Sword and Shield | Game Freak | | [shots](https://github.com/ocornut/imgui/issues/3488#issuecomment-714048146)
 | Game | Pokémon Scarlet and Violet | Game Freak | | [homepage](https://scarletviolet.pokemon.com/en-us/)
+| Game | Portal with RTX | Lightspeed Studios / NVIDIA | | [homepage](https://www.nvidia.com/en-us/geforce/campaigns/play-portal-with-rtx/) / [shot](https://user-images.githubusercontent.com/278957/206586315-2f8a8f80-b468-4236-a510-453e6a63d77d.png)
 | Game | Prince of Persia: The Lost Crown | **Ubisoft** | 💛 |
+| Game | Project Zomboid | The Indie Stone | | [steam](https://store.steampowered.com/app/108600/Project_Zomboid/) / [video](https://www.youtube.com/watch?v=Qy8xQC1KKh4) / [blog](https://projectzomboid.com/blog/news/2024/02/leapdoid/)
 | Game | Puzzle Catcher | BlitWise Productions | | [homepage](https://www.puzzlecatcher.com)
 | Game | Quake (2021 remaster) | Bethesda | | [homepage](https://bethesda.net/en/game/quake)
 | Game | Quake II (2023 remaster) | | | [blog](https://bethesda.net/en/article/6NIyBxapXOurTKtF4aPiF4/enhancing-quake-ii)
