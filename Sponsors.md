@@ -4,11 +4,13 @@ Your contributions are keeping this project good. Dear ImGui is used by [many pr
 
 Dear ImGui has first been conceptualized and prototyped in 2012, first released and developed as a side-project from 2014, then became my main focus from the end of 2017. Thanks to sponsors, in 2020, we poured ~2500 hours of work into Dear ImGui R&D. In 2021 ~1600 hours.
 
-Businesses: support continued development and maintenance via invoiced technical support, enterprise support, maintenance, sponsoring contracts. Your engineering team will be able to reach to me directly, save time, minimize issues and benefit from all sorts of technical support. **If your company is using Dear ImGui, please consider reaching out today to say hello!**. All B2B transactions are invoiced and handled by [Disco Hello](https://www.discohello.com/). I am disclosed for a variety of systems and work closely with several major studios.
+How to financially support Dear ImGui ?
+- Businesses: support continued development and maintenance via invoiced sponsoring.
+- Businesses: support continued development and maintenance via invoiced technical support, enterprise support, maintenance contracts. Your engineering team will be able to reach to me directly, save time, minimize issues and benefit from all sorts of technical support. 
+- Businesses: you may also purchase commercial license for [Dear ImGui Test Engine](https://github.com/ocornut/imgui_test_engine), the scheme is designed to support funding the main library.
+- Individuals: support continued development and maintenance [here](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=WGHNC6MBFLZ2S).
 
-&nbsp;&nbsp;_E-mail: contact AT dearimgui dot com_
-
-Individuals: support continued development and maintenance [here](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=WGHNC6MBFLZ2S).
+_E-mail: contact AT dearimgui dot com_<BR>**If your company is using Dear ImGui, please consider reaching out today to say hello!**. All B2B transactions are invoiced and handled by [Disco Hello](https://www.discohello.com/). I am disclosed for a variety of systems and work closely with several major studios.
 
 ### Past and present supporters
 
