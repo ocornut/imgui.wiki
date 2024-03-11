@@ -12,7 +12,7 @@ Individuals: support continued development and maintenance [here](https://www.pa
 
 ### Past and present supporters
 
-(Present supporters with links)
+(Recent-ish supporters with links)
 
 **Platinum-chocolate sponsors**
 - [Blizzard](https://careers.blizzard.com/en-us/openings/engineering/all/all/all/1)
