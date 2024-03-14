@@ -16,17 +16,16 @@ _E-mail: contact AT dearimgui dot com_<BR>**If your company is using Dear ImGui,
 
 (Recent-ish supporters with links)
 
-**Platinum-chocolate sponsors**
-- [Blizzard](https://careers.blizzard.com/en-us/openings/engineering/all/all/all/1)
-
 **Double-chocolate sponsors**
 - [BeamNG](https://www.beamng.com/game/)
+- [Blizzard](https://careers.blizzard.com/en-us/openings/engineering/all/all/all/1)
 - [Supercell](http://www.supercell.com)
 - NVIDIA
 - Ubisoft
 
 **Chocolate sponsors**
 - [G3Dvu](https://www.g3dvu.com)
+- [Aras Pranckevičius](http://aras-p.info/)
 - [Arkane Lyon](https://www.arkane-studios.com)
 - [Asobo Studio](https://www.asobostudio.com)
 - [Avalanche Studios Group](https://avalanchestudios.com)
@@ -35,7 +34,6 @@ _E-mail: contact AT dearimgui dot com_<BR>**If your company is using Dear ImGui,
 - [Pocketwatch Games](https://pocketwatchgames.com)
 - Activision
 - Adobe
-- Aras Pranckevičius
 - Epic
 - Google
 - RAD Game Tools
