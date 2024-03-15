@@ -434,6 +434,10 @@ Many more Node Editors at [#306](https://github.com/ocornut/imgui/issues/306).
 <BR> [github/aiekick/ImCoolBar](https://github.com/aiekick/ImCoolBar)
 <BR> <img src="https://github.com/aiekick/ImCoolBar/blob/DemoApp/doc/DemoApp.gif" width="500">
 
+**InAppGpuProfiler** : a ImGui based In App Gpu Profiler
+<BR> [github/aiekick/InAppGpuProfiler](https://github.com/aiekick/InAppGpuProfiler)
+<BR> <img src="https://github.com/aiekick/InAppGpuProfiler/raw/DemoApp/doc/breadcrumbtrail.gif" width="500">
+
 Also [Useful Widgets](https://github.com/ocornut/imgui/labels/useful%20widgets) Tag in Issues.
 
 # Third party repos
