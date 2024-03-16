@@ -47,3 +47,6 @@ _"From generic property list to very specific realtime tool UI, dear imgui cover
 
 _"Dear ImGui is hands down the best C++ GUI library I've ever used. It's easy to setup and integrate, the API is very intuitive, and the feature-set is broad and flexible. I couldn't imagine building our engine tools without it!"_
 <br>-Mobeen Fikree ([Vertex Pop](http://www.vertexpop.com/))
+
+_"Dear ImGUI is really bloat FREE but looks amazing! (and is even more flexible than Qt!) It is the BEST gui framework i've ever seen!"_
+<br>-Lucas G. (@lulu-games) - Developer of free Games
