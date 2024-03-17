@@ -1,0 +1,1 @@
+This section has been moved to [Funding](https://github.com/ocornut/imgui/wiki/Funding).
