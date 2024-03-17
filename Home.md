@@ -42,9 +42,9 @@ New to Dear ImGui? Check out the [[Getting Started guide|Getting-Started]].
 - [[FAQ (Frequently Asked Questions)|https://github.com/ocornut/imgui/blob/master/docs/FAQ.md]] (docs/FAQ.md)
 - [Homepage Readme](https://github.com/ocornut/imgui/blob/master/docs/README.md) (docs/README.md)
 - **[[Getting Started|Getting-Started]]**
+- **[[Funding & Sponsors|Funding]]** << If you use Dear ImGui as part of your business/work, please read.
 - [[Glossary|Glossary]]
 - [[Software using Dear ImGui|Software-using-dear-imgui]]
-- [[Funding & Sponsors|Funding]]
 - [[User quotes|Quotes]]
 - [[Upcoming changes|Upcoming-changes]] (~roadmap)
 - [[Tips|Tips]] (for people working _with_ dear imgui)
