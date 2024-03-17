@@ -28,7 +28,7 @@ You can support continued development and maintenance with one-off or recurring 
 
 ### Past and present supporters
 
-(Recent-ish supporters with links)
+(Recent years supporters with links)
 
 **Double-chocolate sponsors**
 - [BeamNG](https://www.beamng.com/game/)
