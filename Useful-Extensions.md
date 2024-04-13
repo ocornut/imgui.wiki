@@ -79,6 +79,10 @@ Many more Node Editors at [#306](https://github.com/ocornut/imgui/issues/306).
 
 # Plotting, Graph
 
+**HImGuiAnimation**: Create animations easily (2024)
+<BR> [github/Half-People/HImGuiAnimation](https://github.com/Half-People/HImGuiAnimation)
+<BR> ![](https://github.com/ocornut/imgui/assets/56476339/d67f49a5-810c-4ac3-8e53-1b17e225e0e9)
+
 **ImPlot**: Advanced 2D Plotting for Dear ImGui (2020-2023)
 <BR> [github/epezent/implot](https://github.com/epezent/implot)
 <BR> ![](https://user-images.githubusercontent.com/1193295/96738879-79ea1f80-13bf-11eb-8e96-97f4acc8b79d.png)
