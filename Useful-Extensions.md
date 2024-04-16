@@ -79,10 +79,6 @@ Many more Node Editors at [#306](https://github.com/ocornut/imgui/issues/306).
 
 # Plotting, Graph
 
-**HImGuiAnimation**: Create animations easily (2024)
-<BR> [github/Half-People/HImGuiAnimation](https://github.com/Half-People/HImGuiAnimation)
-<BR> ![](https://github.com/ocornut/imgui/assets/56476339/d67f49a5-810c-4ac3-8e53-1b17e225e0e9)
-
 **ImPlot**: Advanced 2D Plotting for Dear ImGui (2020-2023)
 <BR> [github/epezent/implot](https://github.com/epezent/implot)
 <BR> ![](https://user-images.githubusercontent.com/1193295/96738879-79ea1f80-13bf-11eb-8e96-97f4acc8b79d.png)
@@ -121,6 +117,10 @@ Many more Node Editors at [#306](https://github.com/ocornut/imgui/issues/306).
 **im-neo-sequencer** (2022)
 <BR> [gitlab/GroGy/im-neo-sequencer](https://gitlab.com/GroGy/im-neo-sequencer) / [discussion](https://github.com/ocornut/imgui/issues/4967)
 <BR> ![image](https://user-images.githubusercontent.com/8225057/230399492-3e20d754-50a1-4210-82b2-76d001c5c377.png)
+
+**HImGuiAnimation**: Create animations easily (2024)
+<BR> [github/Half-People/HImGuiAnimation](https://github.com/Half-People/HImGuiAnimation)
+<BR> ![](https://github.com/ocornut/imgui/assets/56476339/d67f49a5-810c-4ac3-8e53-1b17e225e0e9)
 
 # File Browsers / File Dialog
 
