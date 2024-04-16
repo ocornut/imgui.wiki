@@ -274,6 +274,9 @@ Many more Node Editors at [#306](https://github.com/ocornut/imgui/issues/306).
 <BR> [github/ggerganov/imgui-ws](https://github.com/ggerganov/imgui-ws)
 <BR> ![](https://user-images.githubusercontent.com/1193295/103754230-62105800-500c-11eb-9540-8dc7b6ad59c9.png)
 
+**ImGui_WS**: Unreal ImGui_WS plugin provides the ability to display debugging information from the unreal engine on remote web pages and also supports packaged games. (2024)
+<BR> [github/Eragon-Brisingr/ImGui_WS](https://github.com/Eragon-Brisingr/ImGui_WS)
+
 **RemoteImGui**: send vertices over the network (2014-2022)
 <BR> [github/JordiRos/remoteimgui](https://github.com/JordiRos/remoteimgui)
 
