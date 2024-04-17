@@ -56,7 +56,7 @@ New to Dear ImGui? Check out the [[Getting Started guide|Getting-Started]].
 - [Github Issues](https://github.com/ocornut/imgui/issues): for feature requests, bug reports, feedback, code snippets, etc. Searching there is recommended as many topics have been discussed and referenced already! Also see [Labels](https://github.com/ocornut/imgui/labels) for categorized issues.
 - [How to open an Issue or Pull Request #2261](https://github.com/ocornut/imgui/issues/2261)
 - [[Help wanted|Help-wanted]]
-- [Gallery threads](https://github.com/ocornut/imgui/issues/6897) / [Gallery Label](https://github.com/ocornut/imgui/labels/gallery): Post your screenshots / code here
+- [Gallery threads](https://github.com/ocornut/imgui/issues/7503) / [Gallery Label](https://github.com/ocornut/imgui/labels/gallery): Post your screenshots / code here
 
 ### Demo, Examples
 
