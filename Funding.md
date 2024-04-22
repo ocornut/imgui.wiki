@@ -58,6 +58,7 @@ You can support continued development and maintenance with one-off or recurring 
 - RAD Game Tools
 
 **Salty-caramel sponsors**
+- [Remedy Entertainment](https://www.remedygames.com)
 - [Mobigame](https://www.mobigame.net)
 - [Wonderland Engine](https://wonderlandengine.com/)
 - [Terrible Toybox](https://terribletoybox.com/)
@@ -75,7 +76,6 @@ You can support continued development and maintenance with one-off or recurring 
 - Nadeo
 - Next Level Games
 - Recognition Robotics
-- Remedy Entertainment
 - Unit 2 Games
 
 **Patreon supporters (2015-2019) <3**
