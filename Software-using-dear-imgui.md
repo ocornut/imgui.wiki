@@ -56,6 +56,7 @@ Help us complete this list!
 | Game | Crossout | Targem Games | | [web](https://crossout.net) / [shot](https://user-images.githubusercontent.com/8225057/51042368-65f37600-15bc-11e9-99cf-36e9f9822610.jpg)
 | Game | Cultist Astronaut | | | [steam](https://store.steampowered.com/app/1834700/Cultist_Astronaut/)
 | Game | Cyberpunk 2077 | CD Projekt Red | | [homepage](https://www.cyberpunk.net/)
+| Game | Dandan Z | Retsuzan | | [steam](https://store.steampowered.com/app/2729430/DANDAN_Z/)
 | Game | DCS World | Eagle Dynamics | | [homepage](https://www.digitalcombatsimulator.com/)
 | Game | Deathloop | **Arkane Studios** | | [homepage](https://bethesda.net/fr/game/deathloop)
 | Game | Deformers | Ready at Dawn | | [homepage](https://www.deformers.com/)
