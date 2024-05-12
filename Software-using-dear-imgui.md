@@ -80,7 +80,8 @@ Help us complete this list!
 | Game | Erica | Flavourworks | | [ps store](https://store.playstation.com/fr-fr/product/EP9000-CUSA11882_00-ERICA00000000000) / [credits](https://www.mobygames.com/game/playstation-4/erica/credits)
 | Game | Euro Truck Simulator 2 | SCS Software | | [video](https://www.youtube.com/watch?v=rx43bLMZmxU)
 | Game | Exoplanet: First Contact | | [steam](https://store.steampowered.com/app/531660/Exoplanet_First_Contact)
-| Game | F1® 22 | Codemasters | | [steam](https://store.steampowered.com/app/1692250/F1_22)l
+| Game | F1® 22 | Codemasters | | [steam](https://store.steampowered.com/app/1692250/F1_22)
+| Game | F1® 23 | Codemasters | | [steam](https://store.steampowered.com/app/2108330/F1_23)
 | Game | F1 Manager 2022 | Frontier | | [homepage](https://www.f1manager.com)
 | Game | Fallout 76 | Bethesda | | [homepage](https://fallout.bethesda.net) / [shot](https://user-images.githubusercontent.com/4228359/41322748-b9756e6e-6e78-11e8-8dfc-9a3437c1fd1a.png) 
 | Game | FIA European Truck Racing Championship | N-Racing | | |
