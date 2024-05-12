@@ -206,6 +206,7 @@ Help us complete this list!
 | Game | Tortuga - A Pirate's Tale | Gaming Minds | | [store](https://store.epicgames.com/en-US/p/tortuga-a-pirates-tale-e02635)
 | Game | TT Isle of Man: Ride of the Edge | **Kylotonn** | 💛 | [shots](https://github.com/ocornut/imgui/issues/1269#issuecomment-322049726)
 | Game | Unravel Two | Coldwood Interactive | | [shot](https://user-images.githubusercontent.com/8225057/41195062-e06fcb4e-6c26-11e8-9ef3-0a00c9541029.jpg)
+| Game | Victoria 3 | Paradox | | [steam](https://store.steampowered.com/app/529340/Victoria_3)
 | Game | Voxlands | VoxRay Games | | [steam](https://store.steampowered.com/app/2283580/Voxlands/)
 | Game | V-Rally 4 | **Kylotonn** | 💛 | 
 | Game | VRMONLINE-NX | | | [homepage](https://vrmcloud.net/nx/beta) 
