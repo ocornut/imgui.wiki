@@ -194,6 +194,7 @@ Help us complete this list!
 | Game | Tearaway | **Media Molecule** | 💛 | [homepage](http://tearaway.mediamolecule.com/)
 | Game | Tearaway Unfolded | **Media Molecule** | 💛 | [homepage](http://tearaway.mediamolecule.com/) / [shots](https://github.com/ocornut/imgui/issues/539#issuecomment-193710713)
 | Game | Teardown | Tuxedo Labs | | [homepage](http://teardowngame.com) / [shot](https://user-images.githubusercontent.com/8225057/79001463-d3d77600-7b4e-11ea-9d7c-7469157f5feb.jpg)
+| Game | Terminator: Dark Fate - Defiance | Slitherine | | [steam](https://store.steampowered.com/app/1839950/Terminator_Dark_Fate__Defiance)
 | Game | Territory Control 2 | | | [steam](https://store.steampowered.com/app/690290/Territory_Control_2/)
 | Game | The Big Catch | Filet Group | | [shots](https://github.com/ocornut/imgui/issues/5243#issuecomment-1258825665)
 | Game | The Riftbreaker: Prologue | EXOR Studios | | [steam](https://store.steampowered.com/app/1293860/The_Riftbreaker_Prologue/)
