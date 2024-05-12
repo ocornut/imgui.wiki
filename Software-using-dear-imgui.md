@@ -137,6 +137,7 @@ Help us complete this list!
 | Game | Overwatch 2 | **Blizzard** | 💛 | [blog](https://playoverwatch.com/en-us/news/23674944/) / [shot](https://user-images.githubusercontent.com/8225057/121402149-d784a980-c959-11eb-8617-b3e41c60c8c5.jpg)
 | Game | Oxygen Not Included | Klei || [steam](https://store.steampowered.com/app/457140/Oxygen_Not_Included)
 | Game | Palworld | Pocketpair || [steam](https://store.steampowered.com/app/1623730/Palworld/) / [shots](https://twitter.com/perchbird_/status/1748421087635861747)
+| Game | Paperhead | | | [steam](https://store.steampowered.com/app/2680280/PAPERHEAD/)
 | Game | Particubes | | | [homepage](https://particubes.com/) / [shots](https://github.com/ocornut/imgui/issues/3075#issuecomment-604307758)
 | Game | Path of Exile Legion | Grinding Gear Games | 💛 | [homepage](https://www.pathofexile.com/legion) / [video](https://github.com/ocornut/imgui/issues/2529#issuecomment-494933892)
 | Game | Penny's Big Breakaway | Evening Star | | [homepage](https://eveningstar.studio/games.html)
