@@ -204,7 +204,7 @@ Help us complete this list!
 | Game | Tom Clancy's Ghost Recon Breakpoint | **Ubisoft** | 💛 | [homepage](https://ghost-recon.ubisoft.com/game/en-us/breakpoint)
 | Game | Tom Clancy's Rainbow Six Siege | **Ubisoft** | 💛 | [blog](https://montreal.ubisoft.com/en/ubisoft-sponsors-user-interface-library-for-c-dear-imgui/) / [shots](https://github.com/ocornut/imgui/issues/2847#issuecomment-567692465)
 | Game | Tortuga - A Pirate's Tale | Gaming Minds | | [store](https://store.epicgames.com/en-US/p/tortuga-a-pirates-tale-e02635)
-| Game | Total War: Three Kingdoms | | | [steam](https://store.steampowered.com/app/779340/Total_War_THREE_KINGDOMS)
+| Game | Total War: Three Kingdoms | Creative Assembly | | [steam](https://store.steampowered.com/app/779340/Total_War_THREE_KINGDOMS)
 | Game | TT Isle of Man: Ride of the Edge | **Kylotonn** | 💛 | [shots](https://github.com/ocornut/imgui/issues/1269#issuecomment-322049726)
 | Game | Unravel Two | Coldwood Interactive | | [shot](https://user-images.githubusercontent.com/8225057/41195062-e06fcb4e-6c26-11e8-9ef3-0a00c9541029.jpg)
 | Game | Victoria 3 | Paradox | | [steam](https://store.steampowered.com/app/529340/Victoria_3)
