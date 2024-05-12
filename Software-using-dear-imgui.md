@@ -444,6 +444,7 @@ Help us complete this list!
 | App | Tug | @kyle-sylvestre | | [github](https://github.com/kyle-sylvestre/Tug)
 | App | Tweet2Doom | @ggerganov | | [homepage](https://tweet2doom.github.io/)
 | App | TwoTriangles | @fabioarnold | | [github](https://github.com/fabioarnold/TwoTriangles)
+| App | Typechart Studio | | | [steam](https://store.steampowered.com/app/2332940/Typechart_Studio)
 | App | Unknown tool | @thedmd | | [shot](https://github.com/ocornut/imgui/issues/772#issuecomment-244512595)
 | App | Unknown tool | @r-lyeh | | [shot](https://github.com/ocornut/imgui/issues/772#issuecomment-239956235)
 | App | Unknown tool | @invghost | | [shot](https://github.com/ocornut/imgui/issues/772#issuecomment-257132835)
