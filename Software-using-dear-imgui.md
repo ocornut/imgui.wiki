@@ -23,7 +23,7 @@ Help us complete this list!
 | Game | Age of Empires II: Definitive Edition | | | [steam](https://store.steampowered.com/app/813780/Age_of_Empires_II_Definitive_Edition/)
 | Game | Age of Empires III: Definitive Edition | | | [steam](https://store.steampowered.com/app/933110/Age_of_Empires_III_Definitive_Edition)
 | Game | Agents of Mayhem | Volition | | [homepage](https://www.aomthegame.com/)
-| Game | Alan Wake 2 | Remedy Entertainment | | [shots](https://github.com/ocornut/imgui/issues/6478#issuecomment-1706218873)
+| Game | Alan Wake 2 | **Remedy Entertainment** | 💛 | [shots](https://github.com/ocornut/imgui/issues/6478#issuecomment-1706218873)
 | Game | Apex Legends | EA | | [homepage](https://www.ea.com/games/apex-legends)
 | Game | A Plague Tale: Requiem | **Asobo** | 💛 | [homepage](https://www.focus-entmt.com/en/games/a-plague-tale-requiem)
 | Game | American Truck Simulator | | | [steam](https://store.steampowered.com/app/270880/American_Truck_Simulator/)
@@ -70,7 +70,7 @@ Help us complete this list!
 | Game | Door Kickers 2 | KillHouse | | [video](https://twitter.com/inthekillhouse/status/1243610799979089921)
 | Game | Dreams | **Media Molecule** | 💛 | [homepage](http://dreams.mediamolecule.com) / [shot](https://github.com/ocornut/imgui/assets/8225057/e9629b4c-33c9-4bcd-bec1-4c7fc9faba8b) |
 | Game | Druidstone: The Secret of the Menhir Forest | **Ctrl Alt Ninja** | 💛 | [credits](https://www.mobygames.com/game/windows/druidstone-the-secret-of-the-menhir-forest/credits)
-| Game | Ducky's Delivery Service | | [steam](https://store.steampowered.com/app/2080970/Duckys_Delivery_Service/)
+| Game | Ducky's Delivery Service | | | [steam](https://store.steampowered.com/app/2080970/Duckys_Delivery_Service/)
 | Game | Dual Universe | Novaquark | | [homepage](https://www.dualthegame.com) / [video](https://www.youtube.com/watch?v=WTvT4BAg7RI) |
 | Game | Dungeons of Everchange | Dark Gnosis | | [homepage](http://www.darkgnosis.com/game/dungeons-of-everchange/) / [shots](https://github.com/ocornut/imgui/issues/1607#issuecomment-387039874) |
 | Game | Earthblade | Extremely OK Games | | [shot](https://user-images.githubusercontent.com/8225057/179963524-c42cbee7-7b95-4882-9fe3-def07de0b8e4.jpg)
@@ -79,7 +79,7 @@ Help us complete this list!
 | Game | Endless Fables 3: Dark Moor | Sunward Games | | [steam](https://store.steampowered.com/app/867050/Endless_Fables_3_Dark_Moor/)
 | Game | Erica | Flavourworks | | [ps store](https://store.playstation.com/fr-fr/product/EP9000-CUSA11882_00-ERICA00000000000) / [credits](https://www.mobygames.com/game/playstation-4/erica/credits)
 | Game | Euro Truck Simulator 2 | SCS Software | | [video](https://www.youtube.com/watch?v=rx43bLMZmxU)
-| Game | Exoplanet: First Contact | | [steam](https://store.steampowered.com/app/531660/Exoplanet_First_Contact)
+| Game | Exoplanet: First Contact | | | [steam](https://store.steampowered.com/app/531660/Exoplanet_First_Contact)
 | Game | F1® 22 | Codemasters | | [steam](https://store.steampowered.com/app/1692250/F1_22)
 | Game | F1® 23 | Codemasters | | [steam](https://store.steampowered.com/app/2108330/F1_23)
 | Game | F1 Manager 2022 | Frontier | | [homepage](https://www.f1manager.com)
