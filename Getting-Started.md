@@ -56,7 +56,7 @@ In the case of your example application, we explicitly attempt to synchronize to
 - (3) Add files to your project or build system of your choice, so they get compiled and linked into your app.
    - Add all source files in the root folder: `imgui/{*.cpp,*.h}`.
    - Add selected `imgui/backends/imgui_impl_xxxx{.cpp,.h}` files corresponding to the technology you use from the `imgui/backends/` folder (e.g. if your app uses SDL2 + DirectX11, add `imgui_impl_sdl2.cpp`, `imgui_impl_dx11.cpp` etc.). If your engine uses multiple APIs you may include multiple backends.
-   - Visual Studio users: Add `misc/debugger/imgui.natvis` and `misc/debugger/imgui.natstepfilter` to improve the debugging experience.
+   - Visual Studio users: Add `misc/debuggers/imgui.natvis` and `misc/debuggers/imgui.natstepfilter` to improve the debugging experience.
    - std::string users: Add `misc/cpp/imgui_stdlib.*` to easily use InputText with std::string.
 
 **If your application already uses the API you pulled the backends for, things should compile and link already.**
