@@ -1,8 +1,8 @@
 ## Index
 
 - [Binding Generators](#binding-generators)
-- [Language Bindings](#language-bindings)
-- [Framework/Engine Backends](#frameworkengine-backends)
+- [Language Bindings](#language-bindings) (C, C#, Rust & many more)
+- [Framework/Engine Backends](#frameworkengine-backends) (Unreal, Unity, Godot & many more)
 - [Miscellaneous](#Miscellaneous)
 - [Ports, Rewrites, Clones](#ports-rewrites-clones)
 
