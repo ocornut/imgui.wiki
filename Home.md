@@ -2,6 +2,8 @@ Welcome to the Dear ImGui wiki! Feel free to edit and contribute!
 
 New to Dear ImGui? Check out the [[Getting Started guide|Getting-Started]].
 
+Unfortunately [GitHub is actively preventing from search engines from indexing wikis](https://github.com/orgs/community/discussions/4992). There are third-party crawlable mirrors (e.g. https://github-wiki-see.page/m/ocornut/imgui/wiki) but Google is doing a poor job surfacing the information. DuckDuckGo or Bing may occasionally do a better job.
+
 # Index
 
 - [General](#general)
