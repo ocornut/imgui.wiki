@@ -73,7 +73,7 @@ Many more Node Editors at [#306](https://github.com/ocornut/imgui/issues/306).
 
 # Memory Editors
 
-**imgui_memory_editor**: hexadecinal editor (2017-2022)
+**imgui_memory_editor**: hexadecimal editor (2017-2022)
 <BR> [github/ocornut/imgui_club](https://github.com/ocornut/imgui_club)
 <BR> ![](https://user-images.githubusercontent.com/1193295/96868227-081cdf00-146e-11eb-996b-35134ba8bd3c.png)
 
