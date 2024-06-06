@@ -84,6 +84,8 @@ In ImGuiSelectionBasicStorage we:
 Many combinations are possible depending on how you prefer to store your items and how you prefer to store your selection.
 When your application settles on a choice, you may want to get rid of this indirection layer and do your own thing.
 
+(In theory, for maximum abstraction, this class could contains AdapterIndexToUserData() and AdapterUserDataToIndex() functions as well, but because we mostly use indices in SetNextItemSelectionUserData(), we omit those indirection for clarity.)
+
 ----
 
 ### Main API
