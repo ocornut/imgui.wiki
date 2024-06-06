@@ -3,6 +3,21 @@
 
 ![Multi-Select](https://github.com/ocornut/imgui/assets/8225057/442d5689-3e91-4771-9e25-498fbeb9ea32)
 
+### Index
+
+- [Overview](#Overview)
+- [Features](#Features)
+- [Demo Code](#demo-code)
+- [Principal APIs](#principal-apis)
+- [Typical usage flow](#typical-usage-flow)
+- [About ImGuiSelectionUserData](#about-imguiselectionuserdata)
+- [Using ImGuiSelectionBasicStorage helper](#using-ImGuiSelectionBasicStorage-helper)
+- [Using ImGuiSelectionExternalStorage helper](#using-ImGuiSelectionExternalStorage-helper)
+
+----
+
+### Overview
+
 - **This system implements standard multi-selection idioms** (CTRL+Mouse/Keyboard, SHIFT+Mouse/Keyboard, etc) and supports a clipper being used. Handling this manually and correctly is tricky, this is why we provide the functionality. If you don't need SHIFT+Mouse/Keyboard range-select + clipping, you could technically implement a simple form of multi-selection yourself, by reacting to click/presses on Selectable() items.
 - TreeNode(), Selectable(), Checkbox() are supported but custom widgets may use it as well.
 - **In the spirit of Dear ImGui design, your code owns actual selection data**. This is designed to allow all kinds of selection storage you may use in your application e.g. external selection (set/map/hash), intrusive selection (bool inside your objects) etc.
@@ -18,7 +33,12 @@
 - Compatible with ImGuiListClipper.
 - Compatible with drag and drop idioms.
 - `ImGuiSelectionBasicStorage` helper used by demos and for quick-start/convenience. Advanced users may bypass it.
-- Demos in `Widgets->Selection State & Multi-Select` and `Examples->Assets Browser`.
+- `ImGuiSelectionExternalStorage` helper used to easily wire multi-select to existing randomly accessible storage.
+
+### Demo Code
+
+Always refer to demo code for usage.
+Demos are in `Demo->Widgets->Selection State & Multi-Select` and `Demo->Examples->Assets Browser`.
 
 ### Principal APIs
 
@@ -64,7 +84,7 @@ enum ImGuiSelectionRequestType
 };
 ```
 
-### TL;DR;
+### Typical usage flow
 
 - Identify submitted items with `SetNextItemSelectionUserData()`, most likely using an index into your current data-set.
 - Store and maintain actual selection data using persistent object identifiers.
@@ -79,6 +99,8 @@ enum ImGuiSelectionRequestType
   - (6) Honor request list (SetAll/SetRange requests) by updating your selection data. Same code as Step 2.
   - If you submit all items (no clipper), Step 2 and 3 are optional and will be handled by each item themselves. It is fine to always honor those steps.
 
+----
+
 ### About ImGuiSelectionUserData
 
 - For each item is it submitted by your call to `SetNextItemSelectionUserData()`.
@@ -92,6 +114,8 @@ enum ImGuiSelectionRequestType
 - As most users will want to store an index, for convenience and to reduce confusion we use ImS64 instead of void*,
   being syntactically easier to downcast. Feel free to reinterpret_cast and store a pointer inside.
 - If you need to wrap this API for another language/framework, feel free to expose this as 'int' if simpler.
+
+----
 
 ### Using ImGuiSelectionBasicStorage helper
 
@@ -135,3 +159,10 @@ In ImGuiSelectionBasicStorage we:
 
 Many combinations are possible depending on how you prefer to store your items and how you prefer to store your selection.
 When your application settles on a choice, you may want to get rid of this indirection layer and do your own thing.
+
+----
+
+### Using ImGuiSelectionExernalStorage helper
+
+Optional helper to apply multi-selection requests to existing randomly accessible storage.
+Convenient if you want to quickly wire multi-select API on e.g. items storing their own selection state, or an array of bools.
