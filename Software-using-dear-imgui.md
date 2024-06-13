@@ -330,6 +330,7 @@ Help us complete this list!
 | App | ImChip8 | | | [github](https://github.com/uafio/ImChip8)
 | App | ImGuiFontStudio | @aiekick | | [github](https://github.com/aiekick/ImGuiFontStudio)
 | App | ImHex | @WerWolv | | [github](https://github.com/WerWolv/ImHex) / [shot](https://user-images.githubusercontent.com/8225057/100979084-9e4f2500-3543-11eb-99f4-e9323863d7c0.png)
+| App | ImNES | @gordnzhou | | [github](https://github.com/gordnzhou/imnes-emulator)
 | App | ImPlay Media Player | @tsl0922 | | [github](https://github.com/tsl0922/ImPlay)
 | App | IMX HSV SDK | | | [ref](https://www.macnica.co.jp/business/semiconductor/manufacturers/d46d52bee416f49ef840e92e875642ae_9.pdf)
 | App | Inochi2D | @LunaTheFoxgirl | | [github](https://github.com/Inochi2D/inochi2d) / [shot](https://user-images.githubusercontent.com/7032834/122651408-ec6ef300-d138-11eb-93f6-af216aa32aa8.png)
