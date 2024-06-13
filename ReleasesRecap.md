@@ -2,19 +2,19 @@ This is a very synthetic recap of some features, but most individual releases ha
 
 - [v1.90.8](https://github.com/ocornut/imgui/releases/tag/v1.90.8): scroll by page, empty scalar input fields & many more
 - [v1.90.7](https://github.com/ocornut/imgui/releases/tag/v1.90.7): macos cmd<>ctrl, macos ctrl+click, shortcut(), input routing policies & many more
-- [v1.90.6](https://github.com/ocornut/imgui/releases/tag/v1.90.6): extend default window cliprect, webgpu-native/dawn & many more
-- [v1.90.5](https://github.com/ocornut/imgui/releases/tag/v1.90.5): concave fill functions & many more
-- [v1.90.4](https://github.com/ocornut/imgui/releases/tag/v1.90.4): debug item picker, angled headers & many more
+- [v1.90.6](https://github.com/ocornut/imgui/releases/tag/v1.90.6): extend default window cliprect, tables, webgpu-native/dawn, backends & many more
+- [v1.90.5](https://github.com/ocornut/imgui/releases/tag/v1.90.5): concave fill functions, windows, menus/popups & many more
+- [v1.90.4](https://github.com/ocornut/imgui/releases/tag/v1.90.4): debug item picker, angled headers, popups, many more
 - [v1.90.3](https://github.com/ocornut/imgui/releases/tag/v1.90.3): sdl gamepad improvements & many more
-- [v1.90.2](https://github.com/ocornut/imgui/releases/tag/v1.90.2): nav activation feedback, nav fixes, popup no reopen, debug break tools, input text reload from buf & many more
-- [v1.90.1](https://github.com/ocornut/imgui/releases/tag/v1.90.1): debug tools, unfiltered text inputs in scalar inputs, glfw emscripten & many more
-- [v1.90](https://github.com/ocornut/imgui/releases/tag/v1.90): resizable child windows, table angle headers, separator tweaks, font rasterizer density, extra key enums, ellipses, simpler vulkan texture setup & many more
-- [v1.89.9](https://github.com/ocornut/imgui/releases/tag/v1.89.9): clipper IncludeItemByIndex() & many more
-- [v1.89.8](https://github.com/ocornut/imgui/releases/tag/v1.89.8): svg font icons w/ imgui_freetype+lunasvg, easier imdrawdata amends & many more
-- [v1.89.7](https://github.com/ocornut/imgui/releases/tag/v1.89.7): tooltips and hover tests with delay and stationary checks, overlapping items fixes & many more
-- [v1.89.6](https://github.com/ocornut/imgui/releases/tag/v1.89.6): nav record preferred per-axis pos, sdlrenderer3 & many more 
-- [v1.89.5](https://github.com/ocornut/imgui/releases/tag/v1.89.5): nav triggered scroll bubble up to parent, io queue tweaks for touch inputs & many more
-- [v1.89.4](https://github.com/ocornut/imgui/releases/tag/v1.89.4): proper nav tabbing, courtesy math operators in imgui.h & many more
+- [v1.90.2](https://github.com/ocornut/imgui/releases/tag/v1.90.2): nav activation feedback, nav, popup no reopen, debug break tools, input text reload from buf, backends & many more
+- [v1.90.1](https://github.com/ocornut/imgui/releases/tag/v1.90.1): debug tools, unfiltered text inputs in scalar inputs, drags, sliders, glfw emscripten, backends & many more
+- [v1.90](https://github.com/ocornut/imgui/releases/tag/v1.90): resizable child windows, separators, tables angle headers & fixes, listbox, font rasterizer density, extra key enums, ellipses, simpler vulkan texture setup & many more
+- [v1.89.9](https://github.com/ocornut/imgui/releases/tag/v1.89.9): tables, clipper & many more
+- [v1.89.8](https://github.com/ocornut/imgui/releases/tag/v1.89.8): svg font icons w/ imgui_freetype+lunasvg, easier imdrawdata amends, tables, scrolling & many more
+- [v1.89.7](https://github.com/ocornut/imgui/releases/tag/v1.89.7): tooltips and hover tests with delay and stationary checks, overlapping items & many more
+- [v1.89.6](https://github.com/ocornut/imgui/releases/tag/v1.89.6): nav record preferred per-axis pos, sdlrenderer3, backends & many more 
+- [v1.89.5](https://github.com/ocornut/imgui/releases/tag/v1.89.5): nav triggered scroll bubble up to parent, io queue tweaks for touch inputs, inputtext, ime, backends & many more
+- [v1.89.4](https://github.com/ocornut/imgui/releases/tag/v1.89.4): proper nav tabbing, courtesy math operators in imgui.h, overlapping drag and drop targets, backends & many more
 - [v1.89.3](https://github.com/ocornut/imgui/releases/tag/v1.89.3): SeparatorText(), mouse wheel fixes, sdl3 backend & many more
 - [v1.89.2](https://github.com/ocornut/imgui/releases/tag/v1.89.2): tables nav works with frozen rows & many more
 - [v1.89.1](https://github.com/ocornut/imgui/releases/tag/v1.89.1): fixes & many more
