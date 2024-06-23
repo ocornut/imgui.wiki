@@ -4,7 +4,7 @@ Your contributions are keeping this project good. Dear ImGui is used by [many pr
 
 Dear ImGui has first been conceptualized and prototyped in 2012, first released and developed as a side-project from 2014, then became my main focus from the end of 2017. Thanks to sponsors, in 2020, we poured ~2500 hours of work into Dear ImGui R&D. In 2021 ~1600 hours.
 
-Dear ImGui in 2024 is incredibly more powerful and versatile than Dear ImGui was 2014. We are committed to keep improving the software while keeping it sane, optimal, flexible, respectful to the user. Every engineering teams will benefit from it. 
+Dear ImGui in 2024 is incredibly more powerful and versatile than Dear ImGui was 2014. We are committed to keep improving the software while keeping it sane, optimal, flexible, respectful to the user. Every engineering team will benefit from it. 
 
 We are consistently doing R&D and sitting on unfinished features needing work. 
 
