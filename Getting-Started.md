@@ -1,6 +1,6 @@
 ## Index
 
-(I was here)
+(this is goofy)
 
 - [Preamble](#preamble)
 - [Game Loop?](#game-loop)
