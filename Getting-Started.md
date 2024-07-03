@@ -1,5 +1,7 @@
 ## Index
 
+(I was here)
+
 - [Preamble](#preamble)
 - [Game Loop?](#game-loop)
 - [Compiling/Linking](#compilinglinking)
