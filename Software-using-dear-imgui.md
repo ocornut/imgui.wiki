@@ -394,7 +394,7 @@ Help us complete this list!
 | App | Old School Player | @notnotme | | [github](https://github.com/notnotme/osp) / [shot](https://user-images.githubusercontent.com/3787595/79979969-abcb0980-84a2-11ea-8516-1f0be79badf6.png)
 | Engine | Open 3D Engine | | | [github](https://github.com/o3de/o3de)
 | App | OpenBoardView | | | [homepage](http://openboardview.org)
-| App | OpenPlanet | | | [homepage](https://openplanet.dev/) / [shots](https://github.com/ocornut/imgui/issues/1269#issuecomment-359883857)
+| App | Openplanet | | | [homepage](https://openplanet.dev/) / [shots](https://github.com/ocornut/imgui/issues/1269#issuecomment-359883857)
 | App | openMSX | | | [github](https://github.com/openMSX/openMSX)
 | App | OpenSim Creator | | | [github](https://github.com/ComputationalBiomechanicsLab/opensim-creator) / [shot](https://user-images.githubusercontent.com/8225057/220927964-3febebcc-a786-4a82-8851-0ed91da15d6a.png)
 | App | OpenSpace | | | [homepage](https://www.openspaceproject.com) / [github](https://github.com/OpenSpace/OpenSpace)
