@@ -2,7 +2,7 @@ Welcome to the Dear ImGui wiki! Feel free to edit and contribute!
 
 New to Dear ImGui? Check out the [[Getting Started guide|Getting-Started]].
 
-Searching: unfortunately [GitHub is actively preventing search engines from indexing editable wikis](https://github.com/orgs/community/discussions/4992) (<- please upvote). There are third-party crawlable mirrors (e.g. https://github-wiki-see.page/m/ocornut/imgui/wiki) but Google is doing a poor job sfacing the information. DuckDuckGo or Bing may occasionally do a better job. You can also use GitHub search bar above.
+Searching: unfortunately [GitHub is actively preventing search engines from indexing editable wikis](https://github.com/orgs/community/discussions/4992) (<- please upvote). There are third-party crawlable mirrors (e.g. https://github-wiki-see.page/m/ocornut/imgui/wiki) but Google is doing a poor job sufficing the information. DuckDuckGo or Bing may occasionally do a better job. You can also use GitHub search bar above.
 
 # Index
 
