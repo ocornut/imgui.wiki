@@ -4,8 +4,10 @@ New to Dear ImGui? Check out the [[Getting Started guide|Getting-Started]].
 
 ----
 
+**2024-07: I have submitted a suggestion to GitHub to solve this problem: [#133123](https://github.com/orgs/community/discussions/133123). Please consider upvoting to help.**
+<BR>
 **2024-07: Editing is unfortunately now disabled because it is the only way for this wiki to be indexed by search engines**.
-<BR>Unfortunately [GitHub is actively preventing search engines from indexing editable wikis](https://github.com/orgs/community/discussions/4992) (<- please upvote). There are third-party crawlable mirrors (e.g. https://github-wiki-see.page/m/ocornut/imgui/wiki) but Google is doing a poor job surfacing the information. DuckDuckGo or Bing may occasionally do a better job, and the GitHub search bar exists. If you have meaningful edits to make please contact maintainers.
+<BR>Unfortunately [GitHub is actively preventing search engines from indexing editable wikis](https://github.com/orgs/community/discussions/4992). There are third-party crawlable mirrors (e.g. https://github-wiki-see.page/m/ocornut/imgui/wiki) but Google is doing a poor job surfacing the information. DuckDuckGo or Bing may occasionally do a better job, and the GitHub search bar exists. If you have meaningful edits to make please contact maintainers.
 <BR>We may need to move the Wiki elsewhere since GitHub is not cooperating by not allowing project owners to even e.g. add wiki editors. :(
 
 ----
