@@ -12,7 +12,7 @@ _(wiki editors: the images on this page are 500x250 pixels. please try to keep n
 - [Plotting, Graph](#plotting-graph)
 - [Curves, Animations, Gradients Editors](#curves-animations-gradients-editors)
 - [File Browsers / File Dialog](#file-browsers--file-dialog)
-- [Rich Text](#rich-text)
+- [Rich Text / Markdown](#rich-text--markdown)
 - [Input Method Editors (IME)](#input-method-editors-ime)
 - [Knobs](#knobs)
 - [Spinners](#spinners)
@@ -158,7 +158,7 @@ Many more Node Editors at [#306](https://github.com/ocornut/imgui/issues/306).
 <BR> [github/Flix01/imgui](https://github.com/Flix01/imgui/wiki/ImGui-Addons-Branch-Home)
 <BR> ![](https://user-images.githubusercontent.com/1193295/103753755-b8c96200-500b-11eb-95c0-3ff6ff19e78e.png)
 
-# Rich text
+# Rich text / Markdown
 
 **imgui_markdown**: Markdown for Dear ImGui (2019-2021)
 <BR> [github/juliettef/imgui_markdown](https://github.com/juliettef/imgui_markdown)
@@ -168,8 +168,9 @@ Many more Node Editors at [#306](https://github.com/ocornut/imgui/issues/306).
 <BR> [github/mekhontsev/imgui_md](https://github.com/mekhontsev/imgui_md)
 <BR> ![](https://user-images.githubusercontent.com/8225057/113867323-b0b9c380-97ae-11eb-9b8d-5a0583ccebed.png)
 
-**url/links**
-<BR> [gist/dougbinks](https://gist.github.com/dougbinks/ef0962ef6ebe2cadae76c4e9f0586c69#file-imguiutils-h-L228-L262)
+**url/hyperlinks**
+<BR> ~~[gist/dougbinks](https://gist.github.com/dougbinks/ef0962ef6ebe2cadae76c4e9f0586c69#file-imguiutils-h-L228-L262)~~
+<BR> Since 1.91.0 you can use `TextLink()`, `TextLinkOpenURL()`
 
 # Input Method Editors (IME)
 
