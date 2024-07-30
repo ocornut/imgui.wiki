@@ -59,6 +59,7 @@ You can support continued development and maintenance with one-off or recurring 
 **Salty-caramel sponsors**
 - [Remedy Entertainment](https://www.remedygames.com)
 - [Mobigame](https://www.mobigame.net)
+- [Sofistik](https://www.sofistik.com/en/company/about-us)
 - [Wonderland Engine](https://wonderlandengine.com/)
 - [Terrible Toybox](https://terribletoybox.com/)
 - [Tuxedo Labs](https://www.tuxedolabs.com/)
