@@ -10,6 +10,7 @@
 - [Example for DirectX12 users](#example-for-directx12-users)
 - [Example for SDL_Renderer users](#example-for-sdl_renderer-users)
 - [Example for Vulkan users](#example-for-vulkan-users)
+- [Loading from Memory](#loading-from-memory)
 - [About Texture Coordinates](#about-texture-coordinates)
 
 ## TL;DR;
@@ -872,6 +873,15 @@ RemoveTexture(&my_texture);
 
 
 ![image](https://user-images.githubusercontent.com/73446357/220857330-8f3b9349-487a-4c00-b5df-cd2720bd3536.png)
+
+##### [Return to Index](#index)
+
+----
+
+## Loading from Memory
+
+If instead of loading from a file you would like to load from memory, you can call `stbi_load_from_memory()` instead of `stbi_load()`. 
+All `LoadTextureFromFile()` function could be reworked to call `LoadTextureFromMemory()` which contains most of the code.
 
 ##### [Return to Index](#index)
 
