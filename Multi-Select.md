@@ -11,6 +11,7 @@ _The feature has been merged into master on July 18, 2024 (version 1.91.0 WIP)_
 - [Main API](#main-api)
 - [About ImGuiSelectionUserData](#about-imguiselectionuserdata)
 - [Using ImGuiSelectionExternalStorage helper](#using-ImGuiSelectionExternalStorage-helper)
+- [Using multi-select with trees](#using-multi-select-with-trees)
 
 ----
 
@@ -196,3 +197,12 @@ TL;DR;
 
 Optional helper to apply multi-selection requests to existing randomly accessible storage.
 Convenient if you want to quickly wire multi-select API on e.g. items storing their own selection state, or an array of bools.
+
+----
+
+### Using multi-select with trees
+
+We do provide a demo, however, **THIS IS CURRENTLY NOT SIMPLE**.
+<BR>Next version after 1.91, I aim to provide better idioms and examples for dealing with trees.
+
+![multiselect_trees](https://github.com/user-attachments/assets/981d1340-547a-4835-96ef-962331945717)
