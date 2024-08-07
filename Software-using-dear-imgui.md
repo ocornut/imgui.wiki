@@ -328,6 +328,7 @@ Help us complete this list!
 | App | OpenDiablo 2 HellSpawner | | | [github](https://github.com/OpenDiablo2/HellSpawner)
 | App | IceSL | Loria | | [homepage](http://shapeforge.loria.fr/icesl/)
 | App | IFStile | | | [homepage](https://ifstile.com)
+| App | IKEA Stråla Editor | IKEA | | [video](https://youtu.be/Kup0d4Te3n0?si=hfL0MAUdbhnFVnjX&t=882)
 | App | ImChip8 | | | [github](https://github.com/uafio/ImChip8)
 | App | ImGuiFontStudio | @aiekick | | [github](https://github.com/aiekick/ImGuiFontStudio)
 | App | ImHex | @WerWolv | | [github](https://github.com/WerWolv/ImHex) / [shot](https://user-images.githubusercontent.com/8225057/100979084-9e4f2500-3543-11eb-99f4-e9323863d7c0.png)
