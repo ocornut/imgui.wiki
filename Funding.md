@@ -22,9 +22,9 @@ But we can only keep doing that and move forward with continued support.
 
 - You can support continued development and maintenance via invoiced sponsoring.
 - You can support continued development and maintenance via invoiced technical support, enterprise support, maintenance contracts. Your engineering team will be able to reach us directly, save time, minimize issues and tech debts, get prioritized bug fixes, and benefit from all sorts of technical support. 
-- You may purchase commercial licenses for [Dear ImGui Test Engine](https://github.com/ocornut/imgui_test_engine), which is a separate project, useful if you want to automate processing and testing in your engine or game. Its licensing scheme is designed to support funding the main library.
+- You may purchase commercial licenses for [Dear ImGui Test Engine](https://github.com/ocornut/imgui_test_engine), which is a separate project, useful if you want to automate processing and testing in your engine or game. Its licensing scheme is designed to support funding the main library. Purchasing it doesn't force you use it thoroughly ;)
 
-_E-mail: omar AT dearimgui dot com_<BR>**If your company is using Dear ImGui, please consider reaching out today to say hello!**. All B2B transactions are invoiced and handled by [Disco Hello](https://www.discohello.com/). We are disclosed for variety of closed systems and work with several major game studios and non-game businesses.
+_E-mail: omar AT discohello dot com_<BR>**If your company is using Dear ImGui, please consider reaching out today to say hello!**. All B2B transactions are invoiced and handled by [Disco Hello](https://www.discohello.com/). We are disclosed for variety of closed systems and work with several major game studios and non-game businesses.
 
 ### How to financially support Dear ImGui? (Individuals)
 
