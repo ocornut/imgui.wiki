@@ -78,7 +78,7 @@ You can support continued development and maintenance with one-off or recurring 
 - Recognition Robotics
 - Unit 2 Games
 
-**Patreon supporters (2015-2019) <3**
+### Patreon supporters (2015-2019) <3
 
 From November 2014 to December 2019, the development of Dear ImGui has been financially supported by generous users on Patreon. Here's a list of those supporters, roughly ordered by joining date (some people opted out of this list, please reach out to be added/removed). (Note that the sponsoring levels here don't match the ones used for corps above)
 
