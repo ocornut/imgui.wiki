@@ -225,11 +225,8 @@ Many more Node Editors at [#306](https://github.com/ocornut/imgui/issues/306).
 
 # GUI/Layout Editor/Generator
 
-**HImGuiEditor (2020-2023 The purpose is to make editing ImGui clearer and easier for users. thus speeding up development)**
-<BR> [issue #6157](https://github.com/ocornut/imgui/issues/6157) / [GitHub/HalfPeople/HImGuiEditor](https://github.com/Half-People/HImGuiEditor/tree/main)
-<BR> ![](https://github.com/ocornut/imgui/assets/56476339/1d8c2942-9c41-4a48-a942-7cdb6acfc384)
-
 **ImRAD** (2023-2024)
+<BR> _ImRAD is a GUI builder for the ImGui library. It generates and parses C++ code which can be directly used in your application._
 <BR> [github/tpecholt/imrad](https://github.com/tpecholt/imrad)
 <BR> ![](https://github.com/user-attachments/assets/342a4300-7d5d-4674-bcbb-706f08218b9c)
 
@@ -249,6 +246,10 @@ Many more Node Editors at [#306](https://github.com/ocornut/imgui/issues/306).
 <BR> [https://fellowimgui.dev](https://fellowimgui.dev)
 <BR> [github/poirierlouis/FellowImGui](https://github.com/poirierlouis/FellowImGui)
 <BR> ![FellowImGui](https://github.com/user-attachments/assets/11ad4f28-ee71-4eca-a58f-cfd603ef6734)
+
+**HImGuiEditor (2020-2023)**
+<BR> [issue #6157](https://github.com/ocornut/imgui/issues/6157) / [GitHub/HalfPeople/HImGuiEditor](https://github.com/Half-People/HImGuiEditor/tree/main)
+<BR> ![](https://github.com/ocornut/imgui/assets/56476339/1d8c2942-9c41-4a48-a942-7cdb6acfc384)
 
 # Styling
 
