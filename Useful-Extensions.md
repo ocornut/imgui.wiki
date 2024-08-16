@@ -229,9 +229,9 @@ Many more Node Editors at [#306](https://github.com/ocornut/imgui/issues/306).
 <BR> [issue #6157](https://github.com/ocornut/imgui/issues/6157) / [GitHub/HalfPeople/HImGuiEditor](https://github.com/Half-People/HImGuiEditor/tree/main)
 <BR> ![](https://github.com/ocornut/imgui/assets/56476339/1d8c2942-9c41-4a48-a942-7cdb6acfc384)
 
-**ImRAD** (2023)
+**ImRAD** (2023-2024)
 <BR> [github/tpecholt/imrad](https://github.com/tpecholt/imrad)
-<BR> ![](https://user-images.githubusercontent.com/8225057/230587989-6416cb83-743f-4267-91c8-4ef9b1032adc.png)
+<BR> ![](https://github.com/user-attachments/assets/342a4300-7d5d-4674-bcbb-706f08218b9c)
 
 **ImStudio** (2021-2022)
 <BR> [github/Raais/ImStudio](https://github.com/Raais/ImStudio), [web app](https://raais.github.io/ImStudio/)
@@ -244,6 +244,11 @@ Many more Node Editors at [#306](https://github.com/ocornut/imgui/issues/306).
 **ImGuiDesigner**: interactive gui editor (2023)
 <BR> [github/iamclint/ImGuiDesigner](https://github.com/iamclint/ImGuiDesigner)
 <BR>![designer](https://github.com/ocornut/imgui/assets/16273696/49cdee7d-d5df-4fe6-89b2-ed7531e5c74a)
+
+**Fellow ImGui** (2024)
+<BR> [https://fellowimgui.dev](https://fellowimgui.dev)
+<BR> [github/poirierlouis/FellowImGui](https://github.com/poirierlouis/FellowImGui)
+<BR> ![FellowImGui](https://github.com/user-attachments/assets/11ad4f28-ee71-4eca-a58f-cfd603ef6734)
 
 # Styling
 
