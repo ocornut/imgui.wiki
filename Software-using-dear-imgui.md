@@ -64,6 +64,7 @@ Help us complete this list!
 | Game | DCS World | Eagle Dynamics | | [homepage](https://www.digitalcombatsimulator.com/)
 | Game | Deathloop | **Arkane Studios** | | [homepage](https://bethesda.net/fr/game/deathloop)
 | Game | Deformers | Ready at Dawn | | [homepage](https://www.deformers.com/)
+| Game | Delores: A Thimbleweed Park Mini Adventure | Terrible ToyBox | | [steam](https://store.steampowered.com/app/1305720/Delores_A_Thimbleweed_Park_MiniAdventure/)
 | Game | Devil Daggers | Sorath | | [homepage](http://devildaggers.com/) / [steam](https://store.steampowered.com/app/422970/Devil_Daggers/)
 | Game | Diablo IV | **Blizzard** | 💛 | [homepage](https://diablo4.blizzard.com) / [shot](https://github.com/ocornut/imgui/assets/8225057/bb89c8bb-9244-438c-928f-659a92a18176)
 | Game | Dishonored 2 | **Arkane Studios** | 💛 | [homepage](https://bethesda.net/fr/game/dishonored)
