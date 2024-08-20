@@ -1,6 +1,7 @@
 **An exhaustive list of all known extensions/plugins/reusable piece of code related to Dear ImGui.**
 
-_(wiki editors: the images on this page are 500x250 pixels. please try to keep new images the same size)_
+_(had to turn off wiki editing, see [Home](Home) for details. you may post meaningful wiki diff in Issues)_
+<BR>_(wiki editors: the images on this page are 500x250 pixels. please try to keep new images the same size)_
 <BR>_(help wanted: add missing 500x250 images for links that don't have one!)_ 
 
 ## Index
