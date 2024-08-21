@@ -62,6 +62,7 @@ Help us complete this list!
 | Game | Cyberpunk 2077 | CD Projekt Red | | [homepage](https://www.cyberpunk.net/)
 | Game | Dandan Z | Retsuzan | | [steam](https://store.steampowered.com/app/2729430/DANDAN_Z/)
 | Game | DCS World | Eagle Dynamics | | [homepage](https://www.digitalcombatsimulator.com/)
+| Game | Deadlock | Valve Software | | 
 | Game | Deathloop | **Arkane Studios** | | [homepage](https://bethesda.net/fr/game/deathloop)
 | Game | Deformers | Ready at Dawn | | [homepage](https://www.deformers.com/)
 | Game | Delores: A Thimbleweed Park Mini Adventure | Terrible ToyBox | | [steam](https://store.steampowered.com/app/1305720/Delores_A_Thimbleweed_Park_MiniAdventure/)
