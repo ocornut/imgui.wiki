@@ -179,6 +179,7 @@ Help us complete this list!
 | Game | Rise of the Triad: Ludicrious Edition | | | [steam](https://store.steampowered.com/app/1421490/Rise_of_the_Triad_Ludicrous_Edition/) / [shot](https://github.com/ocornut/imgui/issues/6478#issuecomment-1668606409)
 | Game | RuneScape | Jagex | | [homepage](https://play.runescape.com/) / [ref](https://content.runescape.com/downloads/LICENCE.txt)
 | Game | Seaquence | | | [homepage](http://okaynokay.xyz/seaquence) / [shot](https://github.com/ocornut/imgui/issues/973#issuecomment-308277401)
+| Game | Secrets of Rætikon | Broken Rules | | [homepage](http://www.secrets-of-raetikon.com/)
 | Game | Shakedown Rally | | | [itchio](https://nothke.itch.io/shakedown)
 | Game | Shenmue I & II (2018) | Sega, d3t | | [homepage](https://shenmue.sega.com)
 | Game | Shinorubi | | | [steam](https://store.steampowered.com/app/1665900/SHINORUBI/)
