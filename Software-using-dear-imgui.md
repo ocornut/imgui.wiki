@@ -50,6 +50,7 @@ Help us complete this list!
 | Game | Brigador Killers | **Stellar Jockeys** | 💛 | [steam](https://store.steampowered.com/app/903930/Brigador_Killers/) / [shots](https://store.steampowered.com/news/app/903930/view/3712700495650530761)
 | Game | Burning Knight | Rexcellent Games | | [steam](https://store.steampowered.com/app/851150/Burning_Knight/)
 | Game | Call of Duty Black Ops Cold War | Treyarch | | [tech talk](https://research.activision.com/publications/2021/10/shadows-of-cold-war--a-scalable-approach-to-shadowing) / [shots](https://github.com/ocornut/imgui/issues/4451#issuecomment-1025179064)
+| Game | Chasing Aurora | Broken Rules | | [homepage](http://chasing-aurora.com)
 | Game | Chronicles IV: Ebonheim | | | [blog](https://www.reddit.com/r/roguelikedev/comments/1d8vvbt/introducing_chronicles_iv_ebonheim/)
 | Game | Chrono-Drive | | | [video](https://www.youtube.com/watch?v=gFbh4wxZ6DE&feature=youtu.be&t=2m3s) |
 | Game | Clash of Clans | **Supercell** | 💛 | [homepage](https://supercell.com/en/games/clashofclans/) / [shot](https://user-images.githubusercontent.com/8225057/81696947-e3572100-9464-11ea-8f96-d88db7379420.PNG)
