@@ -2,7 +2,7 @@
 
 Your contributions are keeping this project good. Dear ImGui is used by [many projects](https://github.com/ocornut/imgui/wiki/Software-using-dear-imgui). The main library is available under a free and permissive license, but continued maintenance and development have been a many-years full-time commitment for me, which we'd like to sustain and grow (including hiring focused contributors more often). In addition to maintenance and stability there are many desirable features yet to be added. 
 
-Dear ImGui has first been conceptualized and prototyped in 2012, first released and developed as a side-project from 2014, then became my main focus from the end of 2017. Thanks to sponsors, in 2020, we poured ~2500 hours of work into Dear ImGui R&D. In 2021 ~1600 hours.
+Dear ImGui has first been conceptualized and prototyped in 2012, first released and developed as a side-project from 2014, then became my main focus from the end of 2017. You can read [10 years of Dear ImGui](https://github.com/ocornut/imgui/issues/7892) if you are interested in the history of this project. Thanks to sponsors, in 2020, we poured ~2500 hours of work into Dear ImGui R&D. In 2021 ~1600 hours.
 
 Dear ImGui in 2024 is incredibly more powerful and versatile than Dear ImGui was 2014. We are committed to keep improving the software while keeping it sane, optimal, flexible, respectful to the user. Every engineering team will benefit from it. 
 
@@ -22,9 +22,10 @@ But we can only keep doing that and move forward with continued support.
 
 - You can support continued development and maintenance via invoiced sponsoring.
 - You can support continued development and maintenance via invoiced technical support, enterprise support, maintenance contracts. Your engineering team will be able to reach us directly, save time, minimize issues and tech debts, get prioritized bug fixes, and benefit from all sorts of technical support. 
-- You may purchase commercial licenses for [Dear ImGui Test Engine](https://github.com/ocornut/imgui_test_engine), which is a separate project, useful if you want to automate processing and testing in your engine or game. Its licensing scheme is designed to support funding the main library. Purchasing it doesn't force you use it thoroughly ;)
+- You may purchase commercial licenses for [Dear ImGui Test Engine](https://github.com/ocornut/imgui_test_engine), which is a separate project, useful if you want to automate processing and testing of your tools, engine or game. Its licensing scheme is designed to support funding the main library. 
+- \*COUGH\* it is perfectly ok to buy hours of support and not use them all. It is perfectly ok to buy licenses and not use the Test Engine thoroughly. Whatever makes it easiest for your company to fund Dear ImGui we can work with.
 
-_E-mail: omar AT discohello dot com_<BR>**If your company is using Dear ImGui, please consider reaching out today to say hello!**. All B2B transactions are invoiced and handled by [Disco Hello](https://www.discohello.com/). We are disclosed for variety of closed systems and work with several major game studios and non-game businesses.
+_E-mail: omar AT discohello dot com_<BR>**If your company is using Dear ImGui, please consider reaching out today to say hello!**. All B2B transactions are invoiced and handled by [Disco Hello](https://www.discohello.com/). We are disclosed for variety of console systems and work with several major game studios and non-game businesses.
 
 ### How to financially support Dear ImGui? (Individuals)
 
@@ -35,8 +36,8 @@ You can support continued development and maintenance with one-off or recurring 
 (Recent years supporters with links)
 
 **Double-chocolate sponsors**
+- **Blizzard**
 - [BeamNG](https://www.beamng.com/game/)
-- [Blizzard](https://careers.blizzard.com/en-us/openings/engineering/all/all/all/1)
 - [Supercell](http://www.supercell.com)
 - NVIDIA
 - Ubisoft
@@ -93,3 +94,4 @@ _Caramel_
 - Michel Courtine, César Leblic, Dale Kim, Alex Evans, Rui Figueira, Paul Patrashcu, Jerome Lanquetot, Ctrl Alt Ninja, Paul Fleming, Neil Henning, Stephan Dilly, Neil Blakey-Milner, Aleksei, NeiloGD, Justin Paver, FiniteSol, Vincent Pancaldi, James Billot, Robin Hübner, furrtek, Eric, Simon Barratt, Game Atelier, Julian Bosch, Simon Lundmark, Vincent Hamm, Farhan Wali, Matt Reyer, Colin Riley, Victor Martins, Josh Simmons, Garrett Hoofman, Sergio Gonzales, Andrew Berridge, Roy Eltham, Game Preservation Society, Kit framework, Josh Faust, Martin Donlon, Quinton, Felix, Andrew Belt, Codecat, Claudio Canepa, Doug McNabb, Emmanuel Julien, Guillaume Chereau, Jeffrey Slutter, Jeremiah Deckard, r-lyeh, Roger Clark, Nekith, Joshua Fisher, Malte Hoffmann, Mustafa Karaalioglu, Merlyn Morgan-Graham, Per Vognsen, Fabian Giesen, Jan Staubach, Matt Hargett, John Shearer, Jesse Chounard, kingcoopa, Miloš Tošić, Jonas Bernemann, Johan Andersson, Nathan Hartman, Michael Labbe, Tomasz Golebiowski, Louis Schnellbach, Felipe Alfonso, Jimmy Andrews, Bojan Endrovski, Robin Berg Pettersen, Rachel Crawford, Edsel Malasig, Andrew Johnson, Sean Hunter, Jordan Mellow, Nefarius Software Solutions, Laura Wieme, Robert Nix, Mick Honey, Astrofra, Jonas Lehmann, Steven Kah Hien Wong, Bartosz Bielecki, Oscar Penas, A M, Liam Moynihan, Artometa, Mark Lee, Dimitri Diakopoulos, Pete Goodwin, Johnathan Roatch, nyu lea, Oswald Hurlem,  Semyon Smelyanskiy, Le Bach, Jeong MyeongSoo, Chris Matthews, Frederik De Bleser, Anticrisis, Matt Reyer.
 
 And all other past and present supporters; THANK YOU!
+<BR>You can read [10 years of Dear ImGui](https://github.com/ocornut/imgui/issues/7892) if you are interested in the history of this project
