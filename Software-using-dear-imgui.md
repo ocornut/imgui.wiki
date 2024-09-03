@@ -84,6 +84,7 @@ Help us complete this list!
 | Game | Endless Fables 3: Dark Moor | Sunward Games | | [steam](https://store.steampowered.com/app/867050/Endless_Fables_3_Dark_Moor/)
 | Game | Enigmatis 2 - The Mists of Ravenwood | Artifex Mundi | | [steam](https://store.steampowered.com/app/284770/Enigmatis_2_The_Mists_of_Ravenwood)
 | Game | Erica | Flavourworks | | [ps store](https://store.playstation.com/fr-fr/product/EP9000-CUSA11882_00-ERICA00000000000) / [credits](https://www.mobygames.com/game/playstation-4/erica/credits)
+| Game | Escape from the Metaverse | | | [homepage](https://spacemoguls.com/)
 | Game | Euro Truck Simulator 2 | SCS Software | | [video](https://www.youtube.com/watch?v=rx43bLMZmxU)
 | Game | Exoplanet: First Contact | | | [steam](https://store.steampowered.com/app/531660/Exoplanet_First_Contact)
 | Game | F1® 22 | Codemasters | | [steam](https://store.steampowered.com/app/1692250/F1_22)
