@@ -52,10 +52,10 @@ You can support continued development and maintenance with one-off or recurring 
 - [Lucid Games](https://www.lucidgames.co.uk)
 - [Noel Berry](https://noelberry.ca)
 - [Planestate Software](http://www.plane9.com)
-- [Pocketwatch Games](https://pocketwatchgames.com)
 - Adobe
 - Epic
 - Google
+- Pocketwatch Games](https://pocketwatchgames.com
 - RAD Game Tools
 
 **Salty-caramel sponsors**
@@ -63,7 +63,6 @@ You can support continued development and maintenance with one-off or recurring 
 - [Mobigame](https://www.mobigame.net)
 - [Sofistik](https://www.sofistik.com/en/company/about-us)
 - [FUTO](https://futo.org)
-- [Wonderland Engine](https://wonderlandengine.com/)
 - [Tuxedo Labs](https://www.tuxedolabs.com/)
 - [Esoterica Engine](https://www.esotericaengine.com/)
 - [Dirk Gregorius](https://www.google.com/search?q=dirk+gregorius)
@@ -80,6 +79,7 @@ You can support continued development and maintenance with one-off or recurring 
 - Next Level Games
 - Recognition Robotics
 - Unit 2 Games
+- Wonderland Engine
 
 ### Patreon supporters (2015-2019) <3
 
