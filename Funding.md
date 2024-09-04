@@ -43,6 +43,7 @@ You can support continued development and maintenance with one-off or recurring 
 - Ubisoft
 
 **Chocolate sponsors**
+- **[OTOY](https://www.otoy.com/)**
 - [Aras Pranckevičius](http://aras-p.info/)
 - [Arkane Lyon](https://www.arkane-studios.com)
 - [Asobo Studio](https://www.asobostudio.com)
