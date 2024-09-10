@@ -1,5 +1,3 @@
-(work in progress) Also see [[Tips]].
-
 ## Index
 - [Highlight ID Conflicts](#highlight-id-conflicts)
 - [Item Picker](#item-picker)
@@ -143,3 +141,7 @@ ImGui::SeparatorText("INCORRECT");
 ImGui::DebugTextEncoding("こんにちは");
 ```
 ![UTF-8 Encoding viewer](https://github.com/ocornut/imgui/assets/8225057/61c1696a-9a94-46c5-9627-cf91211111f0)
+
+----
+
+Also see [[Tips]] page.
