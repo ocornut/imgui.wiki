@@ -144,6 +144,7 @@ Help us complete this list!
 | Game | My Brother Rabbit | Artifex Mundi | | [steam](https://store.steampowered.com/app/855640/My_Brother_Rabbit/)
 | Game | New World | Amazon Game Studios | | [homepage](https://newworld.com)
 | Game | NieR Replicant ver.1.22474487139... | Toylogic/Cavia/Square Enix | | [homepage](https://nier.square-enix-games.com/en-us/) / [shot](https://user-images.githubusercontent.com/8225057/116219511-fc2b1600-a74b-11eb-8f0b-d8cd8c9b8410.jpg)
+| Game | Omni Blade | | [steam](https://store.steampowered.com/app/3089800/Omni_Blade/)
 | Game | Onrush | Codemasters | | [homepage](http://www.codemasters.com/game/onrush/) / [video](https://www.youtube.com/watch?v=rC9wmXDzAX0&feature=youtu.be&t=18m42s)
 | Game | Openblack | | | [github](https://github.com/openblack/openblack) / [shot](https://user-images.githubusercontent.com/1013356/67159752-54a87880-f349-11e9-9df5-628594b3a745.gif)
 | Game | Overgrowth | Wolfire Games | | [homepage](http://www.wolfire.com/overgrowth) / [shots](https://github.com/ocornut/imgui/issues/973#issuecomment-277081512)
