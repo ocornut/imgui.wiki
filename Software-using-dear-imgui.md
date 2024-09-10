@@ -2,7 +2,7 @@ Also see: [[Quotes]].
 
 Help us complete this list!
 
-- **This is a list of disclosed users only**. The game industry has traditionally been rather private, and a majority of game studios who are using Dear ImGui haven't disclosed their use publicly. If you work for one of those studio, consider disclosing your use via in-game credits, tech-oriented publications / blog posts, community shout-outs, or simply posting in the [gallery threads](https://github.com/ocornut/imgui/issues/6897). I work or talked with some of those studios but I am unable to disclose them without their approval.
+- **This is a list of disclosed users only**. The game industry has traditionally been rather private, and a majority of game studios who are using Dear ImGui haven't disclosed their use publicly. If you work for one of those studio, consider disclosing your use via in-game credits, tech-oriented publications / blog posts, community shout-outs, or simply posting in the [gallery threads](https://github.com/ocornut/imgui/labels/gallery). I work or talked with some of those studios but I am unable to disclose them without their approval.
 
 - The [MIT License](https://github.com/ocornut/imgui/blob/master/LICENSE.txt) technically requires attribution... but most shipped games are not linking with Dear ImGui (avoiding this requirement), and many which are linking with it are not honoring the requirement (technically they are at fault, but it is common...).
 
@@ -393,6 +393,7 @@ Help us complete this list!
 | App | NST | @martinpetkovski | | [homepage](https://www.najjak.com/nst) / [shots](https://github.com/ocornut/imgui/issues/4451#issuecomment-955198217)
 | App | NVIDIA Omniverse | **NVIDIA** | 💛 | [homepage](https://developer.nvidia.com/nvidia-omniverse) / [video](https://github.com/ocornut/imgui/issues/2529#issuecomment-495553527)
 | App | NVIDIA Texture Tools Exporter | **NVIDIA** | 💛 | [homepage](https://developer.nvidia.com/nvidia-texture-tools-exporter) / [shot](https://user-images.githubusercontent.com/8225057/78002103-f8ee0c80-7336-11ea-9fe6-660e22f3e3f0.jpg)
+| Engine | Nu Game Engine | | [github](https://github.com/bryanedds/Nu)
 | App | Oculus Home | Oculus | | 
 | App | Oculus Monitor | @rajetic | | [post](https://forums.oculusvr.com/community/discussion/69471/oculus-monitor) / [github](https://github.com/rajetic/OculusMonitor)
 | App | OdinVR | OdinVR | | [homepage](http://odenvr.com)
