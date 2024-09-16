@@ -262,6 +262,7 @@ See https://github.com/ocornut/imgui/issues/5031 for industry job offers relatin
 - 2023-08: Dear IMGUI in C# .NET! Tutorial [video](https://www.youtube.com/watch?v=vuiMjD_Z7aY)
 - 2023-09: Leveraging Dear ImGui in Unreal: [blog](https://sharundaar.github.io/leveraging-dearimgui-in-unreal.html)
 - 2023-09: Visual node graph with ImGui: [blog](https://gboisse.github.io/posts/node-graph/)
+- 2024-09: Debug BETTER with ImGui in Godot 4: [video](https://www.youtube.com/watch?v=Zcgz3FNdj5w)
 
 **Korean**
 - 2018-01: GLFW 사용 방법 정리 (Windows 10, VS2017) [3dshovel.blogspot.com](https://3dshovel.blogspot.com/2018/01/glfw-windows-10-visual-studio-2017.html)
