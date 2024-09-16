@@ -55,10 +55,11 @@ You can support continued development and maintenance with one-off or recurring 
 - Adobe
 - Epic
 - Google
-- Pocketwatch Games](https://pocketwatchgames.com
+- Pocketwatch Games
 - RAD Game Tools
 
 **Salty-caramel sponsors**
+- [SCS Software](https://www.scssoft.com/)
 - [Remedy Entertainment](https://www.remedygames.com)
 - [Mobigame](https://www.mobigame.net)
 - [Sofistik](https://www.sofistik.com/en/company/about-us)
