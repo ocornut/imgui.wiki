@@ -106,7 +106,7 @@ Help us complete this list!
 | Game | God of War Ragnarök | Santa Monica Studio | | [shots](https://github.com/ocornut/imgui/issues/5886#issuecomment-1514971994)
 | Game | Good Company | Chasing Carrots | | [homepage](https://www.chasing-carrots.com/)
 | Game | Graceful Explosion Machine | Vertex Pop | | [steam](https://store.steampowered.com/app/575450/Graceful_Explosion_Machine) / [eshop](https://www.nintendo.com/games/detail/graceful-explosion-machine-switch) / [shot](https://github.com/ocornut/imgui/issues/973#issuecomment-297435445)
-| Game | Grand Theft Auto VI | Rockstar Games | | [video](https://twitter.com/B4DC0FFEE/status/1571468908078714880)
+| Game | Grand Theft Auto VI | Rockstar Games | | 
 | Game | Griftlands | Klei || [steam](https://store.steampowered.com/app/601840/Griftlands)
 | Game | GunHero | Olli-Samuli Lehmus | | [steam](http://store.steampowered.com/app/568840/GunHero/)
 | Game | Halo Infinite | 343 Industries | | [shots](https://github.com/ocornut/imgui/issues/5886#issuecomment-1486685055)
