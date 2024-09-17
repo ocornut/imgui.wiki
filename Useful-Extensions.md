@@ -37,7 +37,7 @@ _(had to turn off wiki editing, see [Home](Home) for details. you may post meani
 
 # Automation / Testing
 
-**imgui_test_engine**: Dear ImGui Test Engine + Test Suite
+**imgui_test_engine**: Dear ImGui Test Engine + Test Suite (2022-2024)
 <BR> [github/ocornut/imgui_test_engine](https://github.com/ocornut/imgui_test_engine)
 <BR> ![imgui_test_engine](https://user-images.githubusercontent.com/8225057/203781606-6a544fed-1696-49ab-ba2f-12786d6871b0.png)
 
@@ -47,7 +47,7 @@ _(had to turn off wiki editing, see [Home](Home) for details. you may post meani
 <BR> [github/BalazsJako/ImGuiColorTextEdit](https://github.com/BalazsJako/ImGuiColorTextEdit)
 <BR> ![](https://user-images.githubusercontent.com/8225057/103882739-89365a80-50dc-11eb-98e4-d1ccccb640bd.png)
 
-**Zep**: An embeddable editor, with optional support for using vim keystrokes (2018-2022)
+**Zep**: An embeddable editor, with optional support for using vim keystrokes (2018-2023)
 <BR> [github/Rezonality/zep](https://github.com/Rezonality/zep)
 <BR> ![](https://user-images.githubusercontent.com/8225057/97189667-21db6080-17a5-11eb-9e3e-aa794fc45831.png)
 
@@ -87,7 +87,7 @@ More Node Editors stuff at [#306](https://github.com/ocornut/imgui/issues/306).
 <BR> [github/epezent/implot](https://github.com/epezent/implot)
 <BR> ![](https://user-images.githubusercontent.com/1193295/96738879-79ea1f80-13bf-11eb-8e96-97f4acc8b79d.png)
 
-**imgui-plot** (2019)
+**imgui-plot** (2019-2023)
 <BR> [github/soulthreads/imgui-plot](https://github.com/soulthreads/imgui-plot)
 <BR> ![](https://user-images.githubusercontent.com/1193295/96739012-9f772900-13bf-11eb-831b-e4b1ba82e152.png)
 
@@ -103,24 +103,24 @@ More Node Editors stuff at [#306](https://github.com/ocornut/imgui/issues/306).
 
 # Curves, Animations, Gradients Editors
 
-**Cubic Bezier / Curve Editor** (2016-2019)
+**Cubic Bezier / Curve Editor** (2016-2021)
 <BR> [github](https://github.com/ocornut/imgui/issues/786)
 <BR> ![](https://user-images.githubusercontent.com/1193295/96737312-d1878b80-13bd-11eb-92ae-62dc191c6ee1.png)
 
-**ImSequencer**: animation sequencer (2018-2019)
+**ImSequencer**: animation sequencer (2018-2022)
 <BR> [github/CedricGuillemet/ImGuizmo](https://github.com/CedricGuillemet/ImGuizmo)
 <BR> ![](https://user-images.githubusercontent.com/1193295/96737563-1ad7db00-13be-11eb-974d-956ba41b11de.png)
 
-**ImGradient**: gradient editor (2018)
+**ImGradient**: gradient editor (2018-2022)
 <BR> [github/CedricGuillemet/ImGuizmo](https://github.com/CedricGuillemet/ImGuizmo)
 
-**ImCurveEdit**: curve editor (2018)
+**ImCurveEdit**: curve editor (2018-2022)
 <BR> [github/CedricGuillemet/ImGuizmo](https://github.com/CedricGuillemet/ImGuizmo)
 
 **Gradient Color Generator** (2016)
 <BR> [gist/galloscript](https://gist.github.com/galloscript/8a5d179e432e062550972afcd1ecf112)
 
-**im-neo-sequencer** (2022)
+**im-neo-sequencer** (2022-2023)
 <BR> [gitlab/GroGy/im-neo-sequencer](https://gitlab.com/GroGy/im-neo-sequencer) / [discussion](https://github.com/ocornut/imgui/issues/4967)
 <BR> ![image](https://user-images.githubusercontent.com/8225057/230399492-3e20d754-50a1-4210-82b2-76d001c5c377.png)
 
@@ -137,22 +137,22 @@ More Node Editors stuff at [#306](https://github.com/ocornut/imgui/issues/306).
 **imfile**: Rust-only file dialog for ImGui (2023)
 <BR> [github/tseli0s/imfile](https://github.com/tseli0s/imfile)
 
-**L2DFileDialog** (2020)
+**L2DFileDialog** (2020-2022)
 <BR> [github/Limeoats/L2DFileDialog](https://github.com/Limeoats/L2DFileDialog)
 <BR> ![](https://user-images.githubusercontent.com/1193295/103759110-79067880-5013-11eb-9fc5-522f3bb9e5df.png)
 
-**aiekick/ImGuiFileDialog**: (2019-2021) (win/linux/mac) thumbnails, advanced file styling, custom pane, bookmarks, etc..
+**aiekick/ImGuiFileDialog**: (2019-2024) (win/linux/mac) thumbnails, advanced file styling, custom pane, bookmarks, etc..
 <BR> [github/aiekick/ImGuiFileDialog](https://github.com/aiekick/ImGuiFileDialog)
 <BR> <img src="https://github.com/aiekick/ImGuiFileDialog/raw/DemoApp/doc/demo_dialog.png" width="500">
 
-**OverShifted's Directory tree view**: (2020)
+**OverShifted's Directory tree view** (2020-2024)
 <BR> [thread](https://github.com/ocornut/imgui/issues/3384) / [gist](https://gist.github.com/OverShifted/13aec504dfe376dcc2171e8b7451c5b5)
 
-**AirGuanZ's imgui-filebrowser**
+**AirGuanZ's imgui-filebrowser** (2019-2024)
 <BR> [github/AirGuanZ-imgui-filebrowser](https://github.com/AirGuanZ/imgui-filebrowser)
 <BR> ![](https://user-images.githubusercontent.com/1193295/96841762-781a6d80-144c-11eb-9ef9-7f9c3bda37d1.png)
 
-**gallickgunner's ImGui-Addons**
+**gallickgunner's ImGui-Addons** (2021-2023)
 <BR> [github/gallickgunner/ImGui-Addons](https://github.com/gallickgunner/ImGui-Addons)
 <BR> ![](https://user-images.githubusercontent.com/1193295/103759229-afdc8e80-5013-11eb-900b-117cde27157a.png)
 
@@ -162,7 +162,7 @@ More Node Editors stuff at [#306](https://github.com/ocornut/imgui/issues/306).
 
 # Rich text / Markdown
 
-**imgui_markdown**: Markdown for Dear ImGui (2019-2021)
+**imgui_markdown**: Markdown for Dear ImGui (2019-2024)
 <BR> [github/juliettef/imgui_markdown](https://github.com/juliettef/imgui_markdown)
 <BR> ![](https://user-images.githubusercontent.com/8225057/97190844-89de7680-17a6-11eb-8add-5cab6be7f5f5.png)
 
