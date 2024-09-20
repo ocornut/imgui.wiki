@@ -47,3 +47,7 @@ _"From generic property list to very specific realtime tool UI, dear imgui cover
 
 _"Dear ImGui is hands down the best C++ GUI library I've ever used. It's easy to setup and integrate, the API is very intuitive, and the feature-set is broad and flexible. I couldn't imagine building our engine tools without it!"_
 <br>-Mobeen Fikree ([Vertex Pop](http://www.vertexpop.com/))
+
+---
+
+Also see [Software using Dear ImGui](https://github.com/ocornut/imgui/wiki/Software-using-dear-imgui) page.
