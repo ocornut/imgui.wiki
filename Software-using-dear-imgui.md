@@ -197,6 +197,7 @@ Help us complete this list!
 | Game | Star Ocean: The Divine Force | Square Enix | | [ref](https://webcache.googleusercontent.com/search?q=cache:e0-aGFgkVq4J:https://www.square-enix-games.com/documents/star-ocean-the-divine-force-pc-installer-software-and-associated-plug-ins-content-protection-disclosure&cd=29)
 | Game | Star Wars Eclipse | Quantic Dream | | [homepage](https://www.starwarseclipse.com/)
 | Game | Star Wars Jedi: Survivor | Respawn | | [homepage](https://www.ea.com/games/starwars/jedi/jedi-survivor)
+| Game | Star Wars: Outlaws | Massive | | [homepage](https://store.ubisoft.com/fr/star-wars-outlaws/645ba713a9ce0448bffa4c12.html)
 | Game | Stationeers | | | [steam](https://store.steampowered.com/app/544550/Stationeers)
 | Game | Stellaris | Paradox Development | | [homepage](https://www.paradoxinteractive.com/games/stellaris/about)
 | Game | Streets of Rage 4 | Guard Crush / Lizardcube | | [homepage](https://www.streets4rage.com/) / [shot](https://user-images.githubusercontent.com/8225057/68775486-d7fa7880-062e-11ea-8448-9aab3ca4837e.jpg)
