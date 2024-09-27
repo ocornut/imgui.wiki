@@ -9,7 +9,7 @@ _(had to turn off wiki editing, see [Home](Home) for details. you may post meani
 - [Automation / Testing](#automation--testing)
 - [Text Editors](#text-editors)
 - [Node Editors](#node-editors)
-- [Memory Editors](#memory-editors)
+- [Hex / Memory Editors](#hex--memory-editors)
 - [Plotting, Graph](#plotting-graph)
 - [Curves, Animations, Gradients Editors](#curves-animations-gradients-editors)
 - [File Browsers / File Dialog](#file-browsers--file-dialog)
@@ -75,7 +75,7 @@ _(had to turn off wiki editing, see [Home](Home) for details. you may post meani
 
 More Node Editors stuff at [#306](https://github.com/ocornut/imgui/issues/306).
 
-# Memory Editors
+# Hex / Memory Editors
 
 **imgui_memory_editor**: hexadecimal editor (2017-2024)
 <BR> [github/ocornut/imgui_club](https://github.com/ocornut/imgui_club)
