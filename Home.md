@@ -110,6 +110,7 @@ New to Dear ImGui? Check out the [[Getting Started guide|Getting-Started]].
 ### Debug Tools
 
 - See [[Debug Tools|Debug-Tools]] wiki page explaining `ShowMetricsWindow()`, `ShowDebugLogWindow()`, `ShowIdStackToolWindow()`, Item Picker..
+- See [[Error Handling|Error-Handling]] wiki page about ways to configure error handling and state recovery.
 
 ### Textures / Images
 
