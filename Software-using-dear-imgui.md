@@ -1,3 +1,5 @@
+_(we had to turn off wiki editing, see [Home](Home) for details. you may post meaningful wiki diff in issues)_
+
 Also see: [[Quotes]].
 
 Help us complete this list!
