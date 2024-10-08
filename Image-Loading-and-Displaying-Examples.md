@@ -11,7 +11,6 @@
 - [Example for SDL_Renderer users](#example-for-sdl_renderer-users)
 - [Example for Vulkan users](#example-for-vulkan-users)
 - [Example for WebGPU users](#example-for-webgpu-users)
-- [Loading from Memory](#loading-from-memory)
 - [About Texture Coordinates](#about-texture-coordinates)
 
 ## TL;DR;
@@ -1068,16 +1067,6 @@ wgpuTextureViewRelease(my_texture_view);
 wgpuTextureRelease(my_texture);
 ```
 ![WebGPU_image_loading_screenshot](https://github.com/user-attachments/assets/ee0f504f-3e65-48d3-91e5-348be60c10ff)
-
-##### [Return to Index](#index)
-
-----
-
-## Loading from Memory
-
-If instead of loading from a file you would like to load from memory, you can call `stbi_load_from_memory()` instead of `stbi_load()`. 
-All `LoadTextureFromFile()` function could be reworked to call `LoadTextureFromMemory()` which contains most of the code.
-See our implementation of `LoadTextureFromFile()` for OpenGL, DX11, DX12 and WebGPU examples.
 
 ##### [Return to Index](#index)
 
