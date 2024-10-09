@@ -14,8 +14,7 @@ _(we had to turn off wiki editing, see [Home](Home) for details. you may post me
 
 https://github.com/cimgui/cimgui (2015-2024)
 <BR>Output C API + output metadata (see `generator/output/` folder) which can be used to automatically generate other bindings.
-<BR>**(IF YOUR GENERATOR USE CIMGUI WITH IMGUI_INTERNAL.H PARSING:** both imgui.h and imgui_internal.h are output in same file!
-<BR>**PLEASE USE THE "location" METADATA TO DETECT INTERNAL FUNCTIONS/SYMBOLS EXPOSE THEM DIFFERENTLY IN YOUR BINDINGS (e.g separate namespace, comments etc). Please do not expose internal contents to your users without them knowing about it!)**
+<BR>**(Important: if your generator uses cimgui with imgui_internal.h parsing: both imgui.h and imgui_internal.h contents are output in the same file! PLEASE use the "location" metadata to detect internal contents and expose them differently to your users (e.g. separate namespace). Please do not expose internal contents to your users without them knowing about it!)**
 
 ### dear_bindings
 
@@ -35,36 +34,138 @@ Note: those bindings may be more or less maintained, more or less close to the s
 
 Now on to the list...
 
-| Language | Project |
-|------------|---|
-| Beef       | **imgui-beef**: auto-generated Beef wrapper library for Dear ImGui<br>https://github.com/RogueMacro/imgui-beef
-| C          | **cimgui**: auto-generated c-api wrapper for Dear ImGui <br>\*\***(metadata output from cimgui can be used to automatically generate other bindings**)\*\*<br>https://github.com/cimgui/cimgui<br><br>**dear_bindings**: auto-generated c-api wrapper for Dear ImGui <br>\*\***(metadata output from cimgui can be used to automatically generate other bindings**)\*\*<br>https://github.com/dearimgui/dear_bindings |
-| C#/.Net    | **ImGui.NET**: An ImGui wrapper for .NET Core <br>https://github.com/mellinoe/ImGui.NET <br> **DearImGui**: imgui + implot for .NET + a controller for OpenGL (OpenTK) <br> https://github.com/aybe/DearImGui<br>**Hexa.NET.ImGui**: A .NET wrapper for the Dear ImGui.<br>https://github.com/HexaEngine/Hexa.NET.ImGui |
-| C++17      | **ImGuiWrapper**: CMakeList wrapper and C++17 RAII encapsulation for accessing Imgui |
-| ChaiScript | **imgui-chaiscript**: ChaiScript bindings for ImGui <br>https://github.com/JuJuBoSc/imgui-chaiscript |
-| CovScript  | **covscript-imgui**: ImGui Extension for CovScript (Covariant) <br>https://github.com/covscript/covscript-imgui |
-| Crystal    | **crystal-imgui**: Crystal bindings to Dear ImGui<br>https://github.com/oprypin/crystal-imgui
-| D          | **BindBC-ImGui**: Static & dynamic bindings to Dear ImGui, compatible with BetterC, @nogc, and nothrow.<br>https://github.com/BindBC/bindbc-imgui<br>**DerelictImgui**: Dynamic bindings to cimgui for the D programming language <br>https://github.com/Extrawurst/DerelictImgui |
-| Go         | **cimgui-go**: Go wrapper library for "Dear ImGui" <br> https://github.com/AllenDang/cimgui-go |
-| Haskell    | **dear-imgui.hs**: Haskell bindings to Dear ImGui,<br>https://github.com/haskell-game/dear-imgui.hs<br>**imgui-haskell**: Haskell bindings for Dear ImGui <br>https://github.com/dbousamra/imgui-haskell
-| Haxe/hxcpp | **linc_imgui**: binding for imgui <br>https://github.com/Aidan63/linc_imgui |
-| Haxe/Heaps | **hlimgui**: [Heaps](https://heaps.io/) game engine binding for Dear ImGui <br>https://github.com/haddock7/hlimgui |
-| Java       | **jimgui**: Pure Java binding for dear imgui <br>https://github.com/ice1000/jimgui <br>**imgui-java**: JNI based binding for Dear ImGui<br>https://github.com/SpaiR/imgui-java |
-| JavaScript | **imgui-js**: JavaScript bindings for Dear ImGui using Emscripten and TypeScript <br>https://github.com/flyover/imgui-js + also see [web demo](https://flyover.github.io/imgui-js/example/) |
-| Julia      | **CImGui.jl**: Julia wrapper for cimgui <br>https://github.com/Gnimuc/CImGui.jL |
-| Kotlin     | **kotlin-imgui**: Kotlin bindings for Dear ImGui<br>https://github.com/Dominaezzz/kotlin-imgui
-| Lobster    | **imgui.lobster**: <br>http://strlen.com/lobster/
-| Lua        | **LuaJIT-ImGui**: LuaJIT ffi binding for imgui and implementations <br>https://github.com/sonoro1234/LuaJIT-ImGui <br>**imgui_lua_bindings**: imgui bindings for lua (also see LÖVE binding) <br> https://github.com/casssoft/imgui_lua_bindings (unmaintained) <br>https://github.com/megumumpkin/imgui_lua_bindings (up to date fork) <br> **lua-ffi-bindings**: FFI bindings for LuaJIT <br>https://github.com/thenumbernine/lua-ffi-bindings <br>**sol2_imgui_bindings**: ImGui bindings for Sol2 <br>https://github.com/MSeys/sol2_ImGui_Bindings <br>**Gideros_ImGui**: ImGui bindings for Gideros Studio <br>https://github.com/MultiPain/Gideros_ImGui|
-| Nim        | **nim-imgui**: cimgui bindings for Nim <br>https://github.com/nimgl/imgui |
-| Odin       | **odin-imgui**: Odin binding for Dear ImGui <br>https://gitlab.com/L-4/odin-imgui |
-| Pascal     | **imgui-pas**: pascal bindings for imgui <br>https://github.com/dpethes/imgui-pas |
-| PureBasic | **pb-cimgui**: PureBasic interface to CImGui Wrapper <br>https://github.com/hippyau/pb-cimgui  |
-| Python     | **pyimgui**: Cython-based Python bindings for dear imgui <br>https://github.com/swistakm/pyimgui <br>**Bimpy**: Bundled imgui for python <br>https://github.com/podgorskiy/bimpy <br> **CyImGui**: Python bindings for ImGui using Cython. (obsolete) <br>https://github.com/chromy/cyimgui <br> **Ogre-imgui**: <br> https://github.com/OGRECave/ogre-imgui <br>**deargui**: Python bindings for dear imgui, generated with clang and pybind11 <br>https://github.com/cammm/deargui <br>**Dear ImGui Bundle**: autogenerated bindings and stubs for ImGui (as well as ImPlot, ImGuizmo, node-editor, etc.)<br>https://github.com/pthom/imgui_bundle<br><br>Also see **DearPyGui** below for a RM-style framework. |
-| ReaScript | **ReaImGui**: ReaScript binding and REAPER backend for Dear ImGui<br>https://forum.cockos.com/showthread.php?t=250419
-| Ruby | **ruby-imgui**: Yet another ImGui wrapper for Ruby <br>https://github.com/vaiorabbit/ruby-imgui |
-| Rust | **imgui-rs**: Rust bindings for ImGui <br>https://github.com/imgui-rs/imgui-rs <br>**imgui-rust**: Alternative (personal) imgui rust bindings <br>https://github.com/nsf/imgui-rust <br> **ImStrv** Patch by @bitshifter/@rokups to use string-range more commonly instead of zero-terminated strings. <br>https://github.com/ocornut/imgui/pull/3038 <br>**rust-imgui-opengl-renderer** <br>https://github.com/michaelfairley/rust-imgui-opengl-renderer <br>**easy-imgui-rs**: Rust crates to build full GUI applications. <br>https://github.com/rodrigorc/easy-imgui-rs |
-| Swift  | **SwiftGui**: an experimental API inspired by SwiftUI declarative code, using Dear ImGui and running on OSX and iOS.<br>https://github.com/erickjung/SwiftGUI<br>**SwiftImGui**: Swift wrapper around Dear imgui for macOS, iOS and linux<br>https://github.com/ctreffs/SwiftImGui<br>**Swift-imgui**: Dear ImGui Swift Wrapper API for macOS and iOS <br>https://github.com/mnmly/Swift-imgui |
-| Zig | **zig-gamedev/zgui**: Easy to use dear imgui bindings (includes ImPlot) <br> https://github.com/michal-z/zig-gamedev/blob/main/libs/zgui <br> **Zig-ImGui**: Zig bindings for ocornut/imgui, generated using cimgui/cimgui <br> https://github.com/SpexGuy/Zig-ImGui <br>**zig-imgui**: ImGui bindings for Zig, generated using dear bindings <br> https://github.com/pdoane/zig-imgui <br>**zig_workbench**<br>https://github.com/DarknessFX/zig_workbench
+### Beef
+
+- **imgui-beef**: auto-generated Beef wrapper library for Dear ImGui<br>https://github.com/RogueMacro/imgui-beef
+
+### C
+
+- **cimgui**: auto-generated c-api wrapper for Dear ImGui <br>\*\***(metadata output from cimgui can be used to automatically generate other bindings**)\*\*<br>https://github.com/cimgui/cimgui
+- **dear_bindings**: auto-generated c-api wrapper for Dear ImGui <br>\*\***(metadata output from cimgui can be used to automatically generate other bindings**)\*\*<br>https://github.com/dearimgui/dear_bindings
+
+### C#/.Net
+
+- **ImGui.NET**: An ImGui wrapper for .NET Core <br>https://github.com/mellinoe/ImGui.NET
+- **DearImGui**: imgui + implot for .NET + a controller for OpenGL (OpenTK) <br> https://github.com/aybe/DearImGui
+- **Hexa.NET.ImGui**: A .NET wrapper for the Dear ImGui.<br>https://github.com/HexaEngine/Hexa.NET.ImGui
+
+### C++17
+
+- **ImGuiWrapper**: CMakeList wrapper and C++17 RAII encapsulation for accessing Imgui
+
+### ChaiScript
+
+- **imgui-chaiscript**: ChaiScript bindings for ImGui <br>https://github.com/JuJuBoSc/imgui-chaiscript
+
+### CovScript
+
+- **covscript-imgui**: ImGui Extension for CovScript (Covariant) <br>https://github.com/covscript/covscript-imgui
+
+### Crystal
+
+- **crystal-imgui**: Crystal bindings to Dear ImGui<br>https://github.com/oprypin/crystal-imgui
+
+### D
+
+- **BindBC-ImGui**: Static & dynamic bindings to Dear ImGui, compatible with BetterC, @nogc, and nothrow.<br>https://github.com/BindBC/bindbc-imgui
+- **DerelictImgui**: Dynamic bindings to cimgui for the D programming language <br>https://github.com/Extrawurst/DerelictImgui
+
+### Go
+
+- **cimgui-go**: Go wrapper library for "Dear ImGui" <br> https://github.com/AllenDang/cimgui-go
+
+### Haskell
+
+- **dear-imgui.hs**: Haskell bindings to Dear ImGui,<br>https://github.com/haskell-game/dear-imgui.hs
+- **imgui-haskell**: Haskell bindings for Dear ImGui <br>https://github.com/dbousamra/imgui-haskell
+
+### Haxe
+
+- **linc_imgui**: binding for imgui (Haxe/hxcpp) <br>https://github.com/Aidan63/linc_imgui
+- **hlimgui**: [Heaps](https://heaps.io/) game engine binding for Dear ImGui <br>https://github.com/haddock7/hlimgui
+
+### Java
+
+- **jimgui**: Pure Java binding for dear imgui <br>https://github.com/ice1000/jimgui
+- **imgui-java**: JNI based binding for Dear ImGui<br>https://github.com/SpaiR/imgui-java
+
+### JavaScript
+
+- **imgui-js**: JavaScript bindings for Dear ImGui using Emscripten and TypeScript <br>https://github.com/flyover/imgui-js + also see [web demo](https://flyover.github.io/imgui-js/example/)
+
+### Julia
+
+- **CImGui.jl**: Julia wrapper for cimgui <br>https://github.com/Gnimuc/CImGui.jL
+
+### Kotlin
+
+- **kotlin-imgui**: Kotlin bindings for Dear ImGui<br>https://github.com/Dominaezzz/kotlin-imgui
+
+### Lobster
+
+- **imgui.lobster**: <br>http://strlen.com/lobster/
+
+### Lua
+
+- **LuaJIT-ImGui**: LuaJIT ffi binding for imgui and implementations <br>https://github.com/sonoro1234/LuaJIT-ImGui
+- **imgui_lua_bindings**: imgui bindings for lua (also see LÖVE binding) <br> https://github.com/casssoft/imgui_lua_bindings (unmaintained) <br>https://github.com/megumumpkin/imgui_lua_bindings (up to date fork)
+- **lua-ffi-bindings**: FFI bindings for LuaJIT <br>https://github.com/thenumbernine/lua-ffi-bindings
+- **sol2_imgui_bindings**: ImGui bindings for Sol2 <br>https://github.com/MSeys/sol2_ImGui_Bindings
+- **Gideros_ImGui**: ImGui bindings for Gideros Studio <br>https://github.com/MultiPain/Gideros_ImGui
+
+### Nim
+
+- **nim-imgui**: cimgui bindings for Nim <br>https://github.com/nimgl/imgui
+
+### Odin
+
+- **odin-imgui**: Odin binding for Dear ImGui <br>https://gitlab.com/L-4/odin-imgui
+
+### Pascal 
+
+- **imgui-pas**: pascal bindings for imgui <br>https://github.com/dpethes/imgui-pas
+
+### PureBasic
+
+- **pb-cimgui**: PureBasic interface to CImGui Wrapper <br>https://github.com/hippyau/pb-cimgui
+
+### Python
+
+- **pyimgui**: Cython-based Python bindings for dear imgui <br>https://github.com/swistakm/pyimgui
+- **Bimpy**: Bundled imgui for python <br>https://github.com/podgorskiy/bimpy
+- **CyImGui**: Python bindings for ImGui using Cython. (obsolete) <br>https://github.com/chromy/cyimgui
+- **Ogre-imgui**: <br> https://github.com/OGRECave/ogre-imgui
+- **deargui**: Python bindings for dear imgui, generated with clang and pybind11 <br>https://github.com/cammm/deargui
+- **Dear ImGui Bundle**: autogenerated bindings and stubs for ImGui (as well as ImPlot, ImGuizmo, node-editor, etc.)<br>https://github.com/pthom/imgui_bundle
+- Also see **DearPyGui** below for a RM-style framework.
+
+### ReaScript
+
+- **ReaImGui**: ReaScript binding and REAPER backend for Dear ImGui<br>https://forum.cockos.com/showthread.php?t=250419
+
+### Ruby 
+
+- **ruby-imgui**: Yet another ImGui wrapper for Ruby <br>https://github.com/vaiorabbit/ruby-imgui
+
+### Rust
+
+- **imgui-rs**: Rust bindings for ImGui <br>https://github.com/imgui-rs/imgui-rs 
+- **imgui-rust**: Alternative (personal) imgui rust bindings <br>https://github.com/nsf/imgui-rust
+- **ImStrv** Patch Branch [features/string_view](https://github.com/ocornut/imgui/tree/features/string_view) to use string-range more commonly instead of zero-terminated strings.<br>https://github.com/ocornut/imgui/pull/3038
+- **rust-imgui-opengl-renderer** <br>https://github.com/michaelfairley/rust-imgui-opengl-renderer
+- **easy-imgui-rs**: Rust crates to build full GUI applications. <br>https://github.com/rodrigorc/easy-imgui-rs
+
+### Swift
+
+- **SwiftGui**: an experimental API inspired by SwiftUI declarative code, using Dear ImGui and running on OSX and iOS.<br>https://github.com/erickjung/SwiftGUI
+- **SwiftImGui**: Swift wrapper around Dear imgui for macOS, iOS and linux<br>https://github.com/ctreffs/SwiftImGui
+- **Swift-imgui**: Dear ImGui Swift Wrapper API for macOS and iOS <br>https://github.com/mnmly/Swift-imgui
+
+### Zig
+- **zig-gamedev/zgui**: Easy to use dear imgui bindings (includes ImPlot) <br> https://github.com/michal-z/zig-gamedev/blob/main/libs/zgui
+- **Zig-ImGui**: Zig bindings for ocornut/imgui, generated using cimgui/cimgui <br> https://github.com/SpexGuy/Zig-ImGui
+- **zig-imgui**: ImGui bindings for Zig, generated using dear bindings <br> https://github.com/pdoane/zig-imgui
+- **zig_workbench**<br>https://github.com/DarknessFX/zig_workbench
 
 ## Framework/Engine Backends
 
