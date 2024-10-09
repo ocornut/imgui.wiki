@@ -287,7 +287,7 @@ Main repository include examples for DirectX9, DirectX10, DirectX11, DirectX12, 
 ### Qt
 - **imgui-qt3d**: https://github.com/alpqr/imgui-qt3d
 - **QQuickItem (qrhiimgui2)**: Qt >= 6.4 https://github.com/alpqr/qrhiimgui2<br>Has a sample to integrate it in a QWindow if not using QtQuick. Supports imgui 1.87+
-- **QQuickItem (qrhiimgui)**: Qt >= 6 https://github.com/alpqr/qrhiimgui<br>Has a sample to integrate it in a QWindow if not using QtQuick.<br>_IMPORTANT: Requires a patch merged in a newer version of Qt 6 in order to use it in QML. Consider using qrhiimgui2 instead._
+- **QQuickItem (qrhiimgui)**: Qt >= 6 https://github.com/alpqr/qrhiimgui<br>Has a sample to integrate it in a QWindow if not using QtQuick. _IMPORTANT: Requires a patch merged in a newer version of Qt 6 in order to use it in QML. Consider using qrhiimgui2 instead._
 - **QQuickItem (imgui-qtquick)**: OpenGL only, Qt 5+: https://github.com/alpqr/imgui-qtquick
 - **QOpenGLWindow (qtimgui)**: https://github.com/seanchas116/qtimgui
 - **QtDirect3D**: https://github.com/giladreich/QtDirect3D
