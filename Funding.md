@@ -63,6 +63,7 @@ You can support continued development and maintenance with one-off or recurring 
 - [Remedy Entertainment](https://www.remedygames.com)
 - [Mobigame](https://www.mobigame.net)
 - [Sofistik](https://www.sofistik.com/en/company/about-us)
+- [Gravity Well](https://gravitywell.games/)
 - [FUTO](https://futo.org)
 - [Tuxedo Labs](https://www.tuxedolabs.com/)
 - [Esoterica Engine](https://www.esotericaengine.com/)
