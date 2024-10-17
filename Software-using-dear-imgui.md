@@ -185,6 +185,7 @@ Help us complete this list!
 | Game | RuneScape | Jagex | | [homepage](https://play.runescape.com/) / [ref](https://content.runescape.com/downloads/LICENCE.txt)
 | Game | Seaquence | | | [homepage](http://okaynokay.xyz/seaquence) / [shot](https://github.com/ocornut/imgui/issues/973#issuecomment-308277401)
 | Game | Shakedown Rally | | | [itchio](https://nothke.itch.io/shakedown)
+| Game | Sigil of Kings | Byte Arcane | | [steam](https://store.steampowered.com/app/2195820/Sigil_of_Kings/)
 | Game | Shenmue I & II (2018) | Sega, d3t | | [homepage](https://shenmue.sega.com)
 | Game | Shinorubi | | | [steam](https://store.steampowered.com/app/1665900/SHINORUBI/)
 | Game | Skull and Bones | **Ubisoft** | 💛 | [homepage](https://www.ubisoft.com/en-us/game/skull-and-bones)
