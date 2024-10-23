@@ -299,6 +299,9 @@ Main repository include examples for DirectX9, DirectX10, DirectX11, DirectX12, 
 ### SFML
 - **imgui-sfml**: https://github.com/SFML/imgui-sfml
 
+### Slang Graphics Layer
+- **thread #8089**: https://github.com/ocornut/imgui/issues/8089
+
 ### Sokol
 - **sokol-samples**: https://github.com/floooh/sokol-samples/blob/master/glfw/imgui-glfw.cc
 
