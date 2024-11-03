@@ -1,4 +1,4 @@
-_(had to turn off wiki editing, see [Home](Home) for details. you may post meaningful wiki diff in issues)_
+_(had to turn off wiki editing, see [Home](Home) for details. you may post meaningful wiki diff in issues/pr)_
 
 ## Index
 
