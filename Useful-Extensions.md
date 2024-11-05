@@ -282,6 +282,9 @@ More Node Editors stuff at [#306](https://github.com/ocornut/imgui/issues/306).
 **Fast(er) Software Rasterizer for Dear ImGui**
 <BR> [github/malamanteau](https://github.com/malamanteau/ImFastRast) [down]
 
+**Backend for Xlux**
+<BR> [github/Jaysmito101/Xlux](https://github.com/Jaysmito101/Xlux/blob/main/Sandbox/Source/imgui_impl_xlux.cpp)
+
 # Remoting
 
 **netImGui: Dear ImGui remote access library and application** (2020-2022)
