@@ -36,9 +36,9 @@ You can support continued development and maintenance with one-off or recurring 
 (Recent years supporters with links)
 
 **Double-chocolate sponsors**
-- **Blizzard**
 - [BeamNG](https://www.beamng.com/game/)
 - [Supercell](http://www.supercell.com)
+- **Blizzard**
 - NVIDIA
 - Ubisoft
 
