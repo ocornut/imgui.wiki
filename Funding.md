@@ -49,6 +49,7 @@ You can support continued development and maintenance with one-off or recurring 
 - [Asobo Studio](https://www.asobostudio.com)
 - [Avalanche Studios Group](https://avalanchestudios.com)
 - [G3Dvu](https://www.g3dvu.com)
+- [id Software](https://www.idsoftware.com)
 - [Lucid Games](https://www.lucidgames.co.uk)
 - [Noel Berry](https://noelberry.ca)
 - [Planestate Software](http://www.plane9.com)
