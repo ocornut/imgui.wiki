@@ -53,6 +53,7 @@ You can support continued development and maintenance with one-off or recurring 
 - [Lucid Games](https://www.lucidgames.co.uk)
 - [Noel Berry](https://noelberry.ca)
 - [Planestate Software](http://www.plane9.com)
+- [Valve](https://www.valvesoftware.com)
 - Adobe
 - Epic
 - Google
