@@ -429,6 +429,9 @@ More Node Editors stuff at [#306](https://github.com/ocornut/imgui/issues/306).
 <BR> [github/sammyfreg/UnrealNetImgui](https://github.com/sammyfreg/UnrealNetImgui)
 <BR> ![image](https://github.com/ocornut/imgui/assets/8225057/6976d8d8-ec4c-42a4-bc25-8648d94336a1)
 
+**SrgImGui**: plugin extends the functionality of ImGui by providing automatic setup, full BP-only usage and an Unreal property inspector. (2024)
+<BR> [github/SurgentStudios/SrgImGui](https://github.com/SurgentStudios/SrgImGui)
+
 # Miscellaneous
 
 **Combos with custom filtering and preview**
