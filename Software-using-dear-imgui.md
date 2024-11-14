@@ -439,6 +439,7 @@ Help us complete this list!
 | App | RemedyBG | | | [homepage](https://remedybg.itch.io/remedybg)
 | App | ReShade | | | [homepage](http://reshade.me) / [github](https://github.com/crosire/reshade)
 | Demo | Rise and Shine | Aberration Creations | | [homepage](http://www.pouet.net/prod.php?which=68178) / [shot](https://user-images.githubusercontent.com/8225057/37464207-f1ec0a8a-2857-11e8-9f84-bbc4eede53ba.jpg)
+| App | RNDR Network | | | [ref](https://rndr.x.io/assets/third-party-code-70c0893ac2ea65d9bfbbafabd1dff721995b9d07be71153a689865145ca3ad50.pdf)
 | App | rntviewer | | | [github](https://codeberg.org/silverweed/rntviewer)
 | App | RoboForm Revolutions | Machina Labs | | [video](https://www.youtube.com/watch?v=dCXu8Ju_fdY&t=400s)
 | App | rprof | @RudjiGames | | [github](https://github.com/RudjiGames/rprof)
