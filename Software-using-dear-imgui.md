@@ -59,6 +59,7 @@ Help us complete this list!
 | Game | Control | **Remedy Entertainment** | 💛 | [homepage](https://www.remedygames.com)
 | Game | Counter-Strike 2 | Valve Software | | [shot](https://user-images.githubusercontent.com/8225057/226986982-6b7a8924-ebfb-4b0a-9dbd-26a4cb6308ef.JPG)
 | Game | Crayta | **Unit 2 Games** | 💛 | [web](https://crayta.com/) / [video](https://www.youtube.com/watch?v=yWArxAPI8Jg)
+| Game | Crisis Core: Final Fantasy VII Reunion | Square Enix | | [ref](https://www.jp.square-enix.com/ccffvii_reunion/license.html)
 | Game | Crossout | Targem Games | | [web](https://crossout.net) / [shot](https://user-images.githubusercontent.com/8225057/51042368-65f37600-15bc-11e9-99cf-36e9f9822610.jpg)
 | Game | Cultist Astronaut | | | [steam](https://store.steampowered.com/app/1834700/Cultist_Astronaut/)
 | Game | Cyberpunk 2077 | CD Projekt Red | | [homepage](https://www.cyberpunk.net/)
