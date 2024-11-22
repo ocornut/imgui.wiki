@@ -45,7 +45,7 @@ You can support continued development and maintenance with one-off or recurring 
 **Chocolate sponsors**
 - **[OTOY](https://www.otoy.com/)**
 - **[G3Dvu](https://www.g3dvu.com)**
-- [Adobe]()
+- [Adobe](https://www.adobe.com/products/substance3d/apps/modeler.html)
 - [Aras Pranckevičius](http://aras-p.info/)
 - [Arkane Lyon](https://www.arkane-studios.com)
 - [Asobo Studio](https://www.asobostudio.com)
