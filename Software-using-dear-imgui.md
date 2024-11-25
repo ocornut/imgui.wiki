@@ -102,6 +102,7 @@ Help us complete this list!
 | Game | Fishdom | Playrix | | [video](https://www.youtube.com/watch?v=siGNaiytfRo&t=77s)
 | Game | Fisherboy | | | [shot](https://github.com/ocornut/imgui/issues/973#issuecomment-315665148) |
 | Game | Flight Simulator | **Asobo** | 💛 | [homepage](https://www.flightsimulator.com/) / [video](https://youtu.be/10P21oFOxAU?t=481)
+| Game | Flight Simulator 2024 | **Asobo** | 💛 | [homepage](https://www.flightsimulator.com/)
 | Game | For Honor | **Ubisoft** | 💛 | [blog](https://montreal.ubisoft.com/en/ubisoft-sponsors-user-interface-library-for-c-dear-imgui/)
 | Game | Fugl | Team Fugl | | [steam](https://store.steampowered.com/app/643810/Fugl/) / [homepage](http://fuglgame.com) |
 | Game | Future Unfolding | Spaces of Play | | [credits](https://www.mobygames.com/game/playstation-4/future-unfolding/credits)
