@@ -63,6 +63,7 @@ New to Dear ImGui? Check out the [[Getting Started guide|Getting-Started]].
 - [How to open an Issue or Pull Request #2261](https://github.com/ocornut/imgui/issues/2261)
 - [[Help wanted|Help-wanted]]
 - [Gallery threads](https://github.com/ocornut/imgui/issues/7503) / [Gallery Label](https://github.com/ocornut/imgui/labels/gallery): Post your screenshots / code here
+- [Community Guest Book](https://github.com/ocornut/imgui/issues/7840)
 
 ### Demo, Examples
 
