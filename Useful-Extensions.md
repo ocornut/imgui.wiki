@@ -142,6 +142,9 @@ More Node Editors stuff at [#306](https://github.com/ocornut/imgui/issues/306).
 **imfile**: Rust-only file dialog for ImGui (2023)
 <BR> [github/tseli0s/imfile](https://github.com/tseli0s/imfile)
 
+**ImGuiFD**: A Dear ImGui based File Dialog without any extra dependencies (not even STL!) (2022-2024)
+<BR> [github/Julianiolo/ImGuiFD](https://github.com/Julianiolo/ImGuiFD)
+
 **L2DFileDialog** (2020-2022)
 <BR> [github/Limeoats/L2DFileDialog](https://github.com/Limeoats/L2DFileDialog)
 <BR> ![](https://user-images.githubusercontent.com/1193295/103759110-79067880-5013-11eb-9fc5-522f3bb9e5df.png)
