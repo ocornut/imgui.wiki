@@ -56,6 +56,7 @@ Help us complete this list!
 | Game | Chrono-Drive | | | [video](https://www.youtube.com/watch?v=gFbh4wxZ6DE&feature=youtu.be&t=2m3s) |
 | Game | Clash of Clans | **Supercell** | 💛 | [homepage](https://supercell.com/en/games/clashofclans/) / [shot](https://user-images.githubusercontent.com/8225057/81696947-e3572100-9464-11ea-8f96-d88db7379420.PNG)
 | Game | Clockwork Aquario | Westone, United Games Entertainment | | [homepage](https://www.iningames.com/games/clockwork-aquario)
+| Game | Cooking Diary | Mytona | | [video](https://www.youtube.com/watch?v=c33btiw-vhg)
 | Game | Control | **Remedy Entertainment** | 💛 | [homepage](https://www.remedygames.com)
 | Game | Counter-Strike 2 | Valve Software | | [shot](https://user-images.githubusercontent.com/8225057/226986982-6b7a8924-ebfb-4b0a-9dbd-26a4cb6308ef.JPG)
 | Game | Crayta | **Unit 2 Games** | 💛 | [web](https://crayta.com/) / [video](https://www.youtube.com/watch?v=yWArxAPI8Jg)
