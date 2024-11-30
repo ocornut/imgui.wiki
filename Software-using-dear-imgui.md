@@ -178,6 +178,7 @@ Help us complete this list!
 | Game | Quake II (2023 remaster) | | | [blog](https://bethesda.net/en/article/6NIyBxapXOurTKtF4aPiF4/enhancing-quake-ii)
 | Game | Quake Champions | | | [post](https://www.unknowncheats.me/forum/quake-champions/212973-quake-champions-using-imgui.html)
 | Game | Railway Empire 2 | Gaming Minds | | [steam](https://store.steampowered.com/app/1644320/Railway_Empire_2/)
+| Game | Ravenswatch | Passtech Games | | [steam](https://store.steampowered.com/app/2071280/Ravenswatch/)
 | Game | Receiver 2 | Wolfire Games | | [homepage](https://store.steampowered.com/app/1129310/Receiver_2/) / [shots](https://github.com/ocornut/imgui/issues/3075#issuecomment-675511275)
 | Game | Re:creation | @eliasdaler | | [blog](https://eliasdaler.github.io/) |
 | Game | Red Dead Redemption 2 | Rockstar Games | | [homepage](https://www.rockstargames.com/reddeadredemption2) / [credits](https://github.com/ocornut/imgui/issues/2847#issuecomment-568252670)
