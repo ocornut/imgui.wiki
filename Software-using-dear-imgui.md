@@ -153,6 +153,7 @@ Help us complete this list!
 | Game | Onrush | Codemasters | | [homepage](http://www.codemasters.com/game/onrush/) / [video](https://www.youtube.com/watch?v=rC9wmXDzAX0&feature=youtu.be&t=18m42s)
 | Game | Openblack | | | [github](https://github.com/openblack/openblack) / [shot](https://user-images.githubusercontent.com/1013356/67159752-54a87880-f349-11e9-9df5-628594b3a745.gif)
 | Game | Orion Drift | Another Axiom | | [video](https://www.youtube.com/watch?v=LWvzanMj_sk)
+| Game | Out of Sight | Mainframe Games | | [steam](https://store.steampowered.com/app/1622570/Out_of_Sight/)
 | Game | Overgrowth | Wolfire Games | | [homepage](http://www.wolfire.com/overgrowth) / [shots](https://github.com/ocornut/imgui/issues/973#issuecomment-277081512)
 | Game | Overwatch 2 | **Blizzard** | 💛 | [blog](https://playoverwatch.com/en-us/news/23674944/) / [shot](https://user-images.githubusercontent.com/8225057/121402149-d784a980-c959-11eb-8617-b3e41c60c8c5.jpg)
 | Game | Oxygen Not Included | Klei || [steam](https://store.steampowered.com/app/457140/Oxygen_Not_Included)
