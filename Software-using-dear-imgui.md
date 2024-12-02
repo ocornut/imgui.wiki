@@ -242,11 +242,12 @@ Help us complete this list!
 | Game | Voxlands | VoxRay Games | | [steam](https://store.steampowered.com/app/2283580/Voxlands/)
 | Game | V-Rally 4 | **Kylotonn** | 💛 | 
 | Game | VRMONLINE-NX | | | [homepage](https://vrmcloud.net/nx/beta) 
-| Game | Warhammer 40,000: Darktide | Fatshark AB | | [homepage](https://www.playdarktide.com/)
-| Game | Watch Dogs: Legion | **Ubisoft** | 💛 | [homepage](https://www.ubisoft.com/en-gb/game/watch-dogs/legion) / [credits](https://www.mobygames.com/game/windows/watch-dogs-legion/credits)
 | Game | Warcraft III: Reforged | **Blizzard** | 💛 | [homepage](https://playwarcraft3.com)
 | Game | Warfork | | | [steam](https://store.steampowered.com/app/671610/Warfork/)
 | Game | Warhammer: Chaosbane | Eko Software | | [steam](https://store.steampowered.com/app/774241/Warhammer_Chaosbane/) / [shots](https://github.com/ocornut/imgui/issues/2847#issuecomment-560856396)
+| Game | Warhammer 40,000: Darktide | Fatshark AB | | [homepage](https://www.playdarktide.com/)
+| Game | Warhammer 40,000: Space Marine 2 | Saber Interactive | | [steam](https://store.steampowered.com/app/2183900/Warhammer_40000_Space_Marine_2/)
+| Game | Watch Dogs: Legion | **Ubisoft** | 💛 | [homepage](https://www.ubisoft.com/en-gb/game/watch-dogs/legion) / [credits](https://www.mobygames.com/game/windows/watch-dogs-legion/credits)
 | Game | Windjammers 2 | **Dotemu** | 💛 | [homepage](http://www.dotemu.com/game/windjammers-2/)
 | Game | WiLD | **Wild Sheep Studio** | 💛 | [homepage](http://www.wildsheepstudio.com) / [shots](https://github.com/ocornut/imgui/issues/539#issuecomment-193720307) |
 | Game | Wonder Boy: The Dragon's Trap | **Lizardcube** | 💛 | [homepage](http://www.TheDragonsTrap.com) / [shot](https://github.com/ocornut/imgui/issues/772#issuecomment-262975159) |
