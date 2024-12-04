@@ -30,7 +30,7 @@ New to Dear ImGui? Check out the [[Getting Started guide|Getting-Started]].
   - [Inputs](#inputs)
 - [Miscellaneous](#Miscellaneous)
   - [Building / Packaging Cruft](#building--packaging-cruft)
-  - [Third-party Frameworks, Templates](#third-party-frameworks-templates)
+  - [Third-party Frameworks, Templates, Starter Packs](#third-party-frameworks-templates-starter-packs)
   - [Notable forks](#notable-forks)
   - [Ports, Rewrites, Clones](#ports-rewrites-clones)
   - [Related/Suggested Libraries](#relatedsuggested-libraries)
@@ -164,7 +164,7 @@ New to Dear ImGui? Check out the [[Getting Started guide|Getting-Started]].
 - Fips (fips-imgui): fipsified imgui for fips build system [github/fungos/fips-imgui](https://github.com/fungos/fips-imgui)
 - GN (Chromium, ninja) BUILD.gn file: [github/ndsol/VolcanoSamples](https://github.com/ndsol/VolcanoSamples/blob/master/src/BUILD.gn)
 
-### Third-party Frameworks, Templates
+### Third-party Frameworks, Templates, Starter Packs
 
 (Please also check our [examples/](https://github.com/ocornut/imgui/tree/master/examples) folder in the repo, they work fine as starter apps!)
 
