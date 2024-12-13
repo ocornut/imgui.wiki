@@ -123,7 +123,7 @@ Help us complete this list!
 | Game | Homescapes | Playrix | | [video](https://www.youtube.com/watch?v=siGNaiytfRo&t=77s)
 | Game | Hyper Scape | **Ubisoft** | 💛 | [blog](https://montreal.ubisoft.com/en/ubisoft-sponsors-user-interface-library-for-c-dear-imgui/) / [video](https://www.youtube.com/watch?v=Q9gBfhZWQ6E)
 | Game | Hypersomnia | | | [steam](https://store.steampowered.com/app/2660970/Hypersomnia)
-| Game | Indiana Jones and the Great Circle | MachineGames | | [homepage](https://indianajones.bethesda.net)
+| Game | Indiana Jones and the Great Circle | **MachineGames** | 💛 | [homepage](https://indianajones.bethesda.net)
 | Game | Indivisible | Lab Zero Games | | [homepage](http://www.indivisiblegame.com/)
 | Game | Into the Breach | Subset Games | | [homepage](https://subsetgames.com/itb.html)
 | Game | Into the Necrovale | Casey Clyde | | [steam](https://store.steampowered.com/app/1717090/Into_the_Necrovale/)
