@@ -47,6 +47,7 @@ You can support continued development and maintenance with one-off or recurring 
 **Chocolate sponsors**
 - **[OTOY](https://www.otoy.com/)**
 - **[G3Dvu](https://www.g3dvu.com)**
+- **[Valve](https://www.valvesoftware.com)**
 - [Adobe](https://www.adobe.com/products/substance3d/apps/modeler.html)
 - [Aras Pranckevičius](http://aras-p.info/)
 - [Arkane Lyon](https://www.arkane-studios.com)
@@ -54,9 +55,9 @@ You can support continued development and maintenance with one-off or recurring 
 - [Avalanche Studios Group](https://avalanchestudios.com)
 - [id Software](https://www.idsoftware.com)
 - [Lucid Games](https://www.lucidgames.co.uk)
+- [Machine Games](https://www.machinegames.com/)
 - [Noel Berry](https://noelberry.ca)
 - [Planestate Software](http://www.plane9.com)
-- [Valve](https://www.valvesoftware.com)
 - Epic
 - Google
 - Pocketwatch Games
