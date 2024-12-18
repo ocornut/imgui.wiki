@@ -92,6 +92,10 @@ More Node Editors stuff at [#306](https://github.com/ocornut/imgui/issues/306).
 <BR> [github/epezent/implot](https://github.com/epezent/implot)
 <BR> ![](https://user-images.githubusercontent.com/1193295/96738879-79ea1f80-13bf-11eb-8e96-97f4acc8b79d.png)
 
+**ImPlot3D**: Immediate Mode 3D Plotting for Dear ImGui (2024)
+<BR> [github/brenocq/implot3d](https://github.com/brenocq/implot3d)
+<BR> ![image](https://github.com/user-attachments/assets/4ffa7484-a95a-4c00-a3fe-305b8f13b316)
+
 **imgui-plot** (2019-2023)
 <BR> [github/soulthreads/imgui-plot](https://github.com/soulthreads/imgui-plot)
 <BR> ![](https://user-images.githubusercontent.com/1193295/96739012-9f772900-13bf-11eb-831b-e4b1ba82e152.png)
