@@ -12,13 +12,13 @@ _(we had to turn off wiki editing, see [Home](Home) for details. you may post me
 
 ### cimgui
 
-https://github.com/cimgui/cimgui (2015-2024)
+https://github.com/cimgui/cimgui (2015-2025)
 <BR>Output C API + output metadata (see `generator/output/` folder) which can be used to automatically generate other bindings.
 <BR>**(Important: if your generator uses cimgui with imgui_internal.h parsing: both imgui.h and imgui_internal.h contents are output in the same file! PLEASE use the "location" metadata to detect internal contents and expose them differently to your users (e.g. separate namespace). Please do not expose internal contents to your users without them knowing about it!)**
 
 ### dear_bindings
 
-https://github.com/dearimgui/dear_bindings (2021-2024)
+https://github.com/dearimgui/dear_bindings (2021-2025)
 <BR>Dear Bindings generates a C API for Dear ImGui, and metadata so other languages can easily generate their own bindings on top.
 <BR>Can parse imgui.h, imgui_internal.h etc. and generate neatly decorated C versions (full comments, alignment).
 
@@ -41,7 +41,7 @@ Now on to the list...
 ### C
 
 - **cimgui**: auto-generated c-api wrapper for Dear ImGui <br>\*\***(metadata output from cimgui can be used to automatically generate other bindings**)\*\*<br>https://github.com/cimgui/cimgui
-- **dear_bindings**: auto-generated c-api wrapper for Dear ImGui <br>\*\***(metadata output from cimgui can be used to automatically generate other bindings**)\*\*<br>https://github.com/dearimgui/dear_bindings
+- **dear_bindings**: auto-generated c-api wrapper for Dear ImGui <br>\*\***(metadata output from dcimgui can be used to automatically generate other bindings**)\*\*<br>https://github.com/dearimgui/dear_bindings
 
 ### C#/.Net
 
