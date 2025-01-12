@@ -1,6 +1,6 @@
 **An exhaustive list of all known extensions/plugins/reusable piece of code related to Dear ImGui.**
 
-To get your extension added here: please make a post in the latest Gallery topic, with a link and preferably with a 500x250 image. Thank you!
+To get your extension added here: please make a post in the [latest Gallery topic](https://github.com/ocornut/imgui/labels/gallery), with a link and preferably with a 500x250 image. Thank you!
 
 _(had to turn off wiki editing, see [Home](Home) for details. you may post meaningful wiki diff in Issues)_
 <BR>_(wiki editors: the images on this page are 500x250 pixels. please try to keep new images the same size)_
