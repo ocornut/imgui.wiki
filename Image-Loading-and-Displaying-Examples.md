@@ -556,7 +556,7 @@ ID3D12Resource* my_texture = NULL;
 // In our example we use a simple ExampleDescriptorHeapAllocator helper.
 D3D12_CPU_DESCRIPTOR_HANDLE my_texture_srv_cpu_handle;
 D3D12_GPU_DESCRIPTOR_HANDLE my_texture_srv_gpu_handle;
-g_pd3dSrvDescHeapAlloc.Alloc(&my_texture_srv_cpu_handle, my_texture_srv_gpu_handle);
+g_pd3dSrvDescHeapAlloc.Alloc(&my_texture_srv_cpu_handle, &my_texture_srv_gpu_handle);
 
 // Load the texture from a file
 bool ret = LoadTextureFromFile("../../MyImage01.jpg", g_pd3dDevice, my_texture_srv_cpu_handle, &my_texture, &my_image_width, &my_image_height);
