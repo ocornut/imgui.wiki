@@ -399,6 +399,7 @@ Help us complete this list!
 | App | MAME (alternate debugger) | | | [homepage](http://mamedev.org/) / [shot](https://github.com/ocornut/imgui/issues/539#issuecomment-211326923)
 | App | MetalNES | @iaddis | | [github](https://github.com/iaddis/metalnes)
 | App | Milton | | | [homepage](https://www.miltonpaint.com/)
+| App | mindmap | | | [github](https://github.com/azula1A89/mindmap) / [shots](https://github.com/ocornut/imgui/issues/8333#issuecomment-2615011919)
 | App | MiniDart | @ebachard | | [homepage](https://framagit.org/ericb/miniDart) / [shot](https://framagit.org/ericb/miniDart/wikis/Pr%C3%A9sentation-du-logiciel-miniDart)
 | App | Mitsuba IM | | | [homepage](http://alphanew.net/projects.php)
 | App | Mockingbird | @Farfetch | | [github](https://github.com/Farfetch/mockingbird)
