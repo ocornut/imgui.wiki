@@ -376,6 +376,7 @@ Help us complete this list!
 | App | Keytap/kbd-audio | | | [homepage](https://ggerganov.github.io/jekyll/update/2018/11/24/keytap.html) / [shot](https://camo.githubusercontent.com/00e50db2d5e64f98c168afcae7ad8d95dfd20653/68747470733a2f2f692e696d6775722e636f6d2f4c526e546b50412e6a7067)
 | Engine | Kit Framework | | 💛 | [shot](https://github.com/ocornut/imgui/issues/539#issuecomment-226131049)
 | App | kkpView | @ConspiracyHu | | [github](https://github.com/ConspiracyHu/kkpView-public)
+| App | Kolosal AI | Genta Technology | [github](https://github.com/Genta-Technology/Kolosal)
 | App | LabSound GraphToy | @meshula | | [github](https://github.com/LabSound/LabSoundGraphToy)
 | App | Lasir270 | Rekrom Optoelektronik | | [homepage](https://rekrom.com/) |
 | App | ledSynthMaster | @olekristensen | | [github](https://github.com/olekristensen/ledSynthMaster) / [shot](https://github.com/ocornut/imgui/issues/539#issuecomment-233914952)
