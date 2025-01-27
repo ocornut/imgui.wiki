@@ -275,6 +275,7 @@ Help us complete this list!
 | App | alphaTerm | | | [homepage](http://www.alphaticks.io) / [shot](https://user-images.githubusercontent.com/8225057/105607011-af2a5300-5d9c-11eb-9bc8-39d3310e2192.jpg)
 | App | amodemGUI | | | [github](https://github.com/YD1RUH/amodemGUI)
 | Engine | ANARI SDK | Khronos Group | | [github](https://github.com/KhronosGroup/ANARI-SDK/tree/main/libs/anari_viewer)
+| App | App3D | | | [shots](https://github.com/ocornut/imgui/issues/8333#issuecomment-2612333616)
 | App | Apple2Emu | @allender | | [github](https://github.com/allender/apple2emu) / [shot](https://github.com/ocornut/imgui/issues/973#issuecomment-280105757)
 | App | AVETO.vis | B-plus | | [homepage](https://www.b-plus.com/en/products/automotive/measurement-logging/avetorec/avetovis.html)
 | App | AV Latency.com Toolkit | | | [homepage](https://avlatency.com/tools/av-latency-com-toolkit/)
