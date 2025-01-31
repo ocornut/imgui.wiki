@@ -378,7 +378,7 @@ Help us complete this list!
 | App | Keytap/kbd-audio | | | [homepage](https://ggerganov.github.io/jekyll/update/2018/11/24/keytap.html) / [shot](https://camo.githubusercontent.com/00e50db2d5e64f98c168afcae7ad8d95dfd20653/68747470733a2f2f692e696d6775722e636f6d2f4c526e546b50412e6a7067)
 | Engine | Kit Framework | | 💛 | [shot](https://github.com/ocornut/imgui/issues/539#issuecomment-226131049)
 | App | kkpView | @ConspiracyHu | | [github](https://github.com/ConspiracyHu/kkpView-public)
-| App | Kolosal AI | Genta Technology | [github](https://github.com/Genta-Technology/Kolosal)
+| App | Kolosal AI | Genta Technology | | [github](https://github.com/Genta-Technology/Kolosal)
 | App | LabSound GraphToy | @meshula | | [github](https://github.com/LabSound/LabSoundGraphToy)
 | App | Lasir270 | Rekrom Optoelektronik | | [homepage](https://rekrom.com/) |
 | App | ledSynthMaster | @olekristensen | | [github](https://github.com/olekristensen/ledSynthMaster) / [shot](https://github.com/ocornut/imgui/issues/539#issuecomment-233914952)
@@ -419,8 +419,8 @@ Help us complete this list!
 | App | NST | @martinpetkovski | | [homepage](https://www.najjak.com/nst) / [shots](https://github.com/ocornut/imgui/issues/4451#issuecomment-955198217)
 | App | NVIDIA Omniverse | **NVIDIA** | 💛 | [homepage](https://developer.nvidia.com/nvidia-omniverse) / [video](https://github.com/ocornut/imgui/issues/2529#issuecomment-495553527)
 | App | NVIDIA Texture Tools Exporter | **NVIDIA** | 💛 | [homepage](https://developer.nvidia.com/nvidia-texture-tools-exporter) / [shot](https://user-images.githubusercontent.com/8225057/78002103-f8ee0c80-7336-11ea-9fe6-660e22f3e3f0.jpg)
-| Engine | Nuake Engine | | [github](https://github.com/antopilo/nuake) / [shots](https://github.com/ocornut/imgui/issues/8333#issuecomment-2615857733)
-| Engine | Nu Game Engine | | [github](https://github.com/bryanedds/Nu)
+| Engine | Nuake Engine | | | [github](https://github.com/antopilo/nuake) / [shots](https://github.com/ocornut/imgui/issues/8333#issuecomment-2615857733)
+| Engine | Nu Game Engine | | | [github](https://github.com/bryanedds/Nu)
 | App | Oculus Home | Oculus | | 
 | App | Oculus Monitor | @rajetic | | [post](https://forums.oculusvr.com/community/discussion/69471/oculus-monitor) / [github](https://github.com/rajetic/OculusMonitor)
 | App | OdinVR | OdinVR | | [homepage](http://odenvr.com)
