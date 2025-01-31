@@ -178,7 +178,7 @@ Help us complete this list!
 | Game | Pokémon Scarlet and Violet | Game Freak | | [homepage](https://scarletviolet.pokemon.com/en-us/)
 | Game | Portal with RTX | Lightspeed Studios / NVIDIA | | [homepage](https://www.nvidia.com/en-us/geforce/campaigns/play-portal-with-rtx/) / [shot](https://user-images.githubusercontent.com/278957/206586315-2f8a8f80-b468-4236-a510-453e6a63d77d.png)
 | Game | Portal: Revolution | Second Face Software | | [steam](https://store.steampowered.com/app/601360/Portal_Revolution)
-| Game | Prince of Persia: The Lost Crown | **Ubisoft** | 💛 |
+| Game | Prince of Persia: The Lost Crown | **Ubisoft** | |
 | Game | Project Zomboid | The Indie Stone | | [steam](https://store.steampowered.com/app/108600/Project_Zomboid/) / [video](https://www.youtube.com/watch?v=Qy8xQC1KKh4) / [blog](https://projectzomboid.com/blog/news/2024/02/leapdoid/)
 | Game | Puzzle Catcher | BlitWise Productions | | [homepage](https://www.puzzlecatcher.com)
 | Game | Quake (2021 remaster) | Bethesda | | [homepage](https://bethesda.net/en/game/quake)
@@ -200,7 +200,7 @@ Help us complete this list!
 | Game | Sigil of Kings | Byte Arcane | | [steam](https://store.steampowered.com/app/2195820/Sigil_of_Kings/)
 | Game | Shenmue I & II (2018) | Sega, d3t | | [homepage](https://shenmue.sega.com)
 | Game | Shinorubi | | | [steam](https://store.steampowered.com/app/1665900/SHINORUBI/)
-| Game | Skull and Bones | **Ubisoft** | 💛 | [homepage](https://www.ubisoft.com/en-us/game/skull-and-bones)
+| Game | Skull and Bones | Ubisoft | | [homepage](https://www.ubisoft.com/en-us/game/skull-and-bones)
 | Game | Sky: Children of the Light | thatgamecompany | | [steam](https://store.steampowered.com/app/2325290/Sky_Children_of_the_Light/)
 | Game | Slitterhead | Bokeh Game Studio | | | [video](https://www.youtube.com/watch?t=136&v=zM3M3jTEAZM&feature=youtu.be)
 | Game | SNES Classic Mini | Nintendo | | [shot](https://user-images.githubusercontent.com/8225057/31039823-4aef87e2-a581-11e7-8329-077f5ded258d.jpg)
