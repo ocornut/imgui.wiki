@@ -261,6 +261,7 @@ Help us complete this list!
 | Game | WRC 8 | **Kylotonn** | 💛 | |
 | Game | WRC 9 | **Kylotonn** | 💛 | |
 | Game | WRC 10 FIA World Rally Championship | **Kylotonn** | 💛 | |
+| Game | WRC Generations | Kylotonn | | 
 | Game | Yo-Kai Watch 4 | Level-5 | | [shot](https://user-images.githubusercontent.com/8225057/97118313-a24c8380-1709-11eb-812d-c0bff0a3bc17.png)
 | Game | Zombie Tsunami | **Mobigame** | 💛 | [appstore](https://itunes.apple.com/us/app/zombie-tsunami/id529652920?mt=8)
 
