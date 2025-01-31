@@ -404,6 +404,7 @@ Help us complete this list!
 | App | Mitsuba IM | | | [homepage](http://alphanew.net/projects.php)
 | App | Mockingbird | @Farfetch | | [github](https://github.com/Farfetch/mockingbird)
 | App | MSI Kombustor | MSI/Geeks3D | | [homepage](https://geeks3d.com/furmark/kombustor/)
+| App | MungPlex | | | [github](https://github.com/CosmoCortney/MungPlex) / [shots](https://github.com/ocornut/imgui/issues/7959#issuecomment-2578606520)
 | Engine | NAP Framework | NAP Labs | | [homepage](https://www.napframework.com)
 | Engine | nCine | @encelo | | [homepage](https://ncine.github.io/) / [shot](https://ncine.github.io/img/gallery/ncParticleEditor.png) / [shot](https://ncine.github.io/img/gallery/ImGui_overlay.png)
 | App | Neuro-OCT | | | [homepage](https://mll-luebeck.com/en/public-projects/neuro-oct/)
