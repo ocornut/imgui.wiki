@@ -40,24 +40,24 @@ You can support continued development and maintenance with one-off or recurring 
 
 **Double-chocolate sponsors**
 - [Supercell](http://www.supercell.com)
-- [BeamNG](https://www.beamng.com/game/)
+- [Valve](https://www.valvesoftware.com)
+- BeamNG
 - NVIDIA
 - Ubisoft
 
 **Chocolate sponsors**
 - **[OTOY](https://www.otoy.com/)**
 - **[G3Dvu](https://www.g3dvu.com)**
-- **[Valve](https://www.valvesoftware.com)**
 - [Adobe](https://www.adobe.com/products/substance3d/apps/modeler.html)
 - [Aras Pranckevičius](http://aras-p.info/)
 - [Arkane Lyon](https://www.arkane-studios.com)
 - [Asobo Studio](https://www.asobostudio.com)
-- [Avalanche Studios Group](https://avalanchestudios.com)
 - [id Software](https://www.idsoftware.com)
 - [Lucid Games](https://www.lucidgames.co.uk)
 - [Machine Games](https://www.machinegames.com/)
 - [Noel Berry](https://noelberry.ca)
 - [Planestate Software](http://www.plane9.com)
+- Avalanche Studios Group
 - Epic
 - Google
 - Pocketwatch Games
@@ -67,6 +67,7 @@ You can support continued development and maintenance with one-off or recurring 
 - [SCS Software](https://www.scssoft.com/)
 - [Remedy Entertainment](https://www.remedygames.com)
 - [Mobigame](https://www.mobigame.net)
+- [Sebastian Schöner](http://blog.s-schoener.com/)
 - [Sofistik](https://www.sofistik.com/en/company/about-us)
 - [Gravity Well](https://gravitywell.games/)
 - [FUTO](https://futo.org)
