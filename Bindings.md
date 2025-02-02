@@ -92,6 +92,7 @@ Now on to the list...
 ### JavaScript
 
 - **imgui-js**: JavaScript bindings for Dear ImGui using Emscripten and TypeScript <br>https://github.com/flyover/imgui-js + also see [web demo](https://flyover.github.io/imgui-js/example/)
+- **jsimgui** JavaScript bindings for Dear ImGui <br>https://jsr.io/@mori2003/jsimgui
 
 ### Julia
 
