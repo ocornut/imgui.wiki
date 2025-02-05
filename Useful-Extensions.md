@@ -141,6 +141,8 @@ More Node Editors stuff at [#306](https://github.com/ocornut/imgui/issues/306).
 
 # File Browsers / File Dialog
 
+(also consider using [native file dialogs](https://github.com/btzy/nativefiledialog-extended).)
+
 **ImFileDialog**: A simple file dialog library [... ] supports favorites, actual Windows icons, image previews, zooming in, (2021)
 <BR> [github/dfranx/ImFileDialog](https://github.com/dfranx/ImFileDialog)
 <BR> ![ImFileDialog](https://user-images.githubusercontent.com/8225057/107156759-88654280-6980-11eb-88ea-774b3119d4d3.png)
