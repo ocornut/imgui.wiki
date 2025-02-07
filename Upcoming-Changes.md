@@ -1,5 +1,6 @@
-Last updated 2023/08.
-This is a higher-level list of intent. Refer to [Issues](https://github.com/ocornut/imgui/issues) and TODO.txt for a more detailed list.
+This is a rarely updated, higher-level list of intent. 
+<BR>
+**Section 6 of "[10 years of Dear ImGui](https://github.com/ocornut/imgui/issues/7892)" has more details on some of those topics.**
 
 ## Viewport
 
