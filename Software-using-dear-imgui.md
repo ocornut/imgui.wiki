@@ -522,6 +522,7 @@ Help us complete this list!
 | App | Unknown software | Boston Dynamics | | [shot](https://user-images.githubusercontent.com/8225057/81697446-52347a00-9465-11ea-81be-6fa35ae73821.JPG)
 | App | Unknown software | Future Facilities | | [licence](https://www.futurefacilities.com/LicenseAgreement/ThirdParty/)
 | App | Unknown software | Rovio | | [licence](https://www.rovio.com/oss/license/imgui)
+| App | uscope / μscope | | | [github](https://github.com/jcalabro/uscope)
 | App | vdb | | | [homepage](https://lightbits.github.io/vdb/) / [gallery](https://github.com/lightbits/vdb/blob/master/gallery.md)
 | App | vengi-voxedit Voxel Editor | @mgerhardy | | [homepage](https://mgerhardy.github.io/vengi) / [github](https://github.com/mgerhardy/vengi) |
 | App | vicius software updater | @nefarius | | [github](https://github.com/nefarius/vicius) |
