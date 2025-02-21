@@ -57,6 +57,7 @@ You can support continued development and maintenance with one-off or recurring 
 - [Machine Games](https://www.machinegames.com/)
 - [Noel Berry](https://noelberry.ca)
 - [Planestate Software](http://www.plane9.com)
+- [Tanius Technology](http://www.tanius.com)
 - Avalanche Studios Group
 - Epic
 - Google
