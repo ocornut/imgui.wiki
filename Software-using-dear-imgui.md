@@ -239,6 +239,7 @@ Help us complete this list!
 | Game | Tom Clancy's Rainbow Six Siege | **Ubisoft** | 💛 | [blog](https://montreal.ubisoft.com/en/ubisoft-sponsors-user-interface-library-for-c-dear-imgui/) / [shots](https://github.com/ocornut/imgui/issues/2847#issuecomment-567692465)
 | Game | TopSpin 2K25 | Hangar 13 Brighton | | [homepage](https://topspin.2k.com/2k25/)
 | Game | Tortuga - A Pirate's Tale | Gaming Minds | | [store](https://store.epicgames.com/en-US/p/tortuga-a-pirates-tale-e02635)
+| Game | Total Battle | **Scorewarrior** | 💛 | [ios](https://apps.apple.com/us/app/total-battle-war-of-empires/id1274132545) / [android](https://play.google.com/store/apps/details?id=com.totalbattle&hl=en)
 | Game | Total War: Three Kingdoms | Creative Assembly | | [steam](https://store.steampowered.com/app/779340/Total_War_THREE_KINGDOMS)
 | Game | TT Isle of Man: Ride of the Edge | **Kylotonn** | 💛 | [shots](https://github.com/ocornut/imgui/issues/1269#issuecomment-322049726)
 | Game | Unravel Two | Coldwood Interactive | | [shot](https://user-images.githubusercontent.com/8225057/41195062-e06fcb4e-6c26-11e8-9ef3-0a00c9541029.jpg)
