@@ -41,6 +41,7 @@ You can support continued development and maintenance with one-off or recurring 
 **Double-chocolate sponsors**
 - [Supercell](http://www.supercell.com)
 - [Valve](https://www.valvesoftware.com)
+- [Scorewarrior](https://scwr.gg/imgui)
 - BeamNG
 - NVIDIA
 - Ubisoft
