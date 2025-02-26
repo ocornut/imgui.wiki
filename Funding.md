@@ -12,7 +12,7 @@ We have answered [thousands of community questions/issues](https://github.com/oc
 
 We have created a [test engine & test suite](https://github.com/ocornut/imgui_test_engine) to test the library, minimize regressions, facilitate contributions and effectively contributes to documenting the code (pro-tip: if you are unsure what some code is for, disable it and run the test suite!).
 
-We are ensuring at every moment that the library is the most efficient it can be (with strict standards aligning with the needs of game developers, such as: 0 allocation on most frames).
+We are ensuring at every moment that the library is the most efficient it can be (with strict standards aligning with the needs of game developers, such as: 0 heap allocations on most frames).
 
 We are designing easy and well-documented transitions to updated APIs when changes are necessary, because code written by users often lives for years or decades.
 
