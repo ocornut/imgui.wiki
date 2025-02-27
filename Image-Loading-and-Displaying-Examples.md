@@ -164,6 +164,7 @@ bool LoadTextureFromFile(const char* file_name, GLuint* out_texture, int* out_wi
     fseek(f, 0, SEEK_SET);
     void* file_data = IM_ALLOC(file_size);
     fread(file_data, 1, file_size, f);
+    fclose(f);
     bool ret = LoadTextureFromMemory(file_data, file_size, out_texture, out_width, out_height);
     IM_FREE(file_data);
     return ret;
@@ -316,6 +317,7 @@ bool LoadTextureFromFile(const char* file_name, ID3D11ShaderResourceView** out_s
     fseek(f, 0, SEEK_SET);
     void* file_data = IM_ALLOC(file_size);
     fread(file_data, 1, file_size, f);
+    fclose(f);
     bool ret = LoadTextureFromMemory(file_data, file_size, out_srv, out_width, out_height);
     IM_FREE(file_data);
     return ret;
@@ -528,6 +530,7 @@ bool LoadTextureFromFile(const char* file_name, ID3D12Device* d3d_device, D3D12_
     fseek(f, 0, SEEK_SET);
     void* file_data = IM_ALLOC(file_size);
     fread(file_data, 1, file_size, f);
+    fclose(f);
     bool ret = LoadTextureFromMemory(file_data, file_size, d3d_device, srv_cpu_handle, out_tex_resource, out_width, out_height);
     IM_FREE(file_data);
     return ret;
@@ -636,6 +639,7 @@ bool LoadTextureFromFile(const char* file_name, SDL_Renderer* renderer, SDL_Text
     fseek(f, 0, SEEK_SET);
     void* file_data = IM_ALLOC(file_size);
     fread(file_data, 1, file_size, f);
+    fclose(f);
     bool ret = LoadTextureFromMemory(file_data, file_size, renderer, out_texture, out_width, out_height);
     IM_FREE(file_data);
     return ret;
@@ -694,6 +698,7 @@ bool LoadTextureFromFile(const char* file_name, SDL_Renderer* renderer, SDL_Text
     fseek(f, 0, SEEK_SET);
     void* file_data = IM_ALLOC(file_size);
     fread(file_data, 1, file_size, f);
+    fclose(f);
     bool ret = LoadTextureFromMemory(file_data, file_size, renderer, out_texture, out_width, out_height);
     IM_FREE(file_data);
     return ret;
@@ -1101,6 +1106,7 @@ bool LoadTextureFromFile(const char* file_name, WGPUDevice device, WGPUQueue que
     fseek(f, 0, SEEK_SET);
     void * file_data = IM_ALLOC(file_size);
     fread(file_data, 1, (size_t)file_size, f);
+    fclose(f);
     bool ret = LoadTextureFromMemory(file_data, (size_t)file_size, device, queue, out_texture, out_texture_view, out_width, out_height);
     IM_FREE(file_data);
     return ret;
