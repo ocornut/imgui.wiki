@@ -8,11 +8,7 @@ This is a rarely updated, higher-level list of intent.
 
 ## DPI
 
-- Better DPI support (current solution is for user to load font + scale style according to DPI). ([#1676](https://github.com/ocornut/imgui/issues/1676))
-
-## Multi-Select
-
-- Finish/public multi-selection API (1.90?), to support Shift+Click, Shift+Arrow, etc. with large clipped sets + advanced demos.
+- Better DPI support (current solution is for user to load font + scale style according to DPI). (v1.92: [#8465](https://github.com/ocornut/imgui/issues/8465), [#1676](https://github.com/ocornut/imgui/issues/1676))
 
 ## Navigation, Controls
 
@@ -24,11 +20,11 @@ This is a rarely updated, higher-level list of intent.
 
 ## Docking
 
-- Improve/rewrite [Docking](https://github.com/ocornut/imgui/wiki/Docking) toward merging in 2.0. ([#2109](https://github.com/ocornut/imgui/issues/2109))
+- Improve/rewrite [Docking](https://github.com/ocornut/imgui/wiki/Docking) toward merging in v2.00. ([#2109](https://github.com/ocornut/imgui/issues/2109))
 
 ## Text/Fonts
 
-- Finish work/design on backend texture update ([#3761](https://github.com/ocornut/imgui/issues/3761).
+- Finish work on dynamic font and incremental atlas updates (v1.92: [#8465](https://github.com/ocornut/imgui/issues/8465)).
 - Incremental font atlas updates.
 - Rewrite better text primitives.
 
