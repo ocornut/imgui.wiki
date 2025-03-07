@@ -475,7 +475,7 @@ Help us complete this list!
 | App | RoboForm Revolutions | Machina Labs | | [video](https://www.youtube.com/watch?v=dCXu8Ju_fdY&t=400s)
 | App | rprof | @RudjiGames | | [github](https://github.com/RudjiGames/rprof)
 | App | R&S WinIQSIM2 | Rohde & Schwarz | | [web](https://www.rohde-schwarz.com/fr/produits/test-et-mesure/logiciel-de-generation-de-signaux/rs-winiqsim2_63493-7614.html)
-| App | SatDump | Aang23 | | [github](https://github.com/altillimity/satdump)
+| App | SatDump | Aang23 | | [homepage](https://www.satdump.org) / [shots](https://github.com/ocornut/imgui/issues/8333#issuecomment-2706734935)
 | App | ScalaPixel | | | [github](https://github.com/lapinozz/ScalaPixel) / [shot](https://github.com/ocornut/imgui/issues/772#issuecomment-248404445) / [shot](https://user-images.githubusercontent.com/8225057/37464208-f201c8ac-2857-11e8-97be-66010be9e7be.jpg)
 | App | Sculptron | OTOY | | [post](https://render.otoy.com/forum/viewtopic.php?f=7&t=73278) / [video](https://www.youtube.com/watch?v=aEcKpEvTVcc)
 | App | SdfFontDesigner | @aiekick | | [github](https://github.com/aiekick/SdfFontDesigner) / [shot](https://twitter.com/hashtag/SdfFontDesigner)
