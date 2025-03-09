@@ -364,6 +364,7 @@ Help us complete this list!
 | App | HCK_ | | | [shot](https://github.com/ocornut/imgui/issues/973#issuecomment-274636854)
 | App | OpenDiablo 2 HellSpawner | | | [github](https://github.com/OpenDiablo2/HellSpawner)
 | App | IceSL | Loria | | [homepage](http://shapeforge.loria.fr/icesl/)
+| App | IEMidi | | | [github](https://github.com/Interactive-Echoes/IEMidi) / [shots](https://github.com/ocornut/imgui/issues/8333#issuecomment-2708916200)
 | App | IFStile | | | [homepage](https://ifstile.com)
 | App | IKEA Stråla Editor | IKEA | | [video](https://youtu.be/Kup0d4Te3n0?si=hfL0MAUdbhnFVnjX&t=882)
 | Emu | ImChip8 | | | [github](https://github.com/uafio/ImChip8)
