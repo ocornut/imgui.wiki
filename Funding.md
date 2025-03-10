@@ -51,7 +51,6 @@ You can support continued development and maintenance with one-off or recurring 
 - **[G3Dvu](https://www.g3dvu.com)**
 - [Adobe](https://www.adobe.com/products/substance3d/apps/modeler.html)
 - [Aras Pranckevičius](http://aras-p.info/)
-- [Arkane Lyon](https://www.arkane-studios.com)
 - [Asobo Studio](https://www.asobostudio.com)
 - [id Software](https://www.idsoftware.com)
 - [Lucid Games](https://www.lucidgames.co.uk)
@@ -59,6 +58,7 @@ You can support continued development and maintenance with one-off or recurring 
 - [Noel Berry](https://noelberry.ca)
 - [Planestate Software](http://www.plane9.com)
 - [Tanius Technology](http://www.tanius.com)
+- Arkane Lyon
 - Avalanche Studios Group
 - Epic
 - Google
