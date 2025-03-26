@@ -246,7 +246,7 @@ More Node Editors stuff at [#306](https://github.com/ocornut/imgui/issues/306).
 
 # GUI/Layout Editor/Generator
 
-**ImRAD** (2023-2024)
+**ImRAD** (2023-2025)
 <BR> _ImRAD is a GUI builder for the ImGui library. It generates and parses C++ code which can be directly used in your application._
 <BR> [github/tpecholt/imrad](https://github.com/tpecholt/imrad)
 <BR> ![](https://github.com/user-attachments/assets/342a4300-7d5d-4674-bcbb-706f08218b9c)
@@ -271,6 +271,9 @@ More Node Editors stuff at [#306](https://github.com/ocornut/imgui/issues/306).
 **HImGuiEditor (2020-2023)**
 <BR> [issue #6157](https://github.com/ocornut/imgui/issues/6157) / [GitHub/HalfPeople/HImGuiEditor](https://github.com/Half-People/HImGuiEditor/tree/main)
 <BR> ![](https://github.com/ocornut/imgui/assets/56476339/1d8c2942-9c41-4a48-a942-7cdb6acfc384)
+
+**Dear-Design-Manager (2025)**
+<BR> [github/Toikron/Dear-Design-Manager](https://github.com/Toikron/Dear-Design-Manager)
 
 # Styling
 
