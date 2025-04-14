@@ -113,6 +113,7 @@ Now on to the list...
 - **lua-ffi-bindings**: FFI bindings for LuaJIT <br>https://github.com/thenumbernine/lua-ffi-bindings
 - **sol2_imgui_bindings**: ImGui bindings for Sol2 <br>https://github.com/MSeys/sol2_ImGui_Bindings
 - **Gideros_ImGui**: ImGui bindings for Gideros Studio <br>https://github.com/MultiPain/Gideros_ImGui
+- **ImGuiLuaGen**: Dear ImGUI <> LuaJIT-FFI wrapper generator <br>https://github.com/BeamNG/ImGuiLuaGen
 
 ### Nim
 
