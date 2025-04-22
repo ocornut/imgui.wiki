@@ -263,6 +263,7 @@ See https://github.com/ocornut/imgui/issues/5031 for industry job offers relatin
 - 2024-09: Debug BETTER with ImGui in Godot 4: [video](https://www.youtube.com/watch?v=Zcgz3FNdj5w)
 - 2024-11: Dear ImGui: Build a c++ debugger and editor | Jack Chen | NZGDC 2024: [video](https://www.youtube.com/watch?v=c33btiw-vhg)
 - 2025-03: Odin SDL3 GPU Tutorial: Dear ImGui, Tuning stuff with Debug UI: [video](https://www.youtube.com/watch?v=HHYYE-ihLLg)
+- 2025-04: C++: Rendering An OpenGL Framebuffer Into A Dear ImGui Window: [blog](https://www.codingwiththomas.com/blog/rendering-an-opengl-framebuffer-into-a-dear-imgui-window)
 
 **Korean**
 - 2018-01: GLFW 사용 방법 정리 (Windows 10, VS2017) [3dshovel.blogspot.com](https://3dshovel.blogspot.com/2018/01/glfw-windows-10-visual-studio-2017.html)
