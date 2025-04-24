@@ -39,6 +39,7 @@ You can support continued development and maintenance with one-off or recurring 
 - **Blizzard**
 
 **Double-chocolate sponsors**
+- [Riot Games](http://www.riotgames.com)
 - [Supercell](http://www.supercell.com)
 - [Valve](https://www.valvesoftware.com)
 - [Scorewarrior](https://scwr.gg/imgui)
