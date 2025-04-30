@@ -111,6 +111,7 @@ Help us complete this list!
 | Game | For Honor | **Ubisoft** | 💛 | [blog](https://montreal.ubisoft.com/en/ubisoft-sponsors-user-interface-library-for-c-dear-imgui/)
 | Game | Fugl | Team Fugl | | [steam](https://store.steampowered.com/app/643810/Fugl/) / [homepage](http://fuglgame.com) |
 | Game | Future Unfolding | Spaces of Play | | [credits](https://www.mobygames.com/game/playstation-4/future-unfolding/credits)
+| Game | Gloamvault | | | [steam](https://store.steampowered.com/app/3460840/Gloamvault/) / [shots](https://github.com/ocornut/imgui/issues/8333#issuecomment-2841577387)
 | Game | GOATi Traffic Simulation | GOATi | | [video](https://www.youtube.com/watch?v=A0ZdyzekVBo)
 | Game | God of War Ragnarök | Santa Monica Studio | | [shots](https://github.com/ocornut/imgui/issues/5886#issuecomment-1514971994)
 | Game | Good Company | Chasing Carrots | | [homepage](https://www.chasing-carrots.com/)
