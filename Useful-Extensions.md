@@ -465,6 +465,10 @@ More Node Editors stuff at [#306](https://github.com/ocornut/imgui/issues/306).
 
 # Miscellaneous
 
+**ImSearch**: Immediate mode searching, an extension for Dear ImGui (2025)
+<BR> [github.com/GuusKemperman/imsearch](https://github.com/GuusKemperman/imsearch)
+<BR> ![image](https://github.com/user-attachments/assets/8a7192c2-f6d6-4cfb-bfc2-cbf817dbb7db)
+
 **Combos with custom filtering and preview**
 <BR> [issue #1658](https://github.com/ocornut/imgui/issues/1658)
 
