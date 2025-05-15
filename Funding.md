@@ -56,13 +56,13 @@ You can support continued development and maintenance with one-off or recurring 
 - [id Software](https://www.idsoftware.com)
 - [Lucid Games](https://www.lucidgames.co.uk)
 - [Machine Games](https://www.machinegames.com/)
-- [Noel Berry](https://noelberry.ca)
 - [Planestate Software](http://www.plane9.com)
 - [Tanius Technology](http://www.tanius.com)
 - Arkane Lyon
 - Avalanche Studios Group
 - Epic
 - Google
+- Noel Berry
 - Pocketwatch Games
 - RAD Game Tools
 
