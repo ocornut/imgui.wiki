@@ -78,6 +78,7 @@ Help us complete this list!
 | Game | Dishonored 2 | **Arkane Studios** | 💛 | [homepage](https://bethesda.net/fr/game/dishonored)
 | Game | Dishonored: Death of the Outsider | **Arkane Studios** | 💛 | [homepage](https://bethesda.net/fr/game/dishonored)
 | Game | Doom Eternal | id Software | | [shot](https://user-images.githubusercontent.com/8225057/77301209-93bf6900-6cef-11ea-9e89-9b4334ef6f53.jpg) / [credits](https://www.mobygames.com/game/windows/doom-eternal/credits)
+| Game | Doom: The Dark Ages | **id Software** | 💛 | [homepage](https://doom.bethesda.net/)
 | Game | Don't Starve Together | Klei || [steam](https://store.steampowered.com/app/322330/Dont_Starve_Together/)
 | Game | Door Kickers 2 | KillHouse | | [video](https://twitter.com/inthekillhouse/status/1243610799979089921)
 | Game | Dreams | **Media Molecule** | 💛 | [homepage](http://dreams.mediamolecule.com) / [shot](https://github.com/ocornut/imgui/assets/8225057/e9629b4c-33c9-4bcd-bec1-4c7fc9faba8b) |
