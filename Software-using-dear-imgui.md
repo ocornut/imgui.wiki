@@ -56,6 +56,7 @@ Help us complete this list!
 | Game | Call of Duty Black Ops Cold War | Treyarch | | [tech talk](https://research.activision.com/publications/2021/10/shadows-of-cold-war--a-scalable-approach-to-shadowing) / [shots](https://github.com/ocornut/imgui/issues/4451#issuecomment-1025179064)
 | Game | Chronicles IV: Ebonheim | | | [blog](https://www.reddit.com/r/roguelikedev/comments/1d8vvbt/introducing_chronicles_iv_ebonheim/)
 | Game | Chrono-Drive | | | [video](https://www.youtube.com/watch?v=gFbh4wxZ6DE&feature=youtu.be&t=2m3s) |
+| Game | City of None | | | [blog](https://noelberry.ca/posts/making_games_in_2025/)
 | Game | Clash of Clans | **Supercell** | 💛 | [homepage](https://supercell.com/en/games/clashofclans/) / [shot](https://user-images.githubusercontent.com/8225057/81696947-e3572100-9464-11ea-8f96-d88db7379420.PNG)
 | Game | Clockwork Aquario | Westone, United Games Entertainment | | [homepage](https://www.iningames.com/games/clockwork-aquario)
 | Game | Cooking Diary | Mytona | | [video](https://www.youtube.com/watch?v=c33btiw-vhg)
