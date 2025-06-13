@@ -140,7 +140,7 @@ Help us complete this list!
 | Game | Jurassic World Evolution 2 | Frontier | | [homepage](http://www.jurassicworldevolutiongame.com)
 | Game | Klaoro - Abyss of the Soul | | | [steam](https://store.steampowered.com/app/2822010/Klaroro__Abyss_of_the_Soul/)
 | Game | Knockout City | Velan Studios | | [homepage](https://www.velanstudios.com)
-| Game | League of Legends | Riot Games | | [homepage](http://www.leagueoflegends.com) / [shot](https://twitter.com/Beardilocks/status/1258568789303586817)
+| Game | League of Legends | **Riot Games** | 💛 | [homepage](http://www.leagueoflegends.com) / [shot](https://twitter.com/Beardilocks/status/1258568789303586817)
 | Game | Legend of Zelda: Tears of the Kingdom | Nintendo | | [shot](https://github.com/ocornut/imgui/issues/7503#issuecomment-2308380962)
 | Game | Librelancer | @CallumDev | | [shot](https://camo.githubusercontent.com/746f970dbd4f0b2fb64df8e188cce35e023fbd5c/68747470733a2f2f692e696d6775722e636f6d2f666b344f6164382e706e67) / [github](https://github.com/Librelancer/Librelancer)
 | Game | Like a Dragon: Ishin! | Sega | | [homepage](https://ishin.sega.com/)
