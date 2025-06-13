@@ -6,7 +6,7 @@ Help us complete this list!
 
 - **This is a list of disclosed users only**. The game industry has traditionally been rather private, and a majority of game studios who are using Dear ImGui haven't disclosed their use publicly. If you work for one of those studio, consider disclosing your use via in-game credits, tech-oriented publications / blog posts, community shout-outs, or simply posting in the [gallery threads](https://github.com/ocornut/imgui/labels/gallery). I work or talked with some of those studios but I am unable to disclose them without their approval.
 
-- The [MIT License](https://github.com/ocornut/imgui/blob/master/LICENSE.txt) technically requires attribution... but most shipped games are not linking with Dear ImGui (avoiding this requirement), and many which are linking with it are not honoring the requirement (technically they are at fault...).
+- The [MIT License](https://github.com/ocornut/imgui/blob/master/LICENSE.txt) technically requires attribution... but most shipped games are not linking with Dear ImGui (avoiding this requirement), and many which are [linking with it](https://github.com/user-attachments/assets/669560e0-3462-4e22-8bcb-aeebb7c052df) are not honoring the requirement (technically they are at fault, but it's fairly common...).
 
 - The field listing author/company/team name is provided to make this list easier to parse and contextualize. It doesn't imply any endorsement from said author/company/team. 
 
