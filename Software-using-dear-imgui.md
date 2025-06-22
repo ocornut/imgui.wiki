@@ -145,6 +145,7 @@ Help us complete this list!
 | Game | Legend of Zelda: Tears of the Kingdom | Nintendo | | [shot](https://github.com/ocornut/imgui/issues/7503#issuecomment-2308380962)
 | Game | Librelancer | @CallumDev | | [shot](https://camo.githubusercontent.com/746f970dbd4f0b2fb64df8e188cce35e023fbd5c/68747470733a2f2f692e696d6775722e636f6d2f666b344f6164382e706e67) / [github](https://github.com/Librelancer/Librelancer)
 | Game | Like a Dragon: Ishin! | Sega | | [homepage](https://ishin.sega.com/)
+| Game | Ligo | | | [steam](https://store.steampowered.com/app/2462810/Ligo/)
 | Game | Limit Theory | Procedural Reality | | [homepage](http://ltheory.com/) / [blog](http://forums.ltheory.com/viewtopic.php?f=30&t=6459#p160975) / [shots](https://github.com/ocornut/imgui/issues/1607#issuecomment-372018336)
 | Game | Lumote | Luminawesome Games | | [homepage](http://www.luminawesome.com) / [shot](https://github.com/ocornut/imgui/issues/539#issuecomment-199952613)
 | Game | Ma'am Popcorn | JSR-Productions | | [homepage](https://www.jsr-productions.com/maam-popcorn.html) / [play](https://www.jsr-productions.com/maamPopcorn/index.html) / [video](https://www.youtube.com/watch?v=eoGgYbHBJa0) |
