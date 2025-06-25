@@ -43,7 +43,7 @@ You can support continued development and maintenance with one-off or recurring 
 - [Supercell](http://www.supercell.com)
 - [Valve](https://www.valvesoftware.com)
 - [Scorewarrior](https://scwr.gg/imgui)
-- BeamNG
+- [BeamNG](https://www.beamng.com)
 - NVIDIA
 - Ubisoft
 
