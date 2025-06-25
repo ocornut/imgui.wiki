@@ -74,6 +74,10 @@ Now on to the list...
 
 - **cimgui-go**: Go wrapper library for "Dear ImGui" <br> https://github.com/AllenDang/cimgui-go
 
+### Harbour
+
+- **harbour-cimgui-sokol-starterkit**: Quite minimal Harbour language + Dear ImGui starter project<br>https://github.com/alcz/harbour-cimgui-sokol-starterkit
+
 ### Haskell
 
 - **dear-imgui.hs**: Haskell bindings to Dear ImGui,<br>https://github.com/haskell-game/dear-imgui.hs
