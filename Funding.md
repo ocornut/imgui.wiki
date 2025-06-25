@@ -55,7 +55,7 @@ You can support continued development and maintenance with one-off or recurring 
 - [Asobo Studio](https://www.asobostudio.com)
 - [id Software](https://www.idsoftware.com)
 - [Lucid Games](https://www.lucidgames.co.uk)
-- [Machine Games](https://www.machinegames.com/)
+- [MachineGames](https://www.machinegames.com/)
 - [Planestate Software](http://www.plane9.com)
 - [Tanius Technology](http://www.tanius.com)
 - Arkane Lyon
