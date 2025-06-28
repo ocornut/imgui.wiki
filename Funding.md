@@ -67,6 +67,7 @@ You can support continued development and maintenance with one-off or recurring 
 - RAD Game Tools
 
 **Salty-caramel sponsors**
+- [Vector Unit](https://www.vectorunit.com/)
 - [SCS Software](https://www.scssoft.com/)
 - [Remedy Entertainment](https://www.remedygames.com)
 - [Mobigame](https://www.mobigame.net)
