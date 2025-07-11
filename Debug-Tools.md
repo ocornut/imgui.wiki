@@ -6,7 +6,7 @@
 - [Debug Configuration Flags](#debug-configuration-flags)
 - [Debug Break Buttons](#debug-break-buttons)
 - [ID Stack Tool](#id-stack-tool)
-- [UTF-8 Encoding Viewer](utf-8-encoding-viewer)
+- [UTF-8 Encoding Viewer](#utf-8-encoding-viewer)
 
 ----
 
