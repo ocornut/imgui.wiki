@@ -347,6 +347,9 @@ Main repository include examples for DirectX9, DirectX10, DirectX11, DirectX12, 
 ### WxWidgets
 - **wxImGuiCanvas.h**: https://github.com/ocornut/imgui/issues/1029
 
+### Xbox 360
+- **imgui-xbox360**: https://github.com/ClementDreptin/imgui-xbox360
+
 ## Miscellaneous
 
 ### Software Renderers
