@@ -227,6 +227,7 @@ Help us complete this list!
 | Game | Stationeers | | | [steam](https://store.steampowered.com/app/544550/Stationeers)
 | Game | Stellaris | Paradox Development | | [homepage](https://www.paradoxinteractive.com/games/stellaris/about)
 | Game | Streets of Rage 4 | Guard Crush / Lizardcube | | [homepage](https://www.streets4rage.com/) / [shot](https://user-images.githubusercontent.com/8225057/68775486-d7fa7880-062e-11ea-8448-9aab3ca4837e.jpg)
+| Game | Stronghold: Warlords | FireFly Studios | | [homepage](https://www.strongholdwarlords.com/)
 | Game | Structura | GreenGolem | | [steam](https://store.steampowered.com/app/1422980/Structura/) / [shot](https://user-images.githubusercontent.com/5115332/102346005-e7bd5c80-3fa6-11eb-8ed0-bbc17668719e.jpg)
 | Game | Super Crush KO | Vertex Pop | | [homepage](http://www.vertexpop.com/supercrushko/)
 | Game | Super Mario Bros. Wonder | Nintendo | | [shot](https://github.com/user-attachments/assets/0cbd5df1-6973-415f-bb05-6be608dcca9b)
