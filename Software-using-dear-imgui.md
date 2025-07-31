@@ -378,6 +378,7 @@ Help us complete this list!
 | App | IEMidi | | | [github](https://github.com/Interactive-Echoes/IEMidi) / [shots](https://github.com/ocornut/imgui/issues/8333#issuecomment-2708916200)
 | App | IFStile | | | [homepage](https://ifstile.com)
 | App | IKEA Stråla Editor | IKEA | | [video](https://youtu.be/Kup0d4Te3n0?si=hfL0MAUdbhnFVnjX&t=882)
+| App | Inkeys | @Alan-CRL | | [homepage](https://www.inkeys.top/) [github](https://github.com/Alan-CRL/Inkeys)
 | Emu | ImChip8 | | | [github](https://github.com/uafio/ImChip8)
 | App | ImGuiFontStudio | @aiekick | | [github](https://github.com/aiekick/ImGuiFontStudio)
 | App | ImHex | @WerWolv | | [github](https://github.com/WerWolv/ImHex) / [shot](https://user-images.githubusercontent.com/8225057/100979084-9e4f2500-3543-11eb-99f4-e9323863d7c0.png)
