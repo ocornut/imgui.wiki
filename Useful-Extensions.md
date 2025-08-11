@@ -50,6 +50,10 @@ _(had to turn off wiki editing, see [Home](Home) for details. you may post meani
 <BR> [github/BalazsJako/ImGuiColorTextEdit](https://github.com/BalazsJako/ImGuiColorTextEdit)
 <BR> ![](https://user-images.githubusercontent.com/8225057/103882739-89365a80-50dc-11eb-98e4-d1ccccb640bd.png)
 
+**Ned**: ImGui Text Editor with GL Shaders
+<BR> [github/nealnick/ned](https://github.com/nealmick/ned/)
+<BR> ![](https://github.com/user-attachments/assets/341ecf90-2663-4ad8-9bd4-ed1be962e3dd)
+
 **Zep**: An embeddable editor, with optional support for using vim keystrokes (2018-2023)
 <BR> [github/Rezonality/zep](https://github.com/Rezonality/zep)
 <BR> ![](https://user-images.githubusercontent.com/8225057/97189667-21db6080-17a5-11eb-9e3e-aa794fc45831.png)
