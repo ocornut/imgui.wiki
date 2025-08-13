@@ -88,6 +88,10 @@ Now on to the list...
 - **linc_imgui**: binding for imgui (Haxe/hxcpp) <br>https://github.com/Aidan63/linc_imgui
 - **hlimgui**: [Heaps](https://heaps.io/) game engine binding for Dear ImGui <br>https://github.com/haddock7/hlimgui
 
+### Jank
+
+- **jank-imgui**: Demonstrates calling the C++ imgui library from jank <br>https://github.com/kylc/jank-imgui
+
 ### Java
 
 - **jimgui**: Pure Java binding for dear imgui <br>https://github.com/ice1000/jimgui
