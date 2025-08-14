@@ -20,7 +20,8 @@ _(had to turn off wiki editing, see [Home](Home) for details. you may post meani
 ## Preamble 
 
 **This is a Tutorial for getting Dear ImGui integrated in your C++ application.**
-<BR>This is not a Tutorial for _using_ the Dear ImGui API. For that, refer to the [Once you are setup...](#once-you-are-setup) section of this page.
+<BR>This is _not_ a Tutorial for _using_ the Dear ImGui API. For that, refer to the [Once you are setup...](#once-you-are-setup) section of this page.
+<BR>This is _not_ a Tutorial for _implementing your own backend_. For that, refer to the [docs/BACKENDS.md](https://github.com/ocornut/imgui/blob/master/docs/BACKENDS.md) file.
 
 Also refer to our [FAQ](https://github.com/ocornut/imgui/blob/master/docs/FAQ.md) and others [Wiki](https://github.com/ocornut/imgui/wiki) pages.
 <BR>For other programming languages or framework see our [Bindings/Backends](https://github.com/ocornut/imgui/wiki/Bindings) page.
