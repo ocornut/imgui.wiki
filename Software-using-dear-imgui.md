@@ -499,7 +499,7 @@ Help us complete this list!
 | App | SHADERed | | | [homepage](https://shadered.org)
 | App | Slic3r Prusa Edition | Prusa Research | | [github](https://github.com/prusa3d/Slic3r)
 | App | SmartPeak2 | | | [github](https://github.com/dmccloskey/SmartPeak2)
-| App | SOFA | | [homepage](https://www.sofa-framework.org/), [shot](https://github.com/ocornut/imgui/issues/8649#issuecomment-3134720625)
+| App | SOFA | | | [homepage](https://www.sofa-framework.org/), [shot](https://github.com/ocornut/imgui/issues/8649#issuecomment-3134720625)
 | App | SoShade | @aiekick | | [shot](https://twitter.com/aiekick/status/915133246157008896)
 | App | SpecialK Modding System | | | [shot](https://github.com/ocornut/imgui/issues/973#issuecomment-295128588)
 | App | Spectrum Analyser | | | [homepage](https://colourclash.co.uk/spectrum-analyser/)
