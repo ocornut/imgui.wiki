@@ -50,6 +50,7 @@ You can support continued development and maintenance with one-off or recurring 
 **Chocolate sponsors**
 - **[OTOY](https://www.otoy.com/)**
 - **[G3Dvu](https://www.g3dvu.com)**
+- **[Tanius Technology](http://www.tanius.com)**
 - [Adobe](https://www.adobe.com/products/substance3d/apps/modeler.html)
 - [Aras Pranckevičius](http://aras-p.info/)
 - [Asobo Studio](https://www.asobostudio.com)
@@ -57,7 +58,6 @@ You can support continued development and maintenance with one-off or recurring 
 - [Lucid Games](https://www.lucidgames.co.uk)
 - [MachineGames](https://www.machinegames.com/)
 - [Planestate Software](http://www.plane9.com)
-- [Tanius Technology](http://www.tanius.com)
 - Arkane Lyon
 - Avalanche Studios Group
 - Epic
