@@ -552,6 +552,7 @@ Help us complete this list!
 | App | Visible | Darisa LLC | | [github](https://github.com/DarisaLLC/dev) / [shot](https://github.com/DarisaLLC/dev/blob/tiff_input_rls_0/screenshot.jpg)
 | App | Visual Designer 3D | | | [video](https://www.youtube.com/watch?v=211NzYhNSFQ)
 | App | Vita3K | | | [homepage](https://vita3k.org) / [github](https://github.com/Vita3K/Vita3K)
+| Engine | Vk_Engine | @Ostef | | [github](https://github.com/ostef/Vk-Engine/), [shots](https://github.com/ocornut/imgui/issues/8649#issuecomment-3193088412)
 | App | VkHandybug, debugger for Atari Lynx | | | [github](https://github.com/LLeny/VkHandybug)
 | App | VK Pipeline Layout Editor | | | [shot](https://github.com/ocornut/imgui/issues/539#issuecomment-236273659)
 | App | Volumetric Capture | | | [github](https://github.com/VCL3D/VolumetricCapture)
