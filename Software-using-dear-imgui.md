@@ -180,7 +180,7 @@ Help us complete this list!
 | Game | Path of Exile Legion | Grinding Gear Games | 💛 | [homepage](https://www.pathofexile.com/legion) / [video](https://github.com/ocornut/imgui/issues/2529#issuecomment-494933892)
 | Game | Payday 3 | Starbreeze Studios | | [homepage](https://www.paydaythegame.com/payday3/) / [shot](https://github.com/user-attachments/assets/7ba69f93-c782-4849-9847-5099aee23da3)
 | Game | Penny's Big Breakaway | Evening Star | | [homepage](https://eveningstar.studio/games.html)
-| Game | Pikifen | | | [github](https://github.com/Espyo/Pikifen)
+| Game | Pikifen | @Espyo | | [github](https://github.com/Espyo/Pikifen), [shot](https://github.com/ocornut/imgui/issues/8649#issuecomment-3192448156)
 | Game | Pikmin 4 | Nintendo | | [homepage](https://www.nintendo.com/store/products/pikmin-4-switch/)
 | Game | Pioneer Space Sim | | | [homepage](https://pioneerspacesim.net/) / [github](https://github.com/pioneerspacesim/pioneer)
 | Game | Pirate Power | **Godzilab** | 💛 | [app store](https://itunes.apple.com/us/app/pirate-power/id605057245) / [android](https://play.google.com/store/apps/details?id=com.godzilab.happypirate&hl=en)
