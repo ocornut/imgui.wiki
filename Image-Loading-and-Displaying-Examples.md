@@ -1382,7 +1382,17 @@ ImGui::Image((ImTextureID)(intptr_t)my_texture, ImVec2((float)my_image_width * 4
 ImGui::GetWindowDrawList()->AddCallback(ImDrawCallback_ImplDX11_SetSampler, NULL); // Restore sampler
 ```
 
-This may be easier ot harder to use for some backends. Don't hesitate to open issues to discuss your needs and so we can improve the feature.
+This may be easier or harder to use for some backends. Don't hesitate to open issues to discuss your needs and so we can improve the feature.
+
+```cpp
+// For SDLGPU3 backend: Callback to modify current sampler
+void ImDrawCallback_ImplSDLGPU3_SetSampler(const ImDrawList* parent_list, const ImDrawCmd* cmd) 
+{
+    ImGui_ImplSDLGPU3_RenderState* state = (ImGui_ImplSDLGPU3_RenderState*)ImGui::GetPlatformIO().Renderer_RenderState;
+    SDL_GPUSampler* sampler = cmd->UserCallbackData ? (SDL_GPUSampler*)cmd->UserCallbackData : state->SamplerDefault;
+    state->SamplerCurrent = sampler;
+}
+```
 
 ----
 
