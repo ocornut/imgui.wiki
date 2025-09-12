@@ -473,6 +473,7 @@ Help us complete this list!
 | App | Project Lavina | ChaosGroup | | [homepage](https://www.chaosgroup.com/lavina) / [video](https://www.youtube.com/watch?v=eW33uFWoI-M)
 | App | Protosmasher | | | [homepage](www.protosmasher.net)
 | App | PocketTrace | Pocketwatch Games | | [github](https://github.com/PocketwatchGames/PocketTrace)
+| Engine | Polly | | | [homepage](https://polly2d.org/)
 | App | Polyscope | | | [homepage](http://polyscope.run/)
 | App | Qt 3D Studio Viewer | Qt Company | | [blog](http://blog.qt.io/blog/2018/06/27/whats-qt-3d-studio-scene/) / [blog](http://blog.qt.io/blog/2018/05/16/qt-3d-studio-2-0-beta-available/)
 | App | QuantMage | | | [homepage](https://quantmage.app) / [shots](https://github.com/ocornut/imgui/issues/6897#issuecomment-1785733325)
