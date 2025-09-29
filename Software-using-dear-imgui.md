@@ -373,6 +373,7 @@ Help us complete this list!
 | App | Grunka | | | [homepage](https://www.grunka.app/)
 | Demo | Guberniya | Macau Exports | | [homepage](http://www.pouet.net/prod.php?which=69652) / [shot](https://github.com/ocornut/imgui/issues/973#issuecomment-298192944) / [blog](http://www.lofibucket.com/articles/64k_intro.html#the-tool)
 | Engine | Harfang 3d | **Movida Prod/NWNC** | 💛 | [homepage](https://www.harfang3d.com) / [shot](https://github.com/harfang3d/image-storage/raw/main/portfolio/3.2.2/harfang-studio-cyber-city.png) / [github](https://github.com/harfang3d/harfang3d)
+| App | Havok Visual Debugger | | | [blog](https://www.havok.com/blog/havok-2025-1-release-highlights/)
 | Engine | Hazel | TheCherno | | [github](https://github.com/TheCherno/Hazel)
 | App | HCK_ | | | [shot](https://github.com/ocornut/imgui/issues/973#issuecomment-274636854)
 | App | OpenDiablo 2 HellSpawner | | | [github](https://github.com/OpenDiablo2/HellSpawner)
