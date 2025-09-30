@@ -25,11 +25,12 @@ But we can only keep doing that and move forward with continued support.
 - You may purchase commercial licenses for [Dear ImGui Test Engine](https://github.com/ocornut/imgui_test_engine), which is a separate project, useful if you want to automate processing and testing of your tools, engine or game. Its licensing scheme is designed to support funding the main library. 
 - \*COUGH\* it is perfectly ok to buy hours of support and not use them all. It is perfectly ok to buy licenses and not use the Test Engine thoroughly. Whatever makes it easiest for your company to fund Dear ImGui we can work with.
 
-_E-mail: omar AT discohello dot com_<BR>**If your company is using Dear ImGui, please consider reaching out today to say hello!**. All B2B transactions are invoiced and handled by [Disco Hello](https://www.discohello.com/). We are disclosed for variety of console systems and work with several major game studios and non-game businesses.
+For any of the above, please e-mail _omar AT discohello dot com_ to get started!
+<BR>**If your company is using Dear ImGui, please consider reaching out today to say hello!**. All B2B transactions are invoiced and handled by [Disco Hello](https://www.discohello.com/). We are disclosed for variety of console systems and work with several major game studios and non-game businesses.
 
 ### How to financially support Dear ImGui? (Individuals)
 
-You can support continued development and maintenance with one-off or recurring donations [here](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=WGHNC6MBFLZ2S). In the event that you are an individual and wish to make an unusually large contribution, please e-mail beforehand to discuss more optimal ways to do it.
+You can support continued development and maintenance with one-off or recurring donations [here](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=WGHNC6MBFLZ2S). In the event that you are an individual and wish to make an unusually large contribution, please e-mail beforehand to discuss more optimal ways to do it. 
 
 ### Past and present supporters
 
