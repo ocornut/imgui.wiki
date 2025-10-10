@@ -76,6 +76,7 @@ You can support continued development and maintenance with one-off or recurring 
 - [Sofistik](https://www.sofistik.com/en/company/about-us)
 - [Gravity Well](https://gravitywell.games/)
 - [FUTO](https://futo.org)
+- [Thatgamecompany](https://thatgamecompany.com/)
 - [Tuxedo Labs](https://www.tuxedolabs.com/)
 - [Esoterica Engine](https://www.esotericaengine.com/)
 - [Dirk Gregorius](https://www.google.com/search?q=dirk+gregorius)
