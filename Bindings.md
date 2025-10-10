@@ -130,6 +130,7 @@ Now on to the list...
 ### Odin
 
 - **odin-imgui**: Odin binding for Dear ImGui <br>https://gitlab.com/L-4/odin-imgui
+- **imgui-odin-backends**: A custom backend for 'Dear ImGui' written in Odin <br>https://github.com/alektron/imgui-odin-backends
 
 ### Pascal 
 
