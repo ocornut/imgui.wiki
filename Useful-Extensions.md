@@ -35,6 +35,7 @@ _(had to turn off wiki editing, see [Home](Home) for details. you may post meani
 - [C++ness](#cness)
 - [Multi-Context](#multi-context)
 - [Unreal Engine specific](#unreal-engine-specific)
+- [Docking](#docking)
 - [Miscellaneous](#miscellaneous)
 - [Third Party Repos](#third-party-repos)
 
@@ -476,6 +477,17 @@ More Node Editors stuff at [#306](https://github.com/ocornut/imgui/issues/306).
 
 **SrgImGui**: plugin extends the functionality of ImGui by providing automatic setup, full BP-only usage and an Unreal property inspector. (2024)
 <BR> [github/SurgentStudios/SrgImGui](https://github.com/SurgentStudios/SrgImGui)
+
+# Docking
+
+Legacy (pre-2018) docking extensions/snippets:
+- @nem0's one [github](https://github.com/nem0/LumixEngine/tree/v0.34/external/imgui)
+- @paniq's one (based on @nem0's), [github](https://github.com/ocornut/imgui/issues/351#issuecomment-219775521)
+- @BentleyBlanks's one (based on @paniq's), [github](https://github.com/BentleyBlanks/imguiDock)
+- @thennequin's ImWindow, with OS window managing, [github](https://github.com/thennequin/ImWindow), refactored in bgfx's imgui_wm [github](https://github.com/bkaradzic/bgfx/tree/master/3rdparty/ocornut-imgui)
+- @edin-purkovic's one, [github](https://github.com/edin-purkovic/ImGuiDock)
+- @flix01's one, [github](https://github.com/Flix01/imgui/tree/2015-10-Addons/addons/imguidock)
+- @aoterodelaroza's one, [github](https://github.com/aoterodelaroza/imgui-goodies)
 
 # Miscellaneous
 
