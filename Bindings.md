@@ -329,6 +329,7 @@ Main repository include examples for DirectX9, DirectX10, DirectX11, DirectX12, 
 - **UnrealImGui**:<br>- original: https://github.com/segross/UnrealImGui (2017-2021)<br>- fork: https://github.com/benui-dev/UnrealImGui (2022-2023)<br>- fork: https://github.com/IDI-Systems/UnrealImGui (2022-2025)<br>- alt: https://github.com/sleeptightAnsiC/ImGui-for-Blueprints (2022)
 - **VesCodes/ImGui** (2023-2025) (w/ docking and multi-viewports) https://github.com/VesCodes/ImGui
 - **UnrealImGuiDocker** (2023) (w/ docking and multi-viewports): https://github.com/Sharundaar/UnrealImGuiDocker
+- **amuTBKT/ImGuiPlugin** (2025) (w/ docking and ImPlot etc.) https://github.com/amuTBKT/ImGuiPlugin
 - **UnrealEngine_ImGui** (2017): https://github.com/sronsse/UnrealEngine_ImGui
 - **UnrealNetImgui** (plugin for NetImgui, 2020-2024): https://github.com/sammyfreg/UnrealNetImgui
 - Also see: [Useful Extensions: Unreal Engine specific](https://github.com/ocornut/imgui/wiki/Useful-Extensions#unreal-engine-specific) for: Cog, PropertyWatcher, UnrealImGuiTools etc.
