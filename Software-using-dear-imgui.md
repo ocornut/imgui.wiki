@@ -299,6 +299,7 @@ Help us complete this list!
 | Engine | ANARI SDK | Khronos Group | | [github](https://github.com/KhronosGroup/ANARI-SDK/tree/main/libs/anari_viewer)
 | App | App3D | | | [shots](https://github.com/ocornut/imgui/issues/8333#issuecomment-2612333616)
 | Emu | Apple2Emu | @allender | | [github](https://github.com/allender/apple2emu) / [shot](https://github.com/ocornut/imgui/issues/973#issuecomment-280105757)
+| App | Ark VCS | | | [homepage](https://ark-vcs.com/)
 | App | ARVu | **G3DVu** | 💛 | [homepage](https://g3dvu.com/) / [shots](https://github.com/ocornut/imgui/issues/8333#issuecomment-2603029344)
 | App | AVETO.vis | B-plus | | [homepage](https://www.b-plus.com/en/products/automotive/measurement-logging/avetorec/avetovis.html)
 | App | AV Latency.com Toolkit | | | [homepage](https://avlatency.com/tools/av-latency-com-toolkit/)
