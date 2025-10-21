@@ -265,6 +265,7 @@ Help us complete this list!
 | Game | Voxlands | VoxRay Games | | [steam](https://store.steampowered.com/app/2283580/Voxlands/)
 | Game | V-Rally 4 | **Kylotonn** | 💛 | 
 | Game | VRMONLINE-NX | | | [homepage](https://vrmcloud.net/nx/beta) 
+| Game | Warcana | 1000 Orks | | [steam](https://store.steampowered.com/app/2022930/WARCANA/)
 | Game | Warcraft III: Reforged | **Blizzard** | 💛 | [homepage](https://playwarcraft3.com)
 | Game | Warfork | | | [steam](https://store.steampowered.com/app/671610/Warfork/)
 | Game | Warhammer: Chaosbane | Eko Software | | [steam](https://store.steampowered.com/app/774241/Warhammer_Chaosbane/) / [shots](https://github.com/ocornut/imgui/issues/2847#issuecomment-560856396)
