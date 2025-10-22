@@ -189,6 +189,9 @@ Main repository include examples for DirectX9, DirectX10, DirectX11, DirectX12, 
 ### Amethyst
 - **amethyst-imgui**: https://github.com/amethyst/amethyst-imgui
 
+### bgfx
+- **bgfx**: https://github.com/bkaradzic/bgfx/tree/master/examples/common/imgui
+
 ### Blender
 - **BlenderImgui**: https://github.com/eliemichel/BlenderImgui
 
