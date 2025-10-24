@@ -56,6 +56,7 @@ Help us complete this list!
 | Game | Brigador Killers | **Stellar Jockeys** | 💛 | [steam](https://store.steampowered.com/app/903930/Brigador_Killers/) / [shots](https://store.steampowered.com/news/app/903930/view/3712700495650530761)
 | Game | Burning Knight | Rexcellent Games | | [steam](https://store.steampowered.com/app/851150/Burning_Knight/)
 | Game | Call of Duty Black Ops Cold War | Treyarch | | [tech talk](https://research.activision.com/publications/2021/10/shadows-of-cold-war--a-scalable-approach-to-shadowing) / [shots](https://github.com/ocornut/imgui/issues/4451#issuecomment-1025179064)
+| Game | Chessplosion | | | [steam](https://store.steampowered.com/app/1571220/Chessplosion/)
 | Game | Chef & Friends: Recipe for success | Mytona | | [shot](https://github.com/user-attachments/assets/e19ab233-3b6e-457f-a5d3-465b5e1094c5)
 | Game | Chronicles IV: Ebonheim | | | [blog](https://www.reddit.com/r/roguelikedev/comments/1d8vvbt/introducing_chronicles_iv_ebonheim/)
 | Game | Chrono-Drive | | | [video](https://www.youtube.com/watch?v=gFbh4wxZ6DE&feature=youtu.be&t=2m3s) |
