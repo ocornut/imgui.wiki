@@ -230,6 +230,10 @@ More Node Editors stuff at [#306](https://github.com/ocornut/imgui/issues/306).
 **Spinner/Loading progress indicators**
 <BR> [issue #1901](https://github.com/ocornut/imgui/issues/1901)
 
+**ImGui_Arc_ProgressBar** A lightweight, customizable arc/circular progress bar widget (2025)
+<BR> [github/AnClark/ImGui_Arc_ProgressBar](https://github.com/AnClark/ImGui_Arc_ProgressBar)
+<BR> <img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/4fb9c5c2-4e07-4ce8-8faf-a6cbe088e94f" />
+
 # Toggles
 
 **Toggle Button**
