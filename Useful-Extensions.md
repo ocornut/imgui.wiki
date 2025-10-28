@@ -427,7 +427,7 @@ More Node Editors stuff at [#306](https://github.com/ocornut/imgui/issues/306).
 
 # C++ness
 
-**imgui_stdlib**: InputText() wrappers for C++ standard library (STL) type: std::string (2018-2022)
+**imgui_stdlib**: InputText() wrappers for C++ standard library (STL) type: std::string (2018-2025+)
 <BR> [in main repository](https://github.com/ocornut/imgui/tree/master/misc/cpp)
 
 **imgui-module**: C++20 Module Binding for ImGui (2025)
@@ -439,10 +439,13 @@ More Node Editors stuff at [#306](https://github.com/ocornut/imgui/issues/306).
 **imgui_scoped**: Add some RAII-style wrappers
 <BR> [#2096](https://github.com/ocornut/imgui/issues/2096), [#2197](https://github.com/ocornut/imgui/pull/2197)
 
-**imgui_sugar**: C++11 syntactic sugar for Dear ImGui with RAII guards (2021-2022)
+**imgui_sugar**: C++11 syntactic sugar for Dear ImGui with RAII guards. (2021-2025)
 <BR> [github/mnesarco/imgui_sugar](https://github.com/mnesarco/imgui_sugar)
 
-**imguiwrap**: CMake wrapper for imgui and C++17+ based RAII bindings, and helpers for bootstrapping simple projects.
+**ImSweet**: A helper library for ImGui - RAII & std format wrappers. (2025)
+<BR> [github/ZXShady/ImSweet](https://github.com/ZXShady/ImSweet)
+
+**imguiwrap**: CMake wrapper for imgui and C++17+ based RAII bindings, and helpers for bootstrapping simple projects. (2021-2024)
 <BR> [github/kfsone/imguiwrap](https://github.com/kfsone/imguiwrap)
 
 # Multi-Context
