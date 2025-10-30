@@ -390,8 +390,9 @@ That should be all!
 
 ## Example: If you are using SDL2/SDL3 + Vulkan
 
-Full standalone example for SDL2: [example_sdl2_vulkan/main.cpp](https://github.com/ocornut/imgui/blob/master/examples/example_sdl2_vulkan/main.cpp)
-<BR>Full standalone example for SDL3: [example_sdl3_vulkan/main.cpp](https://github.com/ocornut/imgui/blob/master/examples/example_sdl3_vulkan/main.cpp)
+Full standalone example for SDL2+Vulkan: [example_sdl2_vulkan/main.cpp](https://github.com/ocornut/imgui/blob/master/examples/example_sdl2_vulkan/main.cpp)
+<BR>Full standalone example for SDL3+Vulkan: [example_sdl3_vulkan/main.cpp](https://github.com/ocornut/imgui/blob/master/examples/example_sdl3_vulkan/main.cpp)
+<BR>Full standalone example for GLFW+Vulkan: [example_glfw_vulkan/main.cpp](https://github.com/ocornut/imgui/blob/master/examples/example_glfw_vulkan/main.cpp)
 
 Unfortunately this is the most complex one and may not work with all app setups. We are always working on making imgui_impl_vulkan.cpp more compatible with existing engines, so please don't hesitate to post feedback.
 
@@ -434,17 +435,14 @@ init_info.QueueFamily = YOUR_QUEUE_FAMILY;
 init_info.Queue = YOUR_QUEUE;
 init_info.PipelineCache = YOUR_PIPELINE_CACHE;
 init_info.DescriptorPool = YOUR_DESCRIPTOR_POOL;
-init_info.Subpass = 0;
 init_info.MinImageCount = 2;
 init_info.ImageCount = 2;
-init_info.MSAASamples = VK_SAMPLE_COUNT_1_BIT;
 init_info.Allocator = YOUR_ALLOCATOR;
+init_info.PipelineInfoMain.RenderPass = wd->RenderPass;
+init_info.PipelineInfoMain.Subpass = 0;
+init_info.PipelineInfoMain.MSAASamples = VK_SAMPLE_COUNT_1_BIT;
 init_info.CheckVkResultFn = check_vk_result;
-ImGui_ImplVulkan_Init(&init_info, wd->RenderPass);
-// (this gets a bit more complicated, see example app for full reference)
-ImGui_ImplVulkan_CreateFontsTexture(YOUR_COMMAND_BUFFER);
-// (your code submit a queue)
-ImGui_ImplVulkan_DestroyFontUploadObjects();
+ImGui_ImplVulkan_Init(&init_info);
 ```
 Add to start of main loop:
 ```cpp
