@@ -499,6 +499,7 @@ Help us complete this list!
 | App | RNDR Network | | | [ref](https://rndr.x.io/assets/third-party-code-70c0893ac2ea65d9bfbbafabd1dff721995b9d07be71153a689865145ca3ad50.pdf)
 | App | rntviewer | | | [github](https://codeberg.org/silverweed/rntviewer)
 | App | RoboForm Revolutions | Machina Labs | | [video](https://www.youtube.com/watch?v=dCXu8Ju_fdY&t=400s)
+| App | Rocky | | | [github](https://github.com/pelicanmapping/rocky)
 | App | rprof | @RudjiGames | | [github](https://github.com/RudjiGames/rprof)
 | App | R&S WinIQSIM2 | Rohde & Schwarz | | [web](https://www.rohde-schwarz.com/fr/produits/test-et-mesure/logiciel-de-generation-de-signaux/rs-winiqsim2_63493-7614.html)
 | App | SatDump | Aang23 | | [homepage](https://www.satdump.org) / [shots](https://github.com/ocornut/imgui/issues/8333#issuecomment-2706734935)
