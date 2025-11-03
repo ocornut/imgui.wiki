@@ -191,6 +191,9 @@ More Node Editors stuff at [#306](https://github.com/ocornut/imgui/issues/306).
 <BR> [github/mekhontsev/imgui_md](https://github.com/mekhontsev/imgui_md)
 <BR> ![](https://user-images.githubusercontent.com/8225057/113867323-b0b9c380-97ae-11eb-9b8d-5a0583ccebed.png)
 
+**ImHTML: Render HTML in ImGui (using litehtml) (2025)
+<BR> [github.com/BigJk/ImHTML](https://github.com/BigJk/ImHTML)
+
 **UntitledImGuiTextUtils**: small utility functions to make marking down text in ImGui easier (2023-2024)
 <BR> [github/MadLadSquad/UntitledImGuiTextUtils](https://github.com/MadLadSquad/UntitledImGuiTextUtils)
 
