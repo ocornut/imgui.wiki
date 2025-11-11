@@ -439,6 +439,7 @@ Help us complete this list!
 | App | MiniDart | @ebachard | | [homepage](https://framagit.org/ericb/miniDart) / [shot](https://framagit.org/ericb/miniDart/wikis/Pr%C3%A9sentation-du-logiciel-miniDart)
 | App | Mitsuba IM | | | [homepage](http://alphanew.net/projects.php)
 | App | Mockingbird | @Farfetch | | [github](https://github.com/Farfetch/mockingbird)
+| App | MMT / Market Monkey Terminal | | | [homepage](https://marketmonkeyterminal.com/)
 | App | MSI Kombustor | MSI/Geeks3D | | [homepage](https://geeks3d.com/furmark/kombustor/)
 | App | MungPlex | | | [github](https://github.com/CosmoCortney/MungPlex) / [shots](https://github.com/ocornut/imgui/issues/7959#issuecomment-2578606520)
 | Engine | NAP Framework | NAP Labs | | [homepage](https://www.napframework.com)
