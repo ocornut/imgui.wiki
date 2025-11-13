@@ -95,6 +95,7 @@ Help us complete this list!
 | Game | Earthblade | Extremely OK Games | | [shot](https://user-images.githubusercontent.com/8225057/179963524-c42cbee7-7b95-4882-9fe3-def07de0b8e4.jpg)
 | Game | Egglien | Penguin Pop Games | | [homepage](https://www.penguinpop.com/egglien/)
 | Game | Elite Dangerous | Frontier | | [homepage](https://www.elitedangerous.com)
+| Game | Ellingby House | | | [steam](https://store.steampowered.com/app/3247290/Ellingby_House/)
 | Game | Endless Fables 3: Dark Moor | Sunward Games | | [steam](https://store.steampowered.com/app/867050/Endless_Fables_3_Dark_Moor/)
 | Game | Enigmatis 2 - The Mists of Ravenwood | Artifex Mundi | | [steam](https://store.steampowered.com/app/284770/Enigmatis_2_The_Mists_of_Ravenwood)
 | Game | Erica | Flavourworks | | [ps store](https://store.playstation.com/fr-fr/product/EP9000-CUSA11882_00-ERICA00000000000) / [credits](https://www.mobygames.com/game/playstation-4/erica/credits)
