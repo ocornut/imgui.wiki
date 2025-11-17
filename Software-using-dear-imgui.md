@@ -146,6 +146,7 @@ Help us complete this list!
 | Game | Irony Curtain: From Matryoshka with Love | Artifex Mundi | | [steam](https://store.steampowered.com/app/866190/Irony_Curtain_From_Matryoshka_with_Love)
 | Game | Jurassic World Evolution | Frontier | | [homepage](http://www.jurassicworldevolutiongame.com)
 | Game | Jurassic World Evolution 2 | Frontier | | [homepage](http://www.jurassicworldevolutiongame.com)
+| Game | Kitten Space Agency | | | [homepage](https://ahwoo.com/store/KPbAA1Au/kitten-space-agency)
 | Game | Klaoro - Abyss of the Soul | | | [steam](https://store.steampowered.com/app/2822010/Klaroro__Abyss_of_the_Soul/)
 | Game | Knockout City | Velan Studios | | [homepage](https://www.velanstudios.com)
 | Game | League of Legends | **Riot Games** | 💛 | [homepage](http://www.leagueoflegends.com) / [shot](https://twitter.com/Beardilocks/status/1258568789303586817)
