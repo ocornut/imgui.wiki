@@ -405,6 +405,7 @@ Help us complete this list!
 | Lib | IYFThreading | | | [github](https://github.com/manvis/IYFThreading) / [shot](https://raw.githubusercontent.com/wiki/manvis/IYFThreading/images/profiler.png)
 | App | JangaFX | JangaFX | | [homepage](https://jangafx.com/) / [video](https://twitter.com/JangaFX/status/1031357366711803910)
 | Engine | jle | @mormert | | [github](https://github.com/mormert/jle) |
+| App | JSONL Viewer Pro | | | [homepage](https://iotdatasystems.gumroad.com/l/jsonlviewerpro_win)
 | App | jzIntvImGui | | | [github](https://github.com/jenergy/jzIntvImGui) / [shot](https://github.com/ocornut/imgui/assets/8225057/c98f901c-946c-4ac7-82c7-30b20d06d146)
 | App | karmaMapper | Karma Kusala | | [github](https://github.com/Karma-Kusala/karmaMapper) / [shot](https://raw.githubusercontent.com/Karma-Kusala/karmaMapper/master/karmaMapper-cover-GIF.gif)
 | App | Karnaugh Studio | | | [homepage](https://sevcikdaniel.github.io/karnaugh-studio/) / [shot](https://user-images.githubusercontent.com/51830734/60018216-0e892400-968b-11e9-94cf-91444d6a0d8f.png)
