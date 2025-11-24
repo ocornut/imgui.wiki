@@ -1,6 +1,5 @@
 - Search Issues: https://github.com/ocornut/imgui/labels/docking
 - See: [Glossary -> Docking terms](Glossary#docking-terms).
-- Old Development Thread: https://github.com/ocornut/imgui/issues/2109
 
 ![Docked windows](https://user-images.githubusercontent.com/8225057/97541627-c0dea300-19c5-11eb-9416-8bb255e189a1.png)
 <BR>_Docked windows_
@@ -124,7 +123,7 @@ if (ImGui::DockBuilderGetNode(dockspace_id) == nullptr)
     ImGui::DockBuilderSplitNode(dock_id_main, ImGuiDir_Left, 0.20f, &dock_id_left, &dock_id_main);
     ImGuiID dock_id_left_top = 0;
     ImGuiID dock_id_left_bottom = 0;
-    ImGui::DockBuilderSplitNode(dock_id_left, ImGuiDir_Down, 0.50f, &dock_id_left_top, &dock_id_left_bottom);
+    ImGui::DockBuilderSplitNode(dock_id_left, ImGuiDir_Up, 0.50f, &dock_id_left_top, &dock_id_left_bottom);
     ImGui::DockBuilderDockWindow("Game", dock_id_main);
     ImGui::DockBuilderDockWindow("Properties", dock_id_left_top);
     ImGui::DockBuilderDockWindow("Scene", dock_id_left_bottom);
@@ -133,9 +132,15 @@ if (ImGui::DockBuilderGetNode(dockspace_id) == nullptr)
 
 // Submit dockspace
 ImGui::DockSpaceOverViewport(dockspace_id, viewport, ImGuiDockNodeFlags_PassthruCentralNode);
+
+// Submit windows
+ImGui::Begin("Properties");
+...
 ```
 
 - I dislike this API probably even more than you. I expect to redesign this before it reaches the public API.
+
+<img width="1020" height="611" alt="DockBuilder example" src="https://github.com/user-attachments/assets/3576eac9-cc9c-43e5-b6f7-e6ce6fea9400" />
 
 ### Debugging
 
