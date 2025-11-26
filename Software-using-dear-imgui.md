@@ -447,6 +447,7 @@ Help us complete this list!
 | App | MSI Kombustor | MSI/Geeks3D | | [homepage](https://geeks3d.com/furmark/kombustor/)
 | App | MungPlex | | | [github](https://github.com/CosmoCortney/MungPlex) / [shots](https://github.com/ocornut/imgui/issues/7959#issuecomment-2578606520)
 | Engine | NAP Framework | NAP Labs | | [homepage](https://www.napframework.com)
+| App | Naut | | | [homepage](https://antovsky.itch.io/naut)
 | Engine | nCine | @encelo | | [homepage](https://ncine.github.io/) / [shot](https://ncine.github.io/img/gallery/ncParticleEditor.png) / [shot](https://ncine.github.io/img/gallery/ImGui_overlay.png)
 | App | Neuro-OCT | | | [homepage](https://mll-luebeck.com/en/public-projects/neuro-oct/)
 | App | ngscopeclient | @azonenberg | | [homepage](http://www.ngscopeclient.org/) / [shot](https://github.com/ocornut/imgui/assets/8225057/fc5745a8-b6f5-4ba3-af31-78ef69442671)
