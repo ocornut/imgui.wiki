@@ -136,6 +136,10 @@ More Node Editors stuff at [#306](https://github.com/ocornut/imgui/issues/306).
 **Gradient Color Generator** (2016)
 <BR> [gist/galloscript](https://gist.github.com/galloscript/8a5d179e432e062550972afcd1ecf112)
 
+**ImAnim**: Animation Engine for Dear ImGui (2025)
+<BR> [github/soufianekhiat/ImAnim](https://github.com/soufianekhiat/ImAnim)
+<BR> ![ImAnim](https://github.com/user-attachments/assets/051526fc-2d3b-42f4-a7f4-ed521cdf5cc7)
+
 **im-neo-sequencer** (2022-2023)
 <BR> [gitlab/GroGy/im-neo-sequencer](https://gitlab.com/GroGy/im-neo-sequencer) / [discussion](https://github.com/ocornut/imgui/issues/4967)
 <BR> ![image](https://user-images.githubusercontent.com/8225057/230399492-3e20d754-50a1-4210-82b2-76d001c5c377.png)
