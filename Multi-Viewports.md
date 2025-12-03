@@ -46,7 +46,7 @@ If you are using a custom back-end, refer to the `ImGuiPlatformIO` structure and
 
 #### Issues
 
-- The feature tends to be broken on Linux/X11 with many window managers. It's been endlessly reported and will only likely ever be fixed if a Linux user wants to commit the time to investigate this seriously. See [#2117](https://github.com/ocornut/imgui/issues/2117).
+- The feature tends to be broken on Linux/X11 with many window managers. It's been endlessly reported and will only likely ever be fixed if a Linux user wants to commit the time to investigate this seriously (aka run and implement new tests, and test their changes on other OS than their own). See [#2117](https://github.com/ocornut/imgui/issues/2117).
 - The feature doesn't work in Wayland. Wayland doesn't let application read or write windows positions.
 
 #### FAQ
