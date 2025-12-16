@@ -1,4 +1,5 @@
 ## Index
+- [Stack recovery / Error handling](#error-handling--stack-mismatch-recovery)
 - [Highlight ID Conflicts](#highlight-id-conflicts)
 - [Item Picker](#item-picker)
 - [Metrics/Debugger window](#metricsdebugger-window)
@@ -9,6 +10,14 @@
 - [UTF-8 Encoding Viewer](#utf-8-encoding-viewer)
 
 ----
+
+## Error Handling & Stack Mismatch recovery
+
+![image](https://github.com/user-attachments/assets/0fc64048-2c92-4e57-b618-ad9c71308a66)
+
+![image](https://github.com/user-attachments/assets/2c46c666-3d85-4355-b80a-730c7b748d9d)
+
+See [[Error Handling]] page.
 
 ## Highlight ID Conflicts
 
