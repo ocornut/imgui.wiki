@@ -119,6 +119,7 @@ Help us complete this list!
 | Game | Flight Simulator 2024 | **Asobo** | 💛 | [homepage](https://www.flightsimulator.com/)
 | Game | Flooded Burials | **Emlise** | | [steam](https://store.steampowered.com/app/3045030/Flooded_Burials/)
 | Game | For Honor | **Ubisoft** | 💛 | [blog](https://montreal.ubisoft.com/en/ubisoft-sponsors-user-interface-library-for-c-dear-imgui/)
+| Game | Fortnite | Epic Games | | [homepage](https://www.fortnite.com)
 | Game | Fugl | Team Fugl | | [steam](https://store.steampowered.com/app/643810/Fugl/) / [homepage](http://fuglgame.com) |
 | Game | Future Unfolding | Spaces of Play | | [credits](https://www.mobygames.com/game/playstation-4/future-unfolding/credits)
 | Game | Gloamvault | | | [steam](https://store.steampowered.com/app/3460840/Gloamvault/) / [shots](https://github.com/ocornut/imgui/issues/8333#issuecomment-2841577387)
