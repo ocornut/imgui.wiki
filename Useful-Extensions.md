@@ -291,6 +291,9 @@ More Node Editors stuff at [#306](https://github.com/ocornut/imgui/issues/306).
 **Dear-Design-Manager (2025)**
 <BR> [github/Toikron/Dear-Design-Manager](https://github.com/Toikron/Dear-Design-Manager)
 
+**Imery**: Declarative ImGui UIs using YAML (2025)
+<BR> [github/zokrezyl/imery](https://github.com/zokrezyl/imery)
+
 # Styling
 
 **Thread: Using gradients in widgets** (2021)
