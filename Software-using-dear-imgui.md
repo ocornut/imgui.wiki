@@ -60,6 +60,7 @@ Help us complete this list!
 | Game | Chessplosion | | | [steam](https://store.steampowered.com/app/1571220/Chessplosion/)
 | Game | Chef & Friends: Recipe for success | Mytona | | [shot](https://github.com/user-attachments/assets/e19ab233-3b6e-457f-a5d3-465b5e1094c5)
 | Game | Chronicles IV: Ebonheim | | | [blog](https://www.reddit.com/r/roguelikedev/comments/1d8vvbt/introducing_chronicles_iv_ebonheim/)
+| Game | Chronicles: Medieval | Raw Power Games | | [homepage](https://www.rawpowergames.com/games/chronicles-medieval)
 | Game | Chrono-Drive | | | [video](https://www.youtube.com/watch?v=gFbh4wxZ6DE&feature=youtu.be&t=2m3s) |
 | Game | City of None | | | [blog](https://noelberry.ca/posts/making_games_in_2025/)
 | Game | Clash of Clans | **Supercell** | 💛 | [homepage](https://supercell.com/en/games/clashofclans/) / [shot](https://user-images.githubusercontent.com/8225057/81696947-e3572100-9464-11ea-8f96-d88db7379420.PNG)
