@@ -136,6 +136,7 @@ Help us complete this list!
 | Game | Hazard Pay | Smitner.Studio | | [steam](https://store.steampowered.com/app/2692620/Hazard_Pay/), [shot](https://github.com/ocornut/imgui/issues/8649#issuecomment-3137535927)
 | Game | Hearts of Iron IV | Paradox Interactive | | [homepage](https://www.heartsofiron4.com) / [blog](https://devtrackers.gg/heartsofiron/p/67fbd64f-dev-diary-a-tech-lead-s-life) / [blog](https://store.steampowered.com/news/app/394360/view/3740859408917364814?l=english)
 | Game | Hellbreaker | Enhex | | [homepage](https://enhex.itch.io/hellbreaker) / [shot](https://img.itch.zone/aW1hZ2UvMTY5MjQ4Lzg2MTI5NC5qcGc=/original/1InRJS.jpg)
+| Game | Heretic + Hexen | Nightdive Studios | | [steam](https://store.steampowered.com/app/3286930/Heretic__Hexen/)
 | Game | Hexterminate | | | [homepage](https://www.pedro-nunes.net/hexterminate/)
 | Game | Hogs of War Lardcore | Urbanscan | | [homepage](https://www.hogsofwar.org/lardcore) / [video](https://www.youtube.com/watch?v=WPbHhDVaT74&t=126s)
 | Game | Homescapes | Playrix | | [video](https://www.youtube.com/watch?v=siGNaiytfRo&t=77s)
