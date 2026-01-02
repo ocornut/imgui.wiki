@@ -536,7 +536,7 @@ Help us complete this list!
 | App | Storymachine | | | [homepage](https://www.trystorymachine.com) / [shots](https://github.com/ocornut/imgui/issues/7503#issuecomment-2061184265)
 | App | Substance 3D Modeler | **Adobe** | 💛 | [homepage](https://www.adobe.com/products/substance3d)
 | App | Syntacts | @epezent | | [homepage](https://www.syntacts.org)
-| App | tacit-texview | @bluescan | | [github](https://github.com/bluescan/tacit-texview) / [shots](https://github.com/ocornut/imgui/issues/2847#issuecomment-570201599)
+| App | Tacent View | @bluescan | | [homepage](https://bluescan.github.io/tacentview) / [shots](https://github.com/ocornut/imgui/issues/2847#issuecomment-570201599)
 | App | Tejotron | | | [homepage](https://www.tejotron.com)
 | App | TerraForge3D | @Jaysmito101 | | [github](https://github.com/Jaysmito101/TerraForge3D)
 | App | Texeled | @thennequin | | [github](https://github.com/thennequin/Texeled)
