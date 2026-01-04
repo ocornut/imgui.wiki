@@ -170,6 +170,7 @@ Help us complete this list!
 | Game | Minecraft Bedrock | Mojang, Xbox Game Studios | | [homepage](http://www.minecraft.net) / [video](https://www.youtube.com/watch?v=Hi9Uv1EYFmQ)
 | Game | Monaco II | **Pocketwatch Games** | 💛 | [homepage](https://www.monacotwo.com)
 | Game | Monster Boy & The Cursed Kingdom | Game Atelier | | [homepage](http://www.monsterboy.com)
+| Game | Monstro Maestro | | | [steam](https://store.steampowered.com/app/2969590/Monstro_Maestro/)
 | Game | Moonman/MoonQuest | @eigenbom | | [kickstarter](https://www.kickstarter.com/projects/eigenbom/moonman) / [blog](http://discuss.moonman.io/t/june-12-2016/1478)
 | Game | Mount & Blade II Bannerlord | TaleWorlds | | [blog](https://www.taleworlds.com/en/Games/Bannerlord/Blog/25) / [shot](https://user-images.githubusercontent.com/8225057/30460822-b4e9cadc-99b9-11e7-97fd-377a615b1e4e.jpg)
 | Game | My Brother Rabbit | Artifex Mundi | | [steam](https://store.steampowered.com/app/855640/My_Brother_Rabbit/)
