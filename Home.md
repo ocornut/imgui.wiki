@@ -265,6 +265,7 @@ See https://github.com/ocornut/imgui/issues/5031 for industry job offers relatin
 - 2025-03: Odin SDL3 GPU Tutorial: Dear ImGui, Tuning stuff with Debug UI: [video](https://www.youtube.com/watch?v=HHYYE-ihLLg)
 - 2025-04: C++: Rendering An OpenGL Framebuffer Into A Dear ImGui Window: [blog](https://www.codingwiththomas.com/blog/rendering-an-opengl-framebuffer-into-a-dear-imgui-window)
 - 2025-11: Wookash podcast with Omar Cornut: [video](https://www.youtube.com/watch?v=2KPUMvyUMzM&t=2775s)
+- 2026-01: Building Lightweight Profiling & Visualization Tools in Unreal Using ImGui [medium/@GroundZer0](https://medium.com/@GroundZer0/building-lightweight-profiling-visualization-tools-in-unreal-using-imgui-7329c4bd32e6)
 
 **Korean**
 - 2018-01: GLFW 사용 방법 정리 (Windows 10, VS2017) [3dshovel.blogspot.com](https://3dshovel.blogspot.com/2018/01/glfw-windows-10-visual-studio-2017.html)
