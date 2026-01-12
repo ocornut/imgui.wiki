@@ -324,8 +324,11 @@ Main repository include examples for DirectX9, DirectX10, DirectX11, DirectX12, 
 - **sokol-samples**: https://github.com/floooh/sokol-samples/blob/master/glfw/imgui-glfw.cc
 
 ### Unity
-- **dear-imgui-unity**: https://github.com/realgamessoftware/dear-imgui-unity
-- **uimgui**: https://github.com/psydack/uimgui
+
+- **uimgui**: https://github.com/psydack/uimgui (2022-2024)
+  - charlietran's fork: https://github.com/charlietran/uimgui (2024+)
+  - yCatDev's fork: https://github.com/yCatDev/uimgui-extended (2026+)
+- **dear-imgui-unity**: https://github.com/realgamessoftware/dear-imgui-unity (2020-2024)
 
 ### Unreal Engine
 
