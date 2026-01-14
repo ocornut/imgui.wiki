@@ -371,6 +371,7 @@ Help us complete this list!
 | Emu | Gearsystem| @drhelius | | [github](https://github.com/drhelius/Gearsystem)
 | Engine | GeeXLab | | | [homepage](http://www.geeks3d.com/geexlab/)
 | App | Geocod/Geogram | Loria | | [homepage](http://homepages.loria.fr/BLevy/GEOGRAM) / [shot](https://github.com/ocornut/imgui/issues/772#issuecomment-249678740) / [shot](https://github.com/ocornut/imgui/issues/772#issuecomment-270942101) |
+| App | Geolidar | Geobotica | | [homepage](https://www.geobotica.com/geolidar/)
 | App | Geo::Math | brbl | | [homepage](https://brbl.itch.io/geomath)
 | App | git-whale | JSR-Productions | | [homepage](https://www.jsr-productions.com/git-whale.html) / [shot](https://user-images.githubusercontent.com/55633089/232242767-c1b5535a-fb61-47b6-8e8e-dd7b89ce1232.jpg)
 | App | glChAoS.P | @BrutPitt | | [homepage](https://www.michelemorrone.eu/glchaosp/) / [shots](https://www.michelemorrone.eu/glchaosp/screenshots.html)  
