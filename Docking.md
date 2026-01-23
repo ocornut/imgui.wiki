@@ -140,7 +140,7 @@ ImGui::Begin("Properties");
 
 - I dislike this API probably even more than you. I expect to redesign this before it reaches the public API.
 
-<img width="1020" height="611" alt="DockBuilder example" src="https://github.com/user-attachments/assets/3576eac9-cc9c-43e5-b6f7-e6ce6fea9400" />
+<img alt="DockBuilder example" src="https://github.com/user-attachments/assets/3576eac9-cc9c-43e5-b6f7-e6ce6fea9400" />
 
 ### Debugging
 
