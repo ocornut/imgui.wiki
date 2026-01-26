@@ -587,6 +587,7 @@ Help us complete this list!
 | App | WaveEdit | | | [homepage](http://synthtech.com/waveedit/) / [github](https://github.com/AndrewBelt/WaveEdit)
 | App | wave-gui | | | [github](https://github.com/ggerganov/wave-gui)
 | App | Waver: Data Over Sound | Georgi Gerganov | | [appstore](https://apps.apple.com/us/app/waver-data-over-sound/id1543607865#?platform=iphone)
+| App | Wächter | | | [github](https://github.com/univrsal/waechter) / [shot](https://github.com/ocornut/imgui/issues/9169#issuecomment-3801031456)
 | App | What The Loop | | | [homepage](https://whattheloop.net/) / [shot](https://github.com/ocornut/imgui/issues/1269#issuecomment-332807951)
 | App | WhiteBox | | | [homepage](https://whitebox.systems/)
 | Engine | WickedEngine | | | [github](https://github.com/plemsoft)
