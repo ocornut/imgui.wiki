@@ -281,7 +281,11 @@ That should be all!
 
 ## Example: If you are using GLFW + Metal (on Apple devices)
 
-Full standalone example: [example_glfw_apple/main.mm](https://github.com/ocornut/imgui/blob/master/examples/example_glfw_apple/main.mm)
+Full standalone example: [example_glfw_metal/main.mm](https://github.com/ocornut/imgui/blob/master/examples/example_glfw_metal/main.mm)
+
+```sh
+brew install glfw
+```
 
 Add to Includes:
 ```cpp
