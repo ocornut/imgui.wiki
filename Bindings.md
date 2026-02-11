@@ -340,6 +340,7 @@ See [Converging toward a principal Unreal Engine backend/binding for Dear ImGui?
 - **Cog** (2023-2025) (w/ many ready to use tools): https://github.com/arnaud-jamin/Cog
 - **amuTBKT/ImGuiPlugin** (2025) (w/ docking and ImPlot etc.): https://github.com/amuTBKT/ImGuiPlugin
 - **DFoundryFX** (2023-2025): https://github.com/DarknessFX/DFoundryFX
+- **ImGui_WS** (2022-2025): https://github.com/Eragon-Brisingr/ImGui_WS
 - **UnrealNetImgui** (plugin for NetImgui, 2020-2024): https://github.com/sammyfreg/UnrealNetImgui
 - Also see: [Useful Extensions: Unreal Engine specific](https://github.com/ocornut/imgui/wiki/Useful-Extensions#unreal-engine-specific) for: Cog, PropertyWatcher, UnrealImGuiTools etc.
 - Legacy:
