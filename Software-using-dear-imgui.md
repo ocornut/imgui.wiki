@@ -248,6 +248,7 @@ Help us complete this list!
 | Game | Super Mario Bros. Wonder | Nintendo | | [shot](https://github.com/user-attachments/assets/0cbd5df1-6973-415f-bb05-6be608dcca9b)
 | Game | Swords of Calengal | United Lines Studio | | [homepage](https://www.unitedlinesstudio.com/)
 | Game | Teamfight Tactics | Riot Games | | [blog](https://www.upcomer.com/the-three-innovators-how-the-tft-live-balance-team-built-patch-11-24/) / [shot](https://user-images.githubusercontent.com/2294209/145396948-c7ee3944-2925-4d2e-b83c-c5cd69fce621.png)
+| Game | Tegula - Rise of the Roman Republic | | | [steam](https://store.steampowered.com/app/3736990/Tegula__Rise_of_the_Roman_Republic/)
 | Game | Tearaway | **Media Molecule** | 💛 | [homepage](http://tearaway.mediamolecule.com/)
 | Game | Tearaway Unfolded | **Media Molecule** | 💛 | [homepage](http://tearaway.mediamolecule.com/) / [shots](https://github.com/ocornut/imgui/issues/539#issuecomment-193710713)
 | Game | Teardown | Tuxedo Labs | | [homepage](http://teardowngame.com) / [shot](https://user-images.githubusercontent.com/8225057/79001463-d3d77600-7b4e-11ea-9d7c-7469157f5feb.jpg)
