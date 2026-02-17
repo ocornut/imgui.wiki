@@ -293,6 +293,9 @@ Main repository include examples for DirectX9, DirectX10, DirectX11, DirectX12, 
 ### Photoshop
 - **Recipe: Custom UI for plug-ins using Dear ImGui**: https://sonictk.github.io/ps_cpp_recipes/#recipe:customuiforplug-insusingimgui, https://github.com/sonictk/ps_cpp_recipes
 
+### PSP
+- **imgui_psp**: https://github.com/adriensalon/imgui_psp
+
 ### px_render
 - **px_render_imgui.h**: https://github.com/pplux/px/blob/master/px_render_imgui.h (was [#1935](https://github.com/ocornut/imgui/pull/1935))
 
