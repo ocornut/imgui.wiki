@@ -69,6 +69,7 @@ You can support continued development and maintenance with one-off or recurring 
 
 **Salty-caramel sponsors**
 - [Vector Unit](https://www.vectorunit.com)
+- [Passtech Games](https://www.passtechgames.com/)
 - [SCS Software](https://www.scssoft.com)
 - [Remedy Entertainment](https://www.remedygames.com)
 - [River End Games](https://riverendgames.com/)
@@ -79,8 +80,8 @@ You can support continued development and maintenance with one-off or recurring 
 - [FUTO](https://futo.org)
 - [Thatgamecompany](https://thatgamecompany.com/)
 - [Tuxedo Labs](https://www.tuxedolabs.com/)
-- [Esoterica Engine](https://www.esotericaengine.com/)
-- [Dirk Gregorius](https://www.google.com/search?q=dirk+gregorius)
+- Esoterica Engine
+- Dirk Gregorius
 - Terrible Toybox
 - Dotemu
 - Framefield
