@@ -96,7 +96,7 @@ If you are creating a new application from scratch: while it is generally outsid
 
 ## Setting up Dear ImGui & Backends
 
-(below this list we will show the corresponding code)
+This list may be a little abstract. You can may skip to a dedicated "Example: If you are using XXX" section for concrete code.
 
 - (1) Include header files for main lib (`#include "imgui.h"`) + backends (e.g. `#include "imgui_impl_win32.h"`, `#include "imgui_impl_dx11.h"`).
 - (2) Create Dear ImGui context with `ImGui::CreateContext()`.
