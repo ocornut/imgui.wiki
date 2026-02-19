@@ -339,6 +339,7 @@ Help us complete this list!
 | App | CodeNect | @flamendless | | [homepage](https://flamendless.itch.io/codenect) / [github](https://github.com/flamendless/CodeNect-VPS)
 | App | Codeperfect 95 | | | [homepage](https://codeperfect95.com/) / [shot](https://user-images.githubusercontent.com/8225057/121209006-c9139080-c87a-11eb-9f33-63bebdfc86a9.png)
 | App | ContExt | | | [github](https://github.com/RafaelCasamaximo/contExt)
+| App | cq-admin | @cqmpact | | [github](https://github.com/cqmpact/cq-admin)
 | App | CVEDIA-RT | CVEDIA | | | [homepage](https://www.cvedia.com/) / [gif](https://www.reddit.com/r/MachineLearning/comments/w5w0jq/p_we_have_developed_cvediart_as_a_free_tool_to/) 
 | App | Cycloid | | | [github](https://github.com/a1k0n/cycloid/) / [blog](https://www.a1k0n.net/2021/01/22/indoor-localization.html)
 | App | Datoviz | | | [homepage](https://datoviz.org) / [shot](https://user-images.githubusercontent.com/8225057/108081248-04424780-7071-11eb-86dd-f6c4deef12c3.png)
