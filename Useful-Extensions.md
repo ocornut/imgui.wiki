@@ -6,6 +6,10 @@ _(had to turn off wiki editing, see [Home](Home) for details. you may post meani
 <BR>_(wiki editors: the images on this page are 500x250 pixels. please try to keep new images the same size)_
 <BR>_(help wanted: add missing 500x250 images for links that don't have one!)_ 
 
+**Looking into integrating Dear ImGui with another language?**
+<br>**Looking into integrating Dear ImGui with another engine or framework not supported by our standard backends?**
+<br>See: [Bindings & Backends](https://github.com/ocornut/imgui/wiki/Bindings).
+
 ## Index
 
 - [Automation / Testing](#automation--testing)
