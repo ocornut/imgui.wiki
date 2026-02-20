@@ -520,8 +520,8 @@ Legacy (pre-2018) docking extensions/snippets:
 
 # Miscellaneous
 
-**imgui_keyboard**, **imgui_mouse**:
-<BR> [github/mgerhardy/imgui_keyboard](https://github.com/mgerhardy/imgui_keyboard): keyboard layout rendering for imgui 
+**imgui_keyboard**, **imgui_mouse**: keyboard layout rendering for imgui (2026)
+<BR> [github/mgerhardy/imgui_keyboard](https://github.com/mgerhardy/imgui_keyboard)
 <BR> <img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/8361628c-fea2-453a-ac7c-a4573e924e43" />
 
 **ImSearch**: Immediate mode searching, an extension for Dear ImGui (2025)
