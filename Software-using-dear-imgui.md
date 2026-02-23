@@ -49,7 +49,7 @@ Help us complete this list!
 | Game | BeamNG.drive | **BeamNG** | 💛 | [homepage](https://www.beamng.com) / [steam](https://store.steampowered.com/app/284160/BeamNGdrive/)
 | Game | Beatblock | BubbleTabby | | [steam](https://store.steampowered.com/app/3045200/Beatblock/)
 | Game | Below | Capybara Games | | [homepage](http://www.whatliesbelow.com) / [shots](https://github.com/ocornut/imgui/issues/973#issuecomment-301079827)
-| Game | Bento Blocks | Sometimes ltd | | [steam](https://store.steampowered.com/app/3311670/Bento_Blocks/)
+| Game | Bento Blocks | Sometimes ltd | | [steam](https://store.steampowered.com/app/3311670/Bento_Blocks/) / [shot](https://github.com/ocornut/imgui/issues/9169#issuecomment-3941599091)
 | Game | Beyond Good and Evil 2 | **Ubisoft** | 💛 | [blog](https://montreal.ubisoft.com/en/ubisoft-sponsors-user-interface-library-for-c-dear-imgui/)
 | Game | Blightmare | | | [steam](https://store.steampowered.com/app/859160/Blightmare/) / [blog](https://blightmare.com/2020/08/18/immediate-mode-user-interface/)
 | Game | Blood & Truth | SCEE Studio London | | [homepage](https://www.playstation.com/en-us/games/blood-and-truth-ps4/) / [credits](https://www.mobygames.com/game/playstation-4/blood-truth/credits)
