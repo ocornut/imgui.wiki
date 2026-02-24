@@ -53,6 +53,7 @@ _(had to turn off wiki editing, see [Home](Home) for details. you may post meani
 
 **ImGuiColorTextEdit**: Colorizing text editor for Dear ImGui (2017-2019)
 <BR> [github/BalazsJako/ImGuiColorTextEdit](https://github.com/BalazsJako/ImGuiColorTextEdit)
+<BR> [github/pthom/ImGuiColorTextEdit](https://github.com/pthom/ImGuiColorTextEdit/tree/imgui_bundle) - pthom's fork (2026)
 <BR> ![](https://user-images.githubusercontent.com/8225057/103882739-89365a80-50dc-11eb-98e4-d1ccccb640bd.png)
 
 **Ned**: ImGui Text Editor with GL Shaders
