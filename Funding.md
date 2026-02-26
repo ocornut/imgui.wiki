@@ -40,8 +40,8 @@ You can support continued development and maintenance with one-off or recurring 
 - **Blizzard**
 
 **Double-chocolate sponsors**
-- [Riot Games](http://www.riotgames.com)
 - [Supercell](http://www.supercell.com)
+- [Riot Games](http://www.riotgames.com)
 - [Valve](https://www.valvesoftware.com)
 - [Scorewarrior](https://scwr.gg/imgui)
 - [BeamNG](https://www.beamng.com)
@@ -49,8 +49,8 @@ You can support continued development and maintenance with one-off or recurring 
 - Ubisoft
 
 **Chocolate sponsors**
-- **[OTOY](https://www.otoy.com/)**
 - **[G3Dvu](https://www.g3dvu.com)**
+- **[OTOY](https://www.otoy.com/)**
 - **[Tanius Technology](http://www.tanius.com)**
 - [Adobe](https://www.adobe.com/products/substance3d/apps/modeler.html)
 - [Aras Pranckevičius](http://aras-p.info/)
@@ -69,23 +69,22 @@ You can support continued development and maintenance with one-off or recurring 
 - RAD Game Tools
 
 **Salty-caramel sponsors**
+- [Remedy Entertainment](https://www.remedygames.com)
+- [Thatgamecompany](https://thatgamecompany.com/)
 - [Vector Unit](https://www.vectorunit.com)
 - [Passtech Games](https://www.passtechgames.com/)
 - [SCS Software](https://www.scssoft.com)
-- [Remedy Entertainment](https://www.remedygames.com)
 - [River End Games](https://riverendgames.com/)
 - [Mobigame](https://www.mobigame.net)
 - [Sebastian Schöner](http://blog.s-schoener.com/)
 - [Sofistik](https://www.sofistik.com/en/company/about-us)
-- [Gravity Well](https://gravitywell.games/)
 - [FUTO](https://futo.org)
-- [Thatgamecompany](https://thatgamecompany.com/)
 - [Tuxedo Labs](https://www.tuxedolabs.com/)
-- Esoterica Engine
 - Dirk Gregorius
-- Terrible Toybox
 - Dotemu
+- Esoterica Engine
 - Framefield
+- Gravity Well
 - Grinding Gear Games
 - Hexagon
 - Kylotonn
@@ -96,6 +95,7 @@ You can support continued development and maintenance with one-off or recurring 
 - Next Level Games
 - Recognition Robotics
 - Unit 2 Games
+- Terrible Toybox
 - Wonderland Engine
 
 ### Patreon supporters (2015-2019) <3
