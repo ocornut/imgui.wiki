@@ -215,6 +215,7 @@ Help us complete this list!
 | Game | Receiver 2 | Wolfire Games | | [homepage](https://store.steampowered.com/app/1129310/Receiver_2/) / [shots](https://github.com/ocornut/imgui/issues/3075#issuecomment-675511275)
 | Game | Re:creation | @eliasdaler | | [blog](https://eliasdaler.github.io/) |
 | Game | Red Dead Redemption 2 | Rockstar Games | | [homepage](https://www.rockstargames.com/reddeadredemption2) / [credits](https://github.com/ocornut/imgui/issues/2847#issuecomment-568252670)
+| Game | Rematch | Sloclap | | [homepage](https://www.playrematch.com)
 | Game | Return to Monkey Island | **Terrible Toybox** | 💛 | [homepage](https://returntomonkeyisland.com)
 | Game | Returnal | Housemarque | | | [steam](https://store.steampowered.com/app/1649240/Returnal/)
 | Game | Rise of the Tomb Raider | Feral Interactive | | [video](https://www.youtube.com/watch?v=ptakmFGcIRU&feature=youtu.be&t=638)
