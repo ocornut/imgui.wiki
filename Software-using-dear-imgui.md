@@ -152,7 +152,7 @@ Help us complete this list!
 | Game | Irony Curtain: From Matryoshka with Love | Artifex Mundi | | [steam](https://store.steampowered.com/app/866190/Irony_Curtain_From_Matryoshka_with_Love)
 | Game | Jurassic World Evolution | Frontier | | [homepage](http://www.jurassicworldevolutiongame.com)
 | Game | Jurassic World Evolution 2 | Frontier | | [homepage](http://www.jurassicworldevolutiongame.com)
-| Game | Kitten Space Agency | | | [homepage](https://ahwoo.com/store/KPbAA1Au/kitten-space-agency)
+| Game | Kitten Space Agency | **RocketWerkz** | 💛 | [homepage](https://ahwoo.com/store/KPbAA1Au/kitten-space-agency)
 | Game | Klaoro - Abyss of the Soul | | | [steam](https://store.steampowered.com/app/2822010/Klaroro__Abyss_of_the_Soul/)
 | Game | Knockout City | Velan Studios | | [homepage](https://www.velanstudios.com)
 | Game | League of Legends | **Riot Games** | 💛 | [homepage](http://www.leagueoflegends.com) / [shot](https://twitter.com/Beardilocks/status/1258568789303586817)
@@ -212,7 +212,7 @@ Help us complete this list!
 | Game | Quake II (2023 remaster) | | | [blog](https://bethesda.net/en/article/6NIyBxapXOurTKtF4aPiF4/enhancing-quake-ii)
 | Game | Quake Champions | | | [post](https://www.unknowncheats.me/forum/quake-champions/212973-quake-champions-using-imgui.html)
 | Game | Railway Empire 2 | Gaming Minds | | [steam](https://store.steampowered.com/app/1644320/Railway_Empire_2/)
-| Game | Ravenswatch | Passtech Games | 💛 | [steam](https://store.steampowered.com/app/2071280/Ravenswatch/)
+| Game | Ravenswatch | **Passtech Games** | 💛 | [steam](https://store.steampowered.com/app/2071280/Ravenswatch/)
 | Game | Receiver 2 | Wolfire Games | | [homepage](https://store.steampowered.com/app/1129310/Receiver_2/) / [shots](https://github.com/ocornut/imgui/issues/3075#issuecomment-675511275)
 | Game | Re:creation | @eliasdaler | | [blog](https://eliasdaler.github.io/) |
 | Game | Red Dead Redemption 2 | Rockstar Games | | [homepage](https://www.rockstargames.com/reddeadredemption2) / [credits](https://github.com/ocornut/imgui/issues/2847#issuecomment-568252670)
