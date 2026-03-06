@@ -260,6 +260,7 @@ Help us complete this list!
 | Game | The Bus | TML-Studios | | [steam](https://store.steampowered.com/app/491540/The_Bus/)
 | Game | The Grand Tour Game | Amazon | | [ref](https://www.amazon.com/gp/help/customer/display.html?nodeId=GUNPF35EQCSJFJY6)
 | Game | The Riftbreaker: Prologue | EXOR Studios | | [steam](https://store.steampowered.com/app/1293860/The_Riftbreaker_Prologue/)
+| Game | The Rogue Prince of Persia | Evil Empire | | [steam](https://store.steampowered.com/app/2717880/The_Rogue_Prince_of_Persia/)
 | Game | The Siege and The Sandfox | Cardboard Sword | | [steam](https://store.steampowered.com/app/653060/The_Siege_and_the_Sandfox/)
 | Game | The Sinking City | Frogwares | | [steam](https://store.steampowered.com/app/750130/The_Sinking_City/)
 | Game | The Surge 2 | Deck 13 | | [web](http://thesurge-game.com) / [video](https://www.youtube.com/watch?v=WjPiJn9dkxs)
