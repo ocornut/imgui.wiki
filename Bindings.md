@@ -394,17 +394,22 @@ See [Converging toward a principal Unreal Engine backend/binding for Dear ImGui?
 - **Omniverse Kit** <BR>https://www.nvidia.com/en-us/omniverse/
 
 ## Ports, Rewrites, Clones
-(notable rewrites or clones, those are not supported on this repository)
+(notable rewrites or clones, those are not supported on this repository, and are technically different projects)
 
-### Javascript Port
+### Javascript Port/Rewrite
 
 - **imgui-njs**: imgui-njs is a manual-port / partial-rewrite of dear imgui <br>https://github.com/cannerycoders/imgui-njs
 
-### Kotlin
+### Kotlin Port/Rewrite
 
 - **dear jvm imgui**: full JVM port/rewrite <br>https://github.com/kotlin-graphics/imgui
 
-### Roblox
+### Lua Port/Rewrite
+
+- **imgui-lua**: WIP port of Dear ImGui in pure Lua, supports games/engines that enable advanced Lua scripting such as Garry's Mod, Love2D and so on.
+<br>https://github.com/GrayWolf64/imgui-lua
+
+### Roblox Port/Rewrite
 
 - **Iris**: Iris is an Immediate mode GUI Library for Roblox, Based on Dear ImGui <br>https://github.com/Michael-48/Iris
 
