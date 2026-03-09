@@ -395,7 +395,7 @@ See [Converging toward a principal Unreal Engine backend/binding for Dear ImGui?
 
 ### API wrapping
 
-- **ReShade** includes support for plenty of graphics API + supports creating and loading dll add-ons that can utilize ImGui by linking against imgui.h and ReShade's own API headers. While ReShade itself stays up to date with ImGui releases on the docking branch, the add-on API has been designed to handle version changes without recompilation.<br>https://github.com/crosire/reshade
+- **ReShade** includes support for plenty of graphics API + supports creating and loading dll add-ons that can utilize ImGui by linking against imgui.h and ReShade's own API headers. While ReShade itself stays up to date with ImGui releases on the docking branch, the add-on API has been designed to handle version changes without recompilation. See [#9286](https://github.com/ocornut/imgui/issues/9286).<br>https://github.com/crosire/reshade
 
 ## Ports, Rewrites, Clones
 (notable rewrites or clones, those are not supported on this repository, and are technically different projects)
