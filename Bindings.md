@@ -210,7 +210,7 @@ Main repository include examples for DirectX9, DirectX10, DirectX11, DirectX12, 
 - **extension-imgui**: https://github.com/britzl/extension-imgui
 
 ### Diligent Engine
-- **DiligentTools**: [DiligentTools](https://github.com/DiligentGraphics/DiligentTools/blob/master/Imgui/src/ImGuiImplDiligent.cpp), [example](https://github.com/DiligentGraphics/DiligentSamples/tree/master/Samples/ImguiDemo) |
+- **DiligentTools**: [DiligentTools](https://github.com/DiligentGraphics/DiligentTools/blob/master/Imgui/src/ImGuiImplDiligent.cpp), [example](https://github.com/DiligentGraphics/DiligentSamples/tree/master/Samples/ImguiDemo)
 
 ### DirectX7
 - **D3D7Imgui**: https://github.com/AndenDev/D3D7Imgui
@@ -383,15 +383,19 @@ See [Converging toward a principal Unreal Engine backend/binding for Dear ImGui?
 
 ### Software Renderers
 
-- **imgui_software_renderer** <br>https://github.com/emilk/imgui_software_renderer |
-- **ImFastRast** <br>https://github.com/malamanteau/ImFastRast |
-- **ImSoft** <br>https://github.com/LAK132/ImSoft |
-- **ImDuino** <br>https://github.com/LAK132/ImDuino |
+- **imgui_software_renderer** <br>https://github.com/emilk/imgui_software_renderer
+- **ImFastRast** <br>https://github.com/malamanteau/ImFastRast
+- **ImSoft** <br>https://github.com/LAK132/ImSoft
+- **ImDuino** <br>https://github.com/LAK132/ImDuino
 
 ### Retained Frameworks over Dear ImGui
 
 - **DearPyGui** A retained framework build over Dear ImGui<BR>https://github.com/hoffstadt/DearPyGui
 - **Omniverse Kit** <BR>https://www.nvidia.com/en-us/omniverse/
+
+### API wrapping
+
+- **ReShade** includes support for plenty of graphics API + supports creating and loading dll add-ons that can utilize ImGui by linking against imgui.h and ReShade's own API headers. While ReShade itself stays up to date with ImGui releases on the docking branch, the add-on API has been designed to handle version changes without recompilation.<br>https://github.com/crosire/reshade
 
 ## Ports, Rewrites, Clones
 (notable rewrites or clones, those are not supported on this repository, and are technically different projects)
