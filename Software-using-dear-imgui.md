@@ -339,10 +339,11 @@ Help us complete this list!
 | App | Cisco Modelling Labs | Cisco | |
 | App | Clavicula | | | [homepage](https://clavicula.link/)
 | App | clownmdemu-frontend | @clownacy | | [github](https://github.com/clownacy/clownmdemu-frontend) / [shot](https://raw.githubusercontent.com/Clownacy/clownmdemu-frontend/712b4744f78ec0ebd903feed49cdca509531e1bb/screenshot-debug.png)
-| App | CortexRecognition | **Recognition Robotics** | 💛 | [homepage](http://www.recognitionrobotics.com) / [shots](https://github.com/ocornut/imgui/issues/123#issuecomment-114941904) / [photos](https://github.com/ocornut/imgui/issues/973#issuecomment-303784406)
 | App | CodeNect | @flamendless | | [homepage](https://flamendless.itch.io/codenect) / [github](https://github.com/flamendless/CodeNect-VPS)
 | App | Codeperfect 95 | | | [homepage](https://codeperfect95.com/) / [shot](https://user-images.githubusercontent.com/8225057/121209006-c9139080-c87a-11eb-9f33-63bebdfc86a9.png)
+| App | ColumnLens | | | [homepage](https://columnlens.com/) / [shots](https://github.com/ocornut/imgui/issues/9169#issuecomment-4038906249)
 | App | ContExt | | | [github](https://github.com/RafaelCasamaximo/contExt)
+| App | CortexRecognition | **Recognition Robotics** | 💛 | [homepage](http://www.recognitionrobotics.com) / [shots](https://github.com/ocornut/imgui/issues/123#issuecomment-114941904) / [photos](https://github.com/ocornut/imgui/issues/973#issuecomment-303784406)
 | App | cq-admin | @cqmpact | | [github](https://github.com/cqmpact/cq-admin) / [video](https://github.com/ocornut/imgui/issues/9250)
 | App | CVEDIA-RT | CVEDIA | | | [homepage](https://www.cvedia.com/) / [gif](https://www.reddit.com/r/MachineLearning/comments/w5w0jq/p_we_have_developed_cvediart_as_a_free_tool_to/) 
 | App | Cycloid | | | [github](https://github.com/a1k0n/cycloid/) / [blog](https://www.a1k0n.net/2021/01/22/indoor-localization.html)
@@ -421,7 +422,6 @@ Help us complete this list!
 | Lib | IYFThreading | | | [github](https://github.com/manvis/IYFThreading) / [shot](https://raw.githubusercontent.com/wiki/manvis/IYFThreading/images/profiler.png)
 | App | JangaFX | JangaFX | | [homepage](https://jangafx.com/) / [video](https://twitter.com/JangaFX/status/1031357366711803910)
 | Engine | jle | @mormert | | [github](https://github.com/mormert/jle) |
-| App | JSONL Viewer Pro | | | [homepage](https://iotdatasystems.gumroad.com/l/jsonlviewerpro_win)
 | App | jzIntvImGui | | | [github](https://github.com/jenergy/jzIntvImGui) / [shot](https://github.com/ocornut/imgui/assets/8225057/c98f901c-946c-4ac7-82c7-30b20d06d146)
 | App | karmaMapper | Karma Kusala | | [github](https://github.com/Karma-Kusala/karmaMapper) / [shot](https://raw.githubusercontent.com/Karma-Kusala/karmaMapper/master/karmaMapper-cover-GIF.gif)
 | App | Karnaugh Studio | | | [homepage](https://sevcikdaniel.github.io/karnaugh-studio/) / [shot](https://user-images.githubusercontent.com/51830734/60018216-0e892400-968b-11e9-94cf-91444d6a0d8f.png)
