@@ -1,4 +1,4 @@
-_(we had to turn off wiki editing, see [Home](Home) for details. you may post meaningful wiki diff in issues)_
+_(We had to turn off wiki editing, see [Home](Home) for details. you may post small edit requests in [#9292](https://github.com/ocornut/imgui/issues/9292))_
 
 ## Index
 
