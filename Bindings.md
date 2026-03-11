@@ -5,6 +5,7 @@ _(We had to turn off wiki editing, see [Home](Home) for details. you may post sm
 - [Binding Generators](#binding-generators)
 - [Language Bindings](#language-bindings) (C, C#, Rust, Zig & many more)
 - [Framework/Engine Backends](#frameworkengine-backends) ([Unreal Engine](#unreal-engine), [Unity](#unity), [Godot](#godot) and many more)
+- [Software Renderers/Rasterizers](#Software-Renderers-Rasterizers)
 - [Miscellaneous](#Miscellaneous)
 - [Ports, Rewrites, Clones](#ports-rewrites-clones)
 
@@ -379,14 +380,14 @@ See [Converging toward a principal Unreal Engine backend/binding for Dear ImGui?
 ### Xbox 360
 - **imgui-xbox360**: https://github.com/ClementDreptin/imgui-xbox360
 
-## Miscellaneous
-
-### Software Renderers
+## Software Renderers/Rasterizers
 
 - **imgui_software_renderer** <br>https://github.com/emilk/imgui_software_renderer
 - **ImFastRast** <br>https://github.com/malamanteau/ImFastRast
 - **ImSoft** <br>https://github.com/LAK132/ImSoft
 - **ImDuino** <br>https://github.com/LAK132/ImDuino
+
+## Miscellaneous
 
 ### Retained Frameworks over Dear ImGui
 
