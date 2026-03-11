@@ -2,9 +2,9 @@
 
 To get your extension added here: please make a post in the [latest Gallery topic](https://github.com/ocornut/imgui/labels/gallery), with a link and preferably with a 500x250 image. Thank you!
 
-_(had to turn off wiki editing, see [Home](Home) for details. you may post meaningful wiki diff in Issues)_
-<BR>_(wiki editors: the images on this page are 500x250 pixels. please try to keep new images the same size)_
-<BR>_(help wanted: add missing 500x250 images for links that don't have one!)_ 
+_(We had to turn off wiki editing, see [Home](Home) for details. you may post small edit requests in [#9292](https://github.com/ocornut/imgui/issues/9292))_
+<BR>_(Wiki Editors: the images on this page are 500x250 pixels. please try to keep new images the same size)_
+<BR>_(Help Wanted! add missing 500x250 images for links that don't have one! You can post them in [#9292](https://github.com/ocornut/imgui/issues/9292))_ 
 
 **Looking into integrating Dear ImGui with another language?**
 <br>**Looking into integrating Dear ImGui with another engine or framework not supported by our standard backends?**
