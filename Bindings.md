@@ -5,7 +5,7 @@ _(We had to turn off wiki editing, see [Home](Home) for details. you may post sm
 - [Binding Generators](#binding-generators)
 - [Language Bindings](#language-bindings) (C, C#, Rust, Zig & many more)
 - [Framework/Engine Backends](#frameworkengine-backends) ([Unreal Engine](#unreal-engine), [Unity](#unity), [Godot](#godot) and many more)
-- [Software Renderers/Rasterizers](#Software-Renderers-Rasterizers)
+- [Software Renderers/Rasterizers](#Software-RenderersRasterizers)
 - [Miscellaneous](#Miscellaneous)
 - [Ports, Rewrites, Clones](#ports-rewrites-clones)
 
