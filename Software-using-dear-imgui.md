@@ -51,6 +51,7 @@ Help us complete this list!
 | Game | Below | Capybara Games | | [homepage](http://www.whatliesbelow.com) / [shots](https://github.com/ocornut/imgui/issues/973#issuecomment-301079827)
 | Game | Bento Blocks | Sometimes ltd | | [steam](https://store.steampowered.com/app/3311670/Bento_Blocks/) / [shot](https://github.com/ocornut/imgui/issues/9169#issuecomment-3941599091)
 | Game | Beyond Good and Evil 2 | **Ubisoft** | 💛 | [blog](https://montreal.ubisoft.com/en/ubisoft-sponsors-user-interface-library-for-c-dear-imgui/)
+| Game | BioMenace: Remastered | | | [steam](https://store.steampowered.com/app/3459100/BioMenace_Remastered/)
 | Game | Blightmare | | | [steam](https://store.steampowered.com/app/859160/Blightmare/) / [blog](https://blightmare.com/2020/08/18/immediate-mode-user-interface/)
 | Game | Blood & Truth | SCEE Studio London | | [homepage](https://www.playstation.com/en-us/games/blood-and-truth-ps4/) / [credits](https://www.mobygames.com/game/playstation-4/blood-truth/credits)
 | Game | Boundless | Wonderstruck Games | | [homepage](http://playboundless.com) / [shots 1](https://github.com/ocornut/imgui/issues/539#issuecomment-234486231) [2](https://github.com/ocornut/imgui/issues/973#issuecomment-276030982)
