@@ -268,6 +268,9 @@ See https://github.com/ocornut/imgui/issues/5031 for industry job offers relatin
 - 2025-11: Wookash podcast with Omar Cornut: [video](https://www.youtube.com/watch?v=2KPUMvyUMzM&t=2775s)
 - 2026-01: Building Lightweight Profiling & Visualization Tools in Unreal Using ImGui [medium/@GroundZer0](https://medium.com/@GroundZer0/building-lightweight-profiling-visualization-tools-in-unreal-using-imgui-7329c4bd32e6)
 
+**Arabic**
+- 2026-03: Dear ImGui مرجع [almhajer.github.io/GraphicsProgrammingAtlas](https://almhajer.github.io/GraphicsProgrammingAtlas/#imgui-index)
+
 **Korean**
 - 2018-01: GLFW 사용 방법 정리 (Windows 10, VS2017) [3dshovel.blogspot.com](https://3dshovel.blogspot.com/2018/01/glfw-windows-10-visual-studio-2017.html)
 
