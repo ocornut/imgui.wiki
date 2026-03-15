@@ -175,7 +175,7 @@ Now on to the list...
 - **Swift-imgui**: Dear ImGui Swift Wrapper API for macOS and iOS <br>https://github.com/mnmly/Swift-imgui
 
 ### Zig
-- **zig-gamedev/zgui**: Easy to use dear imgui bindings (includes ImPlot) <br> https://github.com/michal-z/zig-gamedev/blob/main/libs/zgui
+- **zig-gamedev/zgui**: Zig build package and bindings for imgui and and optional extras. <br> https://github.com/zig-gamedev/zgui
 - **Zig-ImGui**: Zig bindings for ocornut/imgui, generated using cimgui/cimgui <br> https://github.com/SpexGuy/Zig-ImGui
 - **zig-imgui**: ImGui bindings for Zig, generated using dear bindings <br> https://github.com/pdoane/zig-imgui
 - **zig_workbench**<br>https://github.com/DarknessFX/zig_workbench
