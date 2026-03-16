@@ -105,7 +105,7 @@ Now on to the list...
 
 ### Julia
 
-- **CImGui.jl**: Julia wrapper for cimgui <br>https://github.com/Gnimuc/CImGui.jL
+- **CImGui.jl**: Julia wrapper for cimgui <br>https://github.com/JuliaImGui/CImGui.jl
 
 ### Kotlin
 
