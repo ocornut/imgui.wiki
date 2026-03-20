@@ -480,6 +480,7 @@ Help us complete this list!
 | App | NVIDIA Texture Tools Exporter | **NVIDIA** | 💛 | [homepage](https://developer.nvidia.com/nvidia-texture-tools-exporter) / [shot](https://user-images.githubusercontent.com/8225057/78002103-f8ee0c80-7336-11ea-9fe6-660e22f3e3f0.jpg)
 | Engine | Nuake Engine | | | [github](https://github.com/antopilo/nuake) / [shots](https://github.com/ocornut/imgui/issues/8333#issuecomment-2615857733)
 | Engine | Nu Game Engine | | | [github](https://github.com/bryanedds/Nu)
+| Engine | ObjectTalk | @goossens | | [github](https://github.com/goossens/ObjectTalk)
 | App | Oculus Home | Oculus | | 
 | App | Oculus Monitor | @rajetic | | [post](https://forums.oculusvr.com/community/discussion/69471/oculus-monitor) / [github](https://github.com/rajetic/OculusMonitor)
 | App | OdinVR | OdinVR | | [homepage](http://odenvr.com)
