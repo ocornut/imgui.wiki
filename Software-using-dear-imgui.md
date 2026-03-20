@@ -591,6 +591,7 @@ Help us complete this list!
 | Engine | Vk_Engine | @Ostef | | [github](https://github.com/ostef/Vk-Engine/), [shots](https://github.com/ocornut/imgui/issues/8649#issuecomment-3193088412)
 | App | VkHandybug, debugger for Atari Lynx | | | [github](https://github.com/LLeny/VkHandybug)
 | App | VK Pipeline Layout Editor | | | [shot](https://github.com/ocornut/imgui/issues/539#issuecomment-236273659)
+| App | vk_slang_editor | NVIDIA | | [github](https://github.com/nvpro-samples/vk_slang_editor)
 | App | Volumetric Capture | | | [github](https://github.com/VCL3D/VolumetricCapture)
 | Demo | VX2 | Spectrals | | [homepage](http://www.pouet.net/prod.php?which=85304) / [shot](https://github.com/ocornut/imgui/issues/3075#issuecomment-613415534)
 | App | Wallet | | | [homepage](https://wallet.wiimag.com/) / [shots](https://github.com/ocornut/imgui/issues/6897#issuecomment-1775955920)
