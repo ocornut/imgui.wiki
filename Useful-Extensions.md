@@ -53,7 +53,7 @@ _(We had to turn off wiki editing, see [Home](Home) for details. you may post sm
 
 **ImGuiColorTextEdit (goossens's)**: Colorizing text editor for Dear ImGui (2024-2026)
 <BR> [github/goossens/ImGuiColorTextEdit](https://github.com/goossens/ImGuiColorTextEdit)
-<BR> <img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/dd2c4da6-41fe-4b25-9fa4-54443f263336" />
+<BR> <img width="500" height="250" alt="ImGuiColorTextEdit" src="https://github.com/user-attachments/assets/16ceb1cb-db08-48ab-8ec3-0993ec33a036" />
 
 **ImGuiColorTextEdit**: Colorizing text editor for Dear ImGui (2017-2019)
 <BR> [github/BalazsJako/ImGuiColorTextEdit](https://github.com/BalazsJako/ImGuiColorTextEdit)
