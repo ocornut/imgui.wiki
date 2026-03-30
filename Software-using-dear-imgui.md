@@ -606,6 +606,7 @@ Help us complete this list!
 | Plugin | WSTD M3NGLR | Wasted Audio | | [itch.io](https://wasted-audio.itch.io/wstd-m3nglr) 
 | Engine | Wonderland Engine | Vhite Rabbit | 💛 | [web](https://www.wonderlandengine.com) / [shot](https://user-images.githubusercontent.com/8225057/76844857-3bdfb880-683e-11ea-979a-29e36e9e3d74.png)
 | App | WonderLeak | Relyze Software Limited | | [web](https://www.relyze.com/wonderleak_overview.html) / [shot](https://www.relyze.com/images/img/sliders/wonderleak-slider1.png) |
+| App | XpressFormula | | | [github](https://github.com/russlank/XpressFormula]
 | Plugin | XSquawkBox 2.0 | | | [homepage](http://xsb.xsquawkbox.net/) / [shot](http://xsb.xsquawkbox.net/wp-content/uploads/sites/6/2018/03/XSB-NewUI-WIP.png) / [github](https://github.com/kuroneko/xsb_public/) |
 | Engine | XT | | | [github](https://github.com/invghost/XT) |
 | Engine | Yave | @gan74 | | [github](https://github.com/gan74/Yave)
