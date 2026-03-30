@@ -331,6 +331,7 @@ Help us complete this list!
 | App | BASIC8 | Tony Wang | | [homepage](https://paladin-t.github.io/b8/) / [steam](https://store.steampowered.com/app/767240/)
 | Engine | Bezel Engine | Nintendo | | [shot](https://user-images.githubusercontent.com/8225057/105606992-9621a200-5d9c-11eb-8b60-fea1e71f43a7.jpg)
 | Engine | bgfx | | | [github](https://github.com/bkaradzic/bgfx)
+| App | Bin X-ray | @russlank | | | [github](https://github.com/russlank/BinXray)
 | Engine | Bitty Engine | | | [itch.io](https://paladin-t.github.io/bitty/)
 | App | Browser Tamer | @aloneguid | | [homepage](https://www.aloneguid.uk/projects/bt/)
 | App | Cacu Studio | | | [video](https://v.qq.com/x/page/i0181kqlx02.html)
@@ -606,7 +607,7 @@ Help us complete this list!
 | Plugin | WSTD M3NGLR | Wasted Audio | | [itch.io](https://wasted-audio.itch.io/wstd-m3nglr) 
 | Engine | Wonderland Engine | Vhite Rabbit | 💛 | [web](https://www.wonderlandengine.com) / [shot](https://user-images.githubusercontent.com/8225057/76844857-3bdfb880-683e-11ea-979a-29e36e9e3d74.png)
 | App | WonderLeak | Relyze Software Limited | | [web](https://www.relyze.com/wonderleak_overview.html) / [shot](https://www.relyze.com/images/img/sliders/wonderleak-slider1.png) |
-| App | XpressFormula | | | [github](https://github.com/russlank/XpressFormula]
+| App | XpressFormula | @russlank | | [github](https://github.com/russlank/XpressFormula]
 | Plugin | XSquawkBox 2.0 | | | [homepage](http://xsb.xsquawkbox.net/) / [shot](http://xsb.xsquawkbox.net/wp-content/uploads/sites/6/2018/03/XSB-NewUI-WIP.png) / [github](https://github.com/kuroneko/xsb_public/) |
 | Engine | XT | | | [github](https://github.com/invghost/XT) |
 | Engine | Yave | @gan74 | | [github](https://github.com/gan74/Yave)
