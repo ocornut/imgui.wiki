@@ -69,21 +69,21 @@ You can support continued development and maintenance with one-off or recurring 
 - RAD Game Tools
 
 **Salty-caramel sponsors**
+- [Artifex Mundi](https://www.artifexmundi.com/)
 - [Remedy Entertainment](https://www.remedygames.com)
-- [Thatgamecompany](https://thatgamecompany.com/)
-- [Vector Unit](https://www.vectorunit.com)
-- [Passtech Games](https://www.passtechgames.com/)
 - [SCS Software](https://www.scssoft.com)
-- [River End Games](https://riverendgames.com/)
-- [Mobigame](https://www.mobigame.net)
-- [Sebastian Schöner](http://blog.s-schoener.com/)
 - [Sofistik](https://www.sofistik.com/en/company/about-us)
-- [FUTO](https://futo.org)
+- [Thatgamecompany](https://thatgamecompany.com/)
+- [Mobigame](https://www.mobigame.net)
+- [Passtech Games](https://www.passtechgames.com/)
+- [River End Games](https://riverendgames.com/)
 - [Tuxedo Labs](https://www.tuxedolabs.com/)
+- [Vector Unit](https://www.vectorunit.com)
 - Dirk Gregorius
 - Dotemu
 - Esoterica Engine
 - Framefield
+- FUTO
 - Gravity Well
 - Grinding Gear Games
 - Hexagon
@@ -95,6 +95,7 @@ You can support continued development and maintenance with one-off or recurring 
 - Next Level Games
 - Recognition Robotics
 - Unit 2 Games
+- Sebastian Schöner
 - Terrible Toybox
 - Wonderland Engine
 
