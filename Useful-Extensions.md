@@ -575,9 +575,11 @@ Legacy (pre-2018) docking extensions/snippets:
 <BR> [https://github.com/dalerank/imlottie](https://github.com/dalerank/imlottie)
 <BR> ![](https://github.com/ocornut/imgui/assets/918081/4cbe4055-0ae2-4ebb-957d-4e0907cdc9c7)
 
-**ImCoolBar** : a MacOs Dockbar Like for Dear ImGui
+**ImCoolBar**: a MacOs Dockbar Like for Dear ImGui
 <BR> [github/aiekick/ImCoolBar](https://github.com/aiekick/ImCoolBar)
-<BR> <img src="https://github.com/aiekick/ImCoolBar/blob/DemoApp/doc/DemoApp.gif" width="500">
+
+**ImGenie**: imitate the MacOs Genie Effect (included deformed windows) 
+<BR> [github/aiekick/ImGenie](https://github.com/aiekick/ImGenie)
 
 **InAppGpuProfiler** : a ImGui based In App Gpu Profiler
 <BR> [github/aiekick/InAppGpuProfiler](https://github.com/aiekick/InAppGpuProfiler)
