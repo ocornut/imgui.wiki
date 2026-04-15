@@ -352,6 +352,7 @@ Help us complete this list!
 | App | Cycloid | | | [github](https://github.com/a1k0n/cycloid/) / [blog](https://www.a1k0n.net/2021/01/22/indoor-localization.html)
 | App | Datoviz | | | [homepage](https://datoviz.org) / [shot](https://user-images.githubusercontent.com/8225057/108081248-04424780-7071-11eb-86dd-f6c4deef12c3.png)
 | App | DBCHelper | @aiekick | | [github](https://github.com/aiekick/DBCHelper)
+| App | dcmake | @skeeto | | [github](https://github.com/skeeto/dcmake)
 | App | DearSQL | | | [github](https://github.com/dunkbing/dearsql)
 | App | Decaf | | | [github](https://github.com/decaf-emu/decaf-emu)
 | App | DefleMask | Leonardo Demartino | | [homepage](http://www.deflemask.com/) / [ios](https://itunes.apple.com/app/deflemask/id1390797126) / [android](https://play.google.com/store/apps/details?id=com.deflemask.mobile)
