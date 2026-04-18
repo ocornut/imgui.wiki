@@ -357,6 +357,7 @@ Help us complete this list!
 | App | Decaf | | | [github](https://github.com/decaf-emu/decaf-emu)
 | App | DefleMask | Leonardo Demartino | | [homepage](http://www.deflemask.com/) / [ios](https://itunes.apple.com/app/deflemask/id1390797126) / [android](https://play.google.com/store/apps/details?id=com.deflemask.mobile)
 | App | Desktop+ OpenVR Overlay | @elvissteinjr | | [github](https://github.com/elvissteinjr/DesktopPlus) / [shot](https://raw.githubusercontent.com/elvissteinjr/DesktopPlus/master/docs/screenshot.jpg)
+| Engine | Detis Engine | Detis Softworks | | [info](https://www.moddb.com/engines/detis-engine) 
 | Engine | DiligentEngine | | | [github](https://github.com/DiligentGraphics/DiligentEngine)
 | Engine | Spartan Engine | @PanosK92 | | [github](https://github.com/PanosK92/SpartanEngine) / [shot](https://raw.githubusercontent.com/PanosK92/SpartanEngine/master/.github/images/screenshot-v0.3_preview4.jpg)
 | Plugins | KXStudio / DISTRHO Ildaeil | | | [github](https://github.com/DISTRHO/Ildaeil/tree/v1.0#screenshots)
