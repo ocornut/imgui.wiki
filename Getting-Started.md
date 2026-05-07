@@ -4,7 +4,7 @@ _(had to turn off wiki editing, see [Home](Home) for details. you may post meani
 
 - [Feedback Wanted!](#feedback-wanted)
 - [Preamble](#preamble)
-- [What is a Game Loop?](#what-is-game-loop)
+- [What is a Game Loop?](#what-is-a-game-loop)
 - [Checking Out](#checking-out)
 - [Compiling/Linking](#compilinglinking)
 - [Setting up Dear ImGui & Backends](#setting-up-dear-imgui--backends)
