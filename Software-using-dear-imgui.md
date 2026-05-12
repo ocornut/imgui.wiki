@@ -425,6 +425,7 @@ Help us complete this list!
 | App | Inochi2D | @LunaTheFoxgirl | | [github](https://github.com/Inochi2D/inochi2d) / [shot](https://user-images.githubusercontent.com/7032834/122651408-ec6ef300-d138-11eb-93f6-af216aa32aa8.png)
 | App | Imogen | @CedricGuillemet | | [github](https://github.com/CedricGuillemet/Imogen)
 | Engine | Impeller  | Fluter | | [github](https://github.com/flutter/flutter/tree/master/engine/src/flutter/impeller)
+| Engine | Inertia | | | [code](https://dock-it.dev/iDENTITY-Technology/Inertia) / [shots](https://github.com/ocornut/imgui/issues/9342#issuecomment-4185901481)
 | App | InkyBlackness HackEd | | | [homepage](https://inkyblackness.github.io/) / [github](https://github.com/inkyblackness/hacked) / [shot](https://user-images.githubusercontent.com/1508944/43354138-a4676cc4-9246-11e8-883f-46ddde4aba25.png)
 | Misc | Inori-Prayer | | | [homepage](http://www.k2.t.u-tokyo.ac.jp/vision/WOW_TOKYO_AYABAMBI/index-e.html) 
 | Lib | Intermediate Graphics Library | Meta | | [github](https://github.com/facebook/igl)
