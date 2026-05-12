@@ -225,6 +225,7 @@ Help us complete this list!
 | Game | Rise of the Triad: Ludicrious Edition | | | [steam](https://store.steampowered.com/app/1421490/Rise_of_the_Triad_Ludicrous_Edition/) / [shot](https://github.com/ocornut/imgui/issues/6478#issuecomment-1668606409)
 | Game | Rue Valley | | | [steam](https://store.steampowered.com/app/2126190/Rue_Valley/)
 | Game | RuneScape | Jagex | | [homepage](https://play.runescape.com/) / [ref](https://content.runescape.com/downloads/LICENCE.txt)
+| Game | Saros | Housemarque | | [homepage](https://housemarque.com/games/saros)
 | Game | Seaquence | | | [homepage](http://okaynokay.xyz/seaquence) / [shot](https://github.com/ocornut/imgui/issues/973#issuecomment-308277401)
 | Game | Shakedown Rally | | | [itchio](https://nothke.itch.io/shakedown)
 | Game | Sigil of Kings | Byte Arcane | | [steam](https://store.steampowered.com/app/2195820/Sigil_of_Kings/)
