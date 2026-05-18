@@ -124,6 +124,10 @@ Now on to the list...
 - **Gideros_ImGui**: ImGui bindings for Gideros Studio <br>https://github.com/MultiPain/Gideros_ImGui
 - **ImGuiLuaGen**: Dear ImGUI <> LuaJIT-FFI wrapper generator <br>https://github.com/BeamNG/ImGuiLuaGen
 
+### MoonBit
+
+- **moonbit-community/imgui**: Native MoonBit bindings for Dear ImGui<br>https://github.com/moonbit-community/imgui
+
 ### Nim
 
 - **nim-imgui**: cimgui bindings for Nim <br>https://github.com/nimgl/imgui
