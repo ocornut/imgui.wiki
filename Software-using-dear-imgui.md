@@ -20,6 +20,7 @@ Help us complete this list!
 
 | Type | Title | By | Sp | Links |
 | ---- | ------ | ----- | ------ | ----- |
+| Game | 007 First Light | IO Interactive | | [homepage](https://ioi.dk/007firstlightgame) / [shots](https://github.com/ocornut/imgui/issues/9342#issuecomment-4502855388)
 | Game | 9-Bit Armies: A Bit Too Far | Petroglyph | | [steam](https://store.steampowered.com/app/1439750/9Bit_Armies_A_Bit_Too_Far/)
 | Game | 22 Racing Series | GOATi | | [homepage](http://www.22series.com/)
 | Game | Absolum | Guard Crush Games | | [homepage](https://playabsolum.com/) / [shot](https://github.com/ocornut/imgui/issues/8942#issuecomment-3666614329)
