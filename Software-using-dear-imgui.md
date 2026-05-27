@@ -172,6 +172,7 @@ Help us complete this list!
 | Game | Marvel's Spider-Man 2 | Insomniac Games | | [homepage](https://insomniac.games/game/marvels-spider-man-2/) / [shot](https://github.com/ocornut/imgui/assets/8225057/dbef7fef-7d31-4f81-9dd7-c7073703fc08)
 | Game | MicroWorks | Agiriko | | [steam](https://store.steampowered.com/app/1233410/MicroWorks) / [shots](https://store.steampowered.com/news/app/1233410/view/6413755401138265292)
 | Game | Midnight Murder Club | Velan Studios | | [homepage](https://www.midnightmurderclub.com/) / [shots](https://github.com/ocornut/imgui/issues/8333#issuecomment-2722580253)
+| Game | Mina the Hollower | Yacht Club Games | | [homepage](https://www.yachtclubgames.com/games/mina-the-hollower/)
 | Game | Minecraft Bedrock | Mojang, Xbox Game Studios | | [homepage](http://www.minecraft.net) / [video](https://www.youtube.com/watch?v=Hi9Uv1EYFmQ)
 | Game | Monaco II | **Pocketwatch Games** | 💛 | [homepage](https://www.monacotwo.com)
 | Game | Monster Boy & The Cursed Kingdom | Game Atelier | | [homepage](http://www.monsterboy.com)
