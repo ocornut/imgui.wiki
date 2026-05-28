@@ -1,0 +1,28 @@
+<svg width="300" height="200" viewBox="0 0 300 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="300" height="200" fill="white"/>
+<rect x="150" y="108.818" width="32" height="32" rx="3" fill="#66D575"/>
+<rect x="182" y="108.818" width="32" height="32" rx="3" fill="#66D575"/>
+<rect x="118" y="108.818" width="32" height="32" rx="3" fill="#66D575"/>
+<rect x="86" y="108.818" width="32" height="32" rx="3" fill="#66D575"/>
+<path d="M86 44.8184V172.818" stroke="#B3B3B3" stroke-width="4" stroke-linecap="round" stroke-linejoin="bevel"/>
+<path d="M54 44.8184V172.818" stroke="#B3B3B3" stroke-width="4" stroke-linecap="round" stroke-linejoin="bevel"/>
+<path d="M118 44.8184V172.818" stroke="#B3B3B3" stroke-width="4" stroke-linecap="round" stroke-linejoin="bevel"/>
+<path d="M150 44.8184V172.818" stroke="#B3B3B3" stroke-width="4" stroke-linecap="round" stroke-linejoin="bevel"/>
+<path d="M246 44.8184V172.818" stroke="#B3B3B3" stroke-width="4" stroke-linecap="round" stroke-linejoin="bevel"/>
+<path d="M182 44.8184V172.818" stroke="#B3B3B3" stroke-width="4" stroke-linecap="round" stroke-linejoin="bevel"/>
+<path d="M214 44.8184V172.818" stroke="#B3B3B3" stroke-width="4" stroke-linecap="round" stroke-linejoin="bevel"/>
+<path d="M246 44.8184L54 44.8184" stroke="#B3B3B3" stroke-width="4" stroke-linecap="round" stroke-linejoin="bevel"/>
+<path d="M246 76.8184L54 76.8184" stroke="#B3B3B3" stroke-width="4" stroke-linecap="round" stroke-linejoin="bevel"/>
+<path d="M246 108.818L54 108.818" stroke="#B3B3B3" stroke-width="4" stroke-linecap="round" stroke-linejoin="bevel"/>
+<path d="M246 140.818L54 140.818" stroke="#B3B3B3" stroke-width="4" stroke-linecap="round" stroke-linejoin="bevel"/>
+<path d="M246 172.818L54 172.818" stroke="#B3B3B3" stroke-width="4" stroke-linecap="round" stroke-linejoin="bevel"/>
+<path d="M77.5 15.3636L80.2841 19.9148H80.375L83.1591 15.3636H85.1932L81.5682 21.1818L85.2159 27H83.1705L80.375 22.5114H80.2841L77.4886 27H75.4432L79.1534 21.1818L75.4659 15.3636H77.5Z" fill="#F24822"/>
+<path d="M22.3807 59.3636H24.375L27.4148 64.6534H27.5398L30.5795 59.3636H32.5739L28.3523 66.4318V71H26.6023V66.4318L22.3807 59.3636Z" fill="#3DADFF"/>
+<path d="M56 42.8184C56 41.7138 55.1046 40.8184 54 40.8184C52.8954 40.8184 52 41.7138 52 42.8184H54H56ZM52.5858 110.233C53.3668 111.014 54.6332 111.014 55.4142 110.233L68.1421 97.5047C68.9232 96.7236 68.9232 95.4573 68.1421 94.6762C67.3611 93.8952 66.0948 93.8952 65.3137 94.6762L54 105.99L42.6863 94.6762C41.9052 93.8952 40.6389 93.8952 39.8579 94.6762C39.0768 95.4573 39.0768 96.7236 39.8579 97.5047L52.5858 110.233ZM54 42.8184H52V108.818H54H56V42.8184H54Z" fill="#3DADFF"/>
+<path d="M54 42.8184C52.8954 42.8184 52 43.7138 52 44.8184C52 45.9229 52.8954 46.8184 54 46.8184V44.8184V42.8184ZM119.414 46.2326C120.195 45.4515 120.195 44.1852 119.414 43.4041L106.686 30.6762C105.905 29.8952 104.639 29.8952 103.858 30.6762C103.077 31.4573 103.077 32.7236 103.858 33.5047L115.172 44.8184L103.858 56.1321C103.077 56.9131 103.077 58.1794 103.858 58.9605C104.639 59.7415 105.905 59.7415 106.686 58.9605L119.414 46.2326ZM54 44.8184V46.8184H118V44.8184V42.8184H54V44.8184Z" fill="#F24822"/>
+<rect x="86" y="109" width="128" height="32" rx="3" stroke="#757575" stroke-width="4" stroke-linecap="round"/>
+<circle cx="214" cy="108.818" r="8" fill="#1E1E1E" stroke="#242424" stroke-width="4" stroke-linecap="round"/>
+<circle cx="86" cy="108.818" r="8" fill="#1E1E1E" stroke="#242424" stroke-width="4" stroke-linecap="round"/>
+<path d="M102 108.818H198" stroke="#1E1E1E" stroke-width="4" stroke-linecap="round" stroke-linejoin="bevel" stroke-dasharray="16 10"/>
+<path d="M182 106.818C180.895 106.818 180 107.714 180 108.818C180 109.923 180.895 110.818 182 110.818V108.818V106.818ZM199.414 110.233C200.195 109.452 200.195 108.185 199.414 107.404L186.686 94.6762C185.905 93.8952 184.639 93.8952 183.858 94.6762C183.077 95.4573 183.077 96.7236 183.858 97.5047L195.172 108.818L183.858 120.132C183.077 120.913 183.077 122.179 183.858 122.96C184.639 123.742 185.905 123.742 186.686 122.96L199.414 110.233ZM182 108.818V110.818H198V108.818V106.818H182V108.818Z" fill="black"/>
+</svg>
