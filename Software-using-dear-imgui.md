@@ -464,6 +464,7 @@ Help us complete this list!
 | App | Marlin Firmware Simulator | | | [homepage](https://marlinfw.org/) / [video](https://github.com/ocornut/imgui/issues/8942#issuecomment-3347418008)
 | App | MCUViewer | | | [homepage](https://mcuviewer.com/) / [videos](https://github.com/ocornut/imgui/issues/8333#issuecomment-2802434726)
 | App | Meta XR Simulator | Meta | | [homepage](https://developer.oculus.com/downloads/package/meta-xr-simulator)
+| App | Meta Quest | Meta | | | 
 | Emu | MAME (alternate debugger) | | | [homepage](http://mamedev.org/) / [shot](https://github.com/ocornut/imgui/issues/539#issuecomment-211326923)
 | Emu | MetalNES | @iaddis | | [github](https://github.com/iaddis/metalnes)
 | App | Milton | | | [homepage](https://www.miltonpaint.com/)
