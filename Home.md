@@ -21,7 +21,11 @@ New to Dear ImGui? Check out the [[Getting Started guide|Getting-Started]].
   - [Notable branches](#notable-branches)
 - [Features](#features)
   - [Debug Tools](#debug-tools)
-  - [Rendering Textures / Images](#rendering-textures--images)
+  - [Rendering with ImDrawList](#rendering-with-imdrawlist)
+    - [ImDrawList Reference](#imdrawlist-reference)
+    - [Pixel-perfect Rendering Guide](#pixel-perfect-rendering-guide)
+    - [How Polyline Rendering is Implemented)(#how-polyline-rendering-implemented)
+    - [Rendering Textures / Images](#rendering-textures--images)
   - [Fonts / Text](#fonts--text)
   - [Tables](#tables)
   - [Multi-Select](#multi-Select)
@@ -109,7 +113,21 @@ New to Dear ImGui? Check out the [[Getting Started guide|Getting-Started]].
 - See [[Debug Tools|Debug-Tools]] wiki page explaining `ShowMetricsWindow()`, `ShowDebugLogWindow()`, `ShowIdStackToolWindow()`, Item Picker..
 - See [[Error Handling|Error-Handling]] wiki page about ways to configure error handling and state recovery.
 
-### Rendering Textures / Images
+### Rendering with `ImDrawList`
+
+#### ImDrawList Reference
+
+- https://github.com/ocornut/imgui/wiki/Draw-List
+
+#### Pixel-perfect Rendering Guide:
+
+- https://github.com/ocornut/imgui/wiki/Pixel-Perfect-Rendering
+
+#### How Polyline Rendering is Implemented
+
+- https://github.com/ocornut/imgui/wiki/Polyline-Rendering
+
+#### Rendering Textures / Images
 
 - Article: [[Image Loading and Displaying Examples|Image-Loading-and-Displaying-Examples]] (helpful if you are confused about `ImTextureID`).
 
