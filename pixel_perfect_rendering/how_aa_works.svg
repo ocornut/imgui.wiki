@@ -1,0 +1,25 @@
+<svg width="257" height="256" viewBox="0 0 257 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="257" height="256" fill="white"/>
+<rect x="94" y="97" width="32" height="32" rx="3" fill="#66D575" fill-opacity="0.5"/>
+<rect x="126" y="97" width="32" height="32" rx="3" fill="#66D575"/>
+<rect x="126" y="129" width="32" height="32" rx="3" fill="#66D575"/>
+<rect x="94" y="129" width="32" height="32" rx="3" fill="#66D575" fill-opacity="0.5"/>
+<path d="M62 65V225" stroke="#B3B3B3" stroke-width="4" stroke-linecap="round" stroke-linejoin="bevel"/>
+<path d="M94 65V225" stroke="#B3B3B3" stroke-width="4" stroke-linecap="round" stroke-linejoin="bevel"/>
+<path d="M126 65V225" stroke="#B3B3B3" stroke-width="4" stroke-linecap="round" stroke-linejoin="bevel"/>
+<path d="M158 65V225" stroke="#B3B3B3" stroke-width="4" stroke-linecap="round" stroke-linejoin="bevel"/>
+<path d="M190 65V225" stroke="#B3B3B3" stroke-width="4" stroke-linecap="round" stroke-linejoin="bevel"/>
+<path d="M222 65V225" stroke="#B3B3B3" stroke-width="4" stroke-linecap="round" stroke-linejoin="bevel"/>
+<path d="M222 65L62 65" stroke="#B3B3B3" stroke-width="4" stroke-linecap="round" stroke-linejoin="bevel"/>
+<path d="M222 97L62 97" stroke="#B3B3B3" stroke-width="4" stroke-linecap="round" stroke-linejoin="bevel"/>
+<path d="M222 129L62 129" stroke="#B3B3B3" stroke-width="4" stroke-linecap="round" stroke-linejoin="bevel"/>
+<path d="M222 161L62 161" stroke="#B3B3B3" stroke-width="4" stroke-linecap="round" stroke-linejoin="bevel"/>
+<path d="M222 193L62 193" stroke="#B3B3B3" stroke-width="4" stroke-linecap="round" stroke-linejoin="bevel"/>
+<path d="M222 225L62 225" stroke="#B3B3B3" stroke-width="4" stroke-linecap="round" stroke-linejoin="bevel"/>
+<rect x="110" y="97" width="48" height="64" rx="3" stroke="#1E1E1E" stroke-width="4" stroke-linecap="round"/>
+<text fill="#1E1E1E" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" letter-spacing="-0.011em"><tspan x="46" y="48.7285">0,0</tspan></text>
+<text fill="#F24822" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" letter-spacing="-0.011em"><tspan x="94" y="48.7285">X</tspan></text>
+<text fill="#3DADFF" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" letter-spacing="-0.011em"><tspan x="35" y="90.7285">Y</tspan></text>
+<path d="M64 63C64 61.8954 63.1046 61 62 61C60.8954 61 60 61.8954 60 63H62H64ZM60.5858 130.414C61.3668 131.195 62.6332 131.195 63.4142 130.414L76.1421 117.686C76.9232 116.905 76.9232 115.639 76.1421 114.858C75.3611 114.077 74.0948 114.077 73.3137 114.858L62 126.172L50.6863 114.858C49.9052 114.077 48.6389 114.077 47.8579 114.858C47.0768 115.639 47.0768 116.905 47.8579 117.686L60.5858 130.414ZM62 63H60V129H62H64V63H62Z" fill="#3DADFF"/>
+<path d="M62 63C60.8954 63 60 63.8954 60 65C60 66.1046 60.8954 67 62 67V65V63ZM127.414 66.4142C128.195 65.6332 128.195 64.3668 127.414 63.5858L114.686 50.8579C113.905 50.0768 112.639 50.0768 111.858 50.8579C111.077 51.6389 111.077 52.9052 111.858 53.6863L123.172 65L111.858 76.3137C111.077 77.0948 111.077 78.3611 111.858 79.1421C112.639 79.9232 113.905 79.9232 114.686 79.1421L127.414 66.4142ZM62 65V67H126V65V63H62V65Z" fill="#F24822"/>
+</svg>
