@@ -117,9 +117,9 @@ New to Dear ImGui? Check out the [[Getting Started guide|Getting-Started]].
 
 ### Rendering
 
-- ImDrawList Reference: [[Draw-List]]
-- Pixel-perfect Rendering Guide: [[Pixel-Perfect-Rendering]]
-- How Polyline Rendering is Implemented: [[Polyline-Rendering]]
+- ImDrawList Vector Rendering Reference: [[Draw-List]]
+- Pixel Perfect Anti-aliased Rendering: [[Pixel-Perfect-Rendering]]
+- Anti-aliased Polyline Rendering: [[Polyline-Rendering]]
 - Rendering Textures / Images: [[Image Loading and Displaying Examples|Image-Loading-and-Displaying-Examples]] (helpful if you are confused about `ImTextureID`).
 
 ### Fonts / Text
