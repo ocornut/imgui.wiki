@@ -24,7 +24,7 @@ New to Dear ImGui? Check out the [[Getting Started guide|Getting-Started]].
   - [Rendering with ImDrawList](#rendering-with-imdrawlist)
     - [ImDrawList Reference](#imdrawlist-reference)
     - [Pixel-perfect Rendering Guide](#pixel-perfect-rendering-guide)
-    - [How Polyline Rendering is Implemented)(#how-polyline-rendering-implemented)
+    - [How Polyline Rendering is Implemented)(#how-polyline-rendering-is-implemented)
     - [Rendering Textures / Images](#rendering-textures--images)
   - [Fonts / Text](#fonts--text)
   - [Tables](#tables)
