@@ -1,6 +1,8 @@
+:memo: This article was independently written by @pthom and hasn't been reviewed. It does not constitute official documentation.
+
 ### Intro
 
-ImGui applications can consume a lot of CPU, since they update the screen very frequently. In order to reduce the CPU usage, it can be desirable to reduce the FPS when no user interaction is detected, in a controllable manner.
+Unthrolled Dear ImGui applications updating the screen very frequently can consumes lots of CPU. While it is common for games to keep refreshing, traditional desktop applications may want to use another approach. In order to reduce the CPU usage, it can be desirable to reduce the FPS when no user interaction is detected, in a controllable manner.
 
 [Various PRs address power save](https://github.com/ocornut/imgui/pulls?q=is%3Apr+is%3Aopen+power), by proposing to modify ImGui.
 
