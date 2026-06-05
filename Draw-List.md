@@ -45,7 +45,7 @@ These flags are used to position the stroke relative to the path of the shape. T
 
 - **ImDrawFlags_StrokeInside**: stroke is expanded right of the path.
 - **ImDrawFlags_StrokeCenter**: stroke is expanded equally to both sides of the path.
-- **ImDrawFlags_StrokeCenterAligned**: stroke is expanded to both sides, so that one side always has integer offset, odd sizes grow inside. This allows center like strokes which are pixel aligned.
+- **ImDrawFlags_StrokeCenterBiased**: stroke is expanded to both sides, so that one side always has integer offset, odd sizes grow inside. This allows center like strokes which are pixel aligned.
 - **ImDrawFlags_StrokeOutside**: stroke is expanded left of the path
 - **ImDrawFlags_StrokeLegacy**: stroke position mimicks the old API behavior (may differ per function)
 

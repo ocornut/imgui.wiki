@@ -289,7 +289,7 @@
 <text fill="#1E1E1E" style="white-space: pre" xml:space="preserve" font-family="Helvetica" font-size="16" letter-spacing="-0.011em"><tspan x="21" y="201.52">StrokeInside</tspan></text>
 <text fill="#1E1E1E" style="white-space: pre" xml:space="preserve" font-family="Helvetica" font-size="16" letter-spacing="-0.011em"><tspan x="21" y="917.701">StrokeOutside</tspan></text>
 <text fill="#1E1E1E" style="white-space: pre" xml:space="preserve" font-family="Helvetica" font-size="16" letter-spacing="-0.011em"><tspan x="21" y="435.701">StrokeCenter</tspan></text>
-<text fill="#1E1E1E" style="white-space: pre" xml:space="preserve" font-family="Helvetica" font-size="16" letter-spacing="-0.011em"><tspan x="21" y="671.701">StrokeCenterAligned</tspan></text>
+<text fill="#1E1E1E" style="white-space: pre" xml:space="preserve" font-family="Helvetica" font-size="16" letter-spacing="-0.011em"><tspan x="21" y="671.701">StrokeCenterBiased</tspan></text>
 <text fill="#1E1E1E" style="white-space: pre" xml:space="preserve" font-family="Helvetica" font-size="16" letter-spacing="-0.011em"><tspan x="262" y="31.5195">thickness = 1</tspan></text>
 <text fill="#1E1E1E" style="white-space: pre" xml:space="preserve" font-family="Helvetica" font-size="16" letter-spacing="-0.011em"><tspan x="535" y="31.5195">thickness = 2</tspan></text>
 <text fill="#1E1E1E" style="white-space: pre" xml:space="preserve" font-family="Helvetica" font-size="16" letter-spacing="-0.011em"><tspan x="799" y="31.5195">thickness = 3</tspan></text>
