@@ -1,4 +1,4 @@
-# How Anti-aliased Polyline Rendering is Implemented"
+# How Anti-aliased Polyline Rendering is Implemented
 
 ![Overview](polyline_rendering/overview.svg)
 
