@@ -125,6 +125,7 @@ New to Dear ImGui? Check out the [[Getting Started guide|Getting-Started]].
 ### Fonts / Text
 
 - Read: [Using Fonts](https://github.com/ocornut/imgui/blob/master/docs/FONTS.md) (docs/FONTS.md)
+- Since 1.92.6, Dear ImGui ships with a new custom-made font: [ProggyForever](https://github.com/ocornut/imgui/issues/9233).
 - Search in Issues: [font/text](https://github.com/ocornut/imgui/issues?q=label%3Afont%2Ftext+)
 - Freetype renderer: [imgui_freetype](https://github.com/ocornut/imgui/tree/master/misc/freetype) (misc/freetype/imgui_freetype)
 
