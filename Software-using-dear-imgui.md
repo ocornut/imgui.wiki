@@ -446,6 +446,7 @@ Help us complete this list!
 | App | LabSound GraphToy | @meshula | | [github](https://github.com/LabSound/LabSoundGraphToy)
 | App | Lasir270 | Rekrom Optoelektronik | | [homepage](https://rekrom.com/) |
 | App | ledSynthMaster | @olekristensen | | [github](https://github.com/olekristensen/ledSynthMaster) / [shot](https://github.com/ocornut/imgui/issues/539#issuecomment-233914952)
+| App | Liberation (Laser) | | | [homepage](https://liberationlaser.com/) / [shot, video](https://github.com/ocornut/imgui/issues/9342#issuecomment-4631840418)
 | Lib | Libigl | | | [github](https://github.com/libigl/libigl)
 | App | Lifecast | | | [homepage](https://www.lifecastvr.com/)
 | App | LightAct 4 / Media Server | LightAct | | [homepage](https://lightact.io) / [shots](https://github.com/ocornut/imgui/issues/7959#issuecomment-2485334395)
