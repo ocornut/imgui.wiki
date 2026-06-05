@@ -1,0 +1,52 @@
+<svg width="619" height="271" viewBox="0 0 619 271" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="619" height="271" fill="white"/>
+<path d="M515.5 229L78.5 201.5L72.5 146.839L419 39L515.5 229ZM298.438 146.839L400.821 153.859L383.709 120.22L298.438 146.839Z" fill="#0999C9" stroke="white" stroke-width="4"/>
+<path d="M419 34L412 61L483.5 207.5L520.5 230.5L419 34Z" fill="url(#paint0_linear_115_7)"/>
+<path d="M71 143.5L95.5 160L412.5 61L419.5 34L71 143.5Z" fill="url(#paint1_linear_115_7)"/>
+<path d="M95.5 160.5L71 144L78 200L97.5 182L95.5 160.5Z" fill="url(#paint2_linear_115_7)"/>
+<path d="M521 231L484 208L97.5 182L78 200L521 231Z" fill="url(#paint3_linear_115_7)"/>
+<path d="M298 147L203 158.5L436 177L400 153L298 147Z" fill="url(#paint4_linear_115_7)"/>
+<path d="M396.5 95L383 120.5L399.5 153L435.5 177L396.5 95Z" fill="url(#paint5_linear_115_7)"/>
+<path d="M203 158.5L298 147L383.5 120.5L397 95L203 158.5Z" fill="url(#paint6_linear_115_7)"/>
+<path d="M402.5 77L111 168L461 192L402.5 77Z" stroke="black" stroke-width="2" stroke-dasharray="4 4"/>
+<path d="M503.686 220.552L87.3623 191.8L83.5361 152.151L416.215 48.6025L503.686 220.552ZM390.908 107.844L247.116 152.967L247.231 153.943L419.961 165.705L420.84 165.765L420.44 164.979L391.503 108.095L391.312 107.718L390.908 107.844Z" stroke="black"/>
+<circle cx="111" cy="168" r="6" fill="black"/>
+<circle cx="403" cy="77" r="6" fill="black"/>
+<circle cx="462" cy="192" r="6" fill="black"/>
+<path d="M289 136L291.394 124.704L280.414 128.279L289 136ZM275 93L272.606 104.296L283.586 100.721L275 93ZM286.214 127.442L287.165 127.133L278.737 101.248L277.786 101.558L276.835 101.867L285.263 127.752L286.214 127.442Z" fill="#FF003C"/>
+<path d="M319 88L321.315 76.6874L310.36 80.3389L319 88ZM312 67L309.685 78.3126L320.64 74.6611L312 67ZM316.154 79.4619L317.103 79.1456L315.795 75.2219L314.846 75.5382L313.897 75.8544L315.205 79.7781L316.154 79.4619Z" fill="#FF003C"/>
+<text fill="#FF003C" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="203" y="75.5469">thickness</tspan></text>
+<text fill="#FF003C" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="282" y="53.5469">fringe</tspan></text>
+<line x1="297.85" y1="95.5229" x2="348.85" y2="79.5229" stroke="black" stroke-dasharray="2 2"/>
+<line x1="290.85" y1="73.5229" x2="341.85" y2="57.5229" stroke="black" stroke-dasharray="2 2"/>
+<defs>
+<linearGradient id="paint0_linear_115_7" x1="501.5" y1="197" x2="481.5" y2="207.5" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="#0999C9"/>
+</linearGradient>
+<linearGradient id="paint1_linear_115_7" x1="251.5" y1="86.5" x2="258.5" y2="108.5" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="#0999C9"/>
+</linearGradient>
+<linearGradient id="paint2_linear_115_7" x1="75.5" y1="175" x2="96.5" y2="172" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="#0999C9"/>
+</linearGradient>
+<linearGradient id="paint3_linear_115_7" x1="417.5" y1="223.5" x2="419" y2="203" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="#0999C9"/>
+</linearGradient>
+<linearGradient id="paint4_linear_115_7" x1="356.5" y1="151" x2="355" y2="171" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="#0999C9"/>
+</linearGradient>
+<linearGradient id="paint5_linear_115_7" x1="395" y1="144.5" x2="416.5" y2="136" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="#0999C9"/>
+</linearGradient>
+<linearGradient id="paint6_linear_115_7" x1="330" y1="135.5" x2="325" y2="119" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="#0999C9"/>
+</linearGradient>
+</defs>
+</svg>

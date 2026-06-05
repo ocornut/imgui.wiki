@@ -1,0 +1,18 @@
+<svg width="654" height="289" viewBox="0 0 654 289" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="654" height="289" fill="white"/>
+<path d="M506 69L453 221L408 207L471 20.5L539.5 19L606.5 205L560.5 221L506 69Z" fill="#0999C9" fill-opacity="0.25" stroke="#0999C9" stroke-width="2"/>
+<path d="M258.5 230L212 213L267 47.5H305.5L366.5 213L319 230L288 142L258.5 230Z" fill="#0999C9" fill-opacity="0.25" stroke="#0999C9" stroke-width="2"/>
+<path d="M234.5 220.5L287.373 71.5L341.5 220.5" stroke="black" stroke-width="4" stroke-dasharray="4 4"/>
+<path d="M453 220.5L505.873 71.5L560 220.5" stroke="black" stroke-width="4" stroke-dasharray="4 4"/>
+<circle cx="287.5" cy="69.5" r="3" fill="black"/>
+<circle cx="506" cy="69.5" r="3" fill="black"/>
+<text fill="#FF003C" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="266" y="266.047">center</tspan></text>
+<text fill="#FF003C" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="483" y="266.547">outside</tspan></text>
+<path d="M107 70.5L53 221.5L101 238L107 218L114.5 238L161.5 221.5L107 70.5Z" fill="#0999C9" fill-opacity="0.25" stroke="#0999C9" stroke-width="2"/>
+<path d="M54 220.5L106.873 71.5L161 220.5" stroke="black" stroke-width="4" stroke-dasharray="4 4"/>
+<circle cx="107" cy="69.5" r="3" fill="black"/>
+<text fill="#FF003C" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="87" y="266.047">inside</tspan></text>
+<path d="M99.8858 92.536C99.6296 92.0468 99.0252 91.8579 98.536 92.1142L90.5635 96.2902C90.0743 96.5465 89.8854 97.1508 90.1417 97.6401C90.3979 98.1293 91.0023 98.3182 91.4915 98.0619L98.5782 94.3498L102.29 101.436C102.546 101.926 103.151 102.115 103.64 101.858C104.129 101.602 104.318 100.998 104.062 100.508L99.8858 92.536ZM94 109L94.9545 109.298L99.9545 93.2983L99 93L98.0455 92.7017L93.0455 108.702L94 109Z" fill="black"/>
+<path d="M279.886 92.536C279.63 92.0468 279.025 91.8579 278.536 92.1142L270.564 96.2902C270.074 96.5465 269.885 97.1508 270.142 97.6401C270.398 98.1293 271.002 98.3182 271.492 98.0619L278.578 94.3498L282.29 101.436C282.546 101.926 283.151 102.115 283.64 101.858C284.129 101.602 284.318 100.998 284.062 100.508L279.886 92.536ZM274 109L274.954 109.298L279.954 93.2983L279 93L278.046 92.7017L273.046 108.702L274 109Z" fill="black"/>
+<path d="M498.886 92.536C498.63 92.0468 498.025 91.8579 497.536 92.1142L489.564 96.2902C489.074 96.5465 488.885 97.1508 489.142 97.6401C489.398 98.1293 490.002 98.3182 490.492 98.0619L497.578 94.3498L501.29 101.436C501.546 101.926 502.151 102.115 502.64 101.858C503.129 101.602 503.318 100.998 503.062 100.508L498.886 92.536ZM493 109L493.954 109.298L498.954 93.2983L498 93L497.046 92.7017L492.046 108.702L493 109Z" fill="black"/>
+</svg>

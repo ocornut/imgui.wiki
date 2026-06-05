@@ -1,0 +1,27 @@
+<svg width="698" height="309" viewBox="0 0 698 309" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="698" height="309" fill="white"/>
+<path d="M39.5 255.5L86 272.5L138 119L92 103.5L39.5 255.5Z" fill="#0999C9" fill-opacity="0.25" stroke="#0999C9" stroke-width="2"/>
+<path d="M147.315 272.169L194.197 256.252L138.447 104.074L92.8955 120.845L147.315 272.169Z" fill="#0999C9" fill-opacity="0.25" stroke="#0999C9" stroke-width="2"/>
+<path d="M318 40.5L242 254.5L289 272L318 187L348 272L396.5 254.5L318 40.5Z" fill="#0999C9" fill-opacity="0.25" stroke="#0999C9" stroke-width="2"/>
+<path d="M517.5 88L477 257L525.5 269L537 220.5L549.5 269L597.5 257L557 88H517.5Z" fill="#0999C9" fill-opacity="0.25" stroke="#0999C9" stroke-width="2"/>
+<path d="M265.5 263L318.373 114L372.5 263" stroke="black" stroke-dasharray="4 4"/>
+<path d="M62.5 263L115.373 114L169.5 263" stroke="black" stroke-dasharray="4 4"/>
+<path d="M501 263L536.578 114L573 263" stroke="black" stroke-dasharray="4 4"/>
+<circle cx="318.5" cy="112" r="3" fill="black"/>
+<circle cx="115.5" cy="112" r="3" fill="black"/>
+<path d="M318 187L323.774 177H312.226L318 187ZM318 41L312.226 51H323.774L318 41ZM318 178H319V50H318H317V178H318Z" fill="#FF003C"/>
+<path d="M98 243L90.5012 234.219L86.6463 245.104L98 243ZM50 226L57.4988 234.781L61.3537 223.896L50 226ZM89.5164 239.995L89.8502 239.053L58.8175 228.062L58.4836 229.005L58.1498 229.947L89.1825 240.938L89.5164 239.995Z" fill="#FF003C"/>
+<path d="M537 89L534.113 94L539.887 94L537 89ZM537 114L537.5 114L537.5 93.5L537 93.5L536.5 93.5L536.5 114L537 114Z" fill="#FF003C"/>
+<text fill="black" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" font-weight="bold" letter-spacing="0em"><tspan x="289" y="27.5469">Miter join</tspan></text>
+<text fill="black" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" font-weight="bold" letter-spacing="0em"><tspan x="499.172" y="27.5469">Bevel join</tspan></text>
+<line x1="513" y1="109.5" x2="562" y2="109.5" stroke="#FF003C" stroke-dasharray="2 2"/>
+<circle cx="537" cy="112" r="3" fill="black"/>
+<text fill="#FF003C" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="344" y="93.5469">miter distance</tspan></text>
+<text fill="#FF003C" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="573" y="103.547">bevel distance</tspan></text>
+<text fill="#FF003C" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="7" y="214.547">thickness</tspan></text>
+<text fill="black" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="66" y="105.547">n0</tspan></text>
+<text fill="black" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="148" y="103.547">n1</tspan></text>
+<text fill="black" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="110" y="98.5469">p1</tspan></text>
+<path d="M89.9998 103L97.8178 111.498L101.268 100.478L89.9998 103ZM113.943 110.497L114.242 109.543L98.8874 104.735L98.5886 105.689L98.2898 106.644L113.645 111.451L113.943 110.497Z" fill="black"/>
+<path d="M141 103L129.687 100.685L133.339 111.64L141 103ZM117 111L117.316 111.949L132.778 106.795L132.462 105.846L132.146 104.897L116.684 110.051L117 111Z" fill="black"/>
+</svg>

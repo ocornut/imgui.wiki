@@ -1,0 +1,101 @@
+<svg width="929" height="345" viewBox="0 0 929 345" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="929" height="345" fill="white"/>
+<rect opacity="0.25" x="87" y="264" width="101" height="29" fill="#0999C9"/>
+<rect x="295" y="25.5" width="54" height="162" fill="#0999C9" fill-opacity="0.25" stroke="#0999C9"/>
+<line x1="294.525" y1="187.843" x2="348.525" y2="24.8428" stroke="#0999C9" stroke-opacity="0.25"/>
+<rect x="285.5" y="113" width="18" height="18" fill="white" stroke="black"/>
+<rect x="303.5" y="113" width="18" height="18" fill="#666565" stroke="black"/>
+<rect x="321.5" y="113" width="18" height="18" fill="#666565" stroke="black"/>
+<rect x="339.5" y="113" width="18" height="18" fill="white" stroke="black"/>
+<path d="M285 155H294L311.5 142H330L349.5 155H357.5" stroke="#FF003C"/>
+<path d="M28 293H75.5714L102.755 264H170.714L201.296 293H250" stroke="#FF003C" stroke-width="2"/>
+<line x1="322" y1="188" x2="322" y2="25" stroke="black" stroke-dasharray="2 2"/>
+<circle cx="322.5" cy="25" r="3" fill="black"/>
+<circle cx="322.5" cy="188" r="3" fill="black"/>
+<text fill="#FF003C" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="365.5" y="161.547">Alpha</tspan></text>
+<text fill="#FF003C" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="256" y="300.547">Alpha</tspan></text>
+<text fill="black" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="41" y="325.547">Filter window</tspan></text>
+<text fill="black" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="279" y="223.547">2px thick line</tspan></text>
+<text fill="#FF003C" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="115" y="204.547">A</tspan></text>
+<text fill="#FF003C" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="184" y="186.547">A</tspan></text>
+<path d="M118.5 45L119.5 153L139.5 20L118.5 45Z" fill="url(#paint0_linear_117_69)"/>
+<path d="M59 189.5L107 201L119.5 151L99 20.5L59 189.5Z" fill="url(#paint1_linear_117_69)"/>
+<path d="M119 44.5L120 154.5L99 20.5L119 44.5Z" fill="url(#paint2_linear_117_69)"/>
+<path d="M119 154L131.5 202L179 189.5L139 20.5L119 154Z" fill="url(#paint3_linear_117_69)"/>
+<path d="M139 20.5H99L119 46L139 20.5Z" fill="url(#paint4_linear_117_69)"/>
+<path d="M83 195.5L118.578 46.5L155 195.5" stroke="black" stroke-dasharray="4 4"/>
+<circle cx="119" cy="44.5" r="3" fill="black"/>
+<circle cx="83" cy="195.5" r="3" fill="black"/>
+<circle cx="155" cy="195.5" r="3" fill="black"/>
+<path d="M118 190L184.5 172.5" stroke="#FF003C" stroke-dasharray="2 2"/>
+<rect x="70.5" y="264.5" width="22" height="28" stroke="black" stroke-opacity="0.5" stroke-dasharray="2 2"/>
+<line x1="81.5" y1="246" x2="81.5" y2="308" stroke="black"/>
+<circle cx="294.5" cy="122.5" r="1.5" fill="black"/>
+<circle cx="312.5" cy="122.5" r="1.5" fill="black"/>
+<circle cx="330.5" cy="122.5" r="1.5" fill="black"/>
+<circle cx="348.5" cy="122.5" r="1.5" fill="black"/>
+<rect x="501" y="40.5" width="54" height="107" fill="#0999C9" fill-opacity="0.25" stroke="#0999C9"/>
+<line y1="-0.5" x2="120.748" y2="-0.5" transform="matrix(0.447214 -0.894427 0.976746 0.2144 501.5 148)" stroke="#0999C9" stroke-opacity="0.25"/>
+<path d="M491 115H500L522 102L534 102L555.5 115H563.5" stroke="#FF003C"/>
+<line x1="528" y1="148" x2="528" y2="40" stroke="black" stroke-dasharray="2 2"/>
+<circle cx="528.5" cy="40" r="3" fill="black"/>
+<circle cx="528.5" cy="148" r="3" fill="black"/>
+<text fill="#FF003C" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="571.5" y="121.547">Alpha</tspan></text>
+<text fill="black" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="477" y="187.547">1.5px thick line</tspan></text>
+<rect x="495" y="89" width="11.1429" height="11.1429" fill="white" stroke="black"/>
+<rect x="506.143" y="89" width="11.1429" height="11.1429" fill="#B7B7B7" stroke="black"/>
+<rect x="527.906" y="89" width="11.1429" height="11.1429" fill="#666565" stroke="black"/>
+<rect x="517.286" y="89" width="11.1429" height="11.1429" fill="#666565" stroke="black"/>
+<rect x="539.049" y="89" width="11.1429" height="11.1429" fill="#B7B7B7" stroke="black"/>
+<rect x="550.192" y="89" width="11.1429" height="11.1429" fill="white" stroke="black"/>
+<circle cx="500.571" cy="94.881" r="0.928571" fill="black"/>
+<circle cx="511.714" cy="94.881" r="0.928571" fill="black"/>
+<circle cx="533.477" cy="94.881" r="0.928571" fill="black"/>
+<circle cx="522.857" cy="94.881" r="0.928571" fill="black"/>
+<circle cx="544.62" cy="94.881" r="0.928571" fill="black"/>
+<circle cx="555.763" cy="94.881" r="0.928571" fill="black"/>
+<rect x="686.5" y="127.875" width="72" height="128" transform="rotate(-90 686.5 127.875)" fill="#0999C9" fill-opacity="0.25" stroke="#0999C9"/>
+<rect x="814.5" y="127.875" width="71" height="26" transform="rotate(-90 814.5 127.875)" fill="url(#paint5_linear_117_69)" fill-opacity="0.25" stroke="#0999C9"/>
+<line y1="-0.5" x2="147.267" y2="-0.5" transform="matrix(-0.875838 -0.482605 0.195342 -0.980735 815.052 126.072)" stroke="#0999C9" stroke-opacity="0.25"/>
+<line x1="840.905" y1="128.546" x2="814.582" y2="56.158" stroke="#0999C9" stroke-opacity="0.25"/>
+<line x1="828" y1="90.875" x2="686" y2="90.875" stroke="black" stroke-dasharray="2 2"/>
+<ellipse cx="686" cy="90.875" rx="3.5" ry="4" transform="rotate(-90 686 90.875)" fill="black"/>
+<ellipse cx="828" cy="90.875" rx="3.5" ry="4" transform="rotate(-90 828 90.875)" fill="black"/>
+<text fill="black" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="733" y="168.547">Line end</tspan></text>
+<defs>
+<linearGradient id="paint0_linear_117_69" x1="168" y1="138.5" x2="119" y2="151.5" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="0.240385" stop-color="#0999C9"/>
+<stop offset="0.759615" stop-color="#0999C9"/>
+<stop offset="1" stop-color="#F5F5F5"/>
+</linearGradient>
+<linearGradient id="paint1_linear_117_69" x1="59" y1="189" x2="108" y2="201" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="0.240385" stop-color="#0999C9"/>
+<stop offset="0.759615" stop-color="#0999C9"/>
+<stop offset="1" stop-color="#F5F5F5"/>
+</linearGradient>
+<linearGradient id="paint2_linear_117_69" x1="72" y1="142" x2="119" y2="152.5" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="0.240385" stop-color="#0999C9"/>
+<stop offset="0.759615" stop-color="#0999C9"/>
+<stop offset="1" stop-color="#F5F5F5"/>
+</linearGradient>
+<linearGradient id="paint3_linear_117_69" x1="179" y1="190" x2="132" y2="202" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="0.240385" stop-color="#0999C9"/>
+<stop offset="0.759615" stop-color="#0999C9"/>
+<stop offset="1" stop-color="#F5F5F5"/>
+</linearGradient>
+<linearGradient id="paint4_linear_117_69" x1="118.5" y1="20.5" x2="120" y2="67" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="0.240385" stop-color="#0999C9"/>
+<stop offset="0.759615" stop-color="#0999C9"/>
+<stop offset="1" stop-color="#F5F5F5"/>
+</linearGradient>
+<linearGradient id="paint5_linear_117_69" x1="850" y1="128.375" x2="850" y2="155.375" gradientUnits="userSpaceOnUse">
+<stop stop-color="#0999C9"/>
+<stop offset="1" stop-color="#0999C9" stop-opacity="0"/>
+</linearGradient>
+</defs>
+</svg>

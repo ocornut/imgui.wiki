@@ -1,0 +1,24 @@
+<svg width="297" height="277" viewBox="0 0 297 277" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="297" height="277" fill="white"/>
+<path d="M107 80.5L87.5 249L157 255.5L163.5 184.5L205 244.5L261 202.5L152.5 69L107 80.5Z" fill="#0999C9" fill-opacity="0.25" stroke="#0999C9" stroke-width="2"/>
+<text fill="black" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="110" y="129.547">n0</tspan></text>
+<text fill="black" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="156" y="114.547">n1</tspan></text>
+<text fill="black" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="140" y="147.547">p1</tspan></text>
+<text fill="#0999C9" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="133" y="59.5469">bevel_normal</tspan></text>
+<text fill="#FF003C" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="26" y="62.5469">side_offset</tspan></text>
+<text fill="black" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" font-weight="bold" letter-spacing="0em"><tspan x="80" y="31.5469">Bevel side offset</tspan></text>
+<line x1="124.503" y1="253.949" x2="139.503" y2="108.949" stroke="black" stroke-dasharray="2 2"/>
+<line x1="140.393" y1="108.691" x2="231.393" y2="224.691" stroke="black" stroke-dasharray="2 2"/>
+<line x1="180.522" y1="242.146" x2="108.522" y2="7.14647" stroke="black" stroke-opacity="0.3" stroke-dasharray="2 2"/>
+<path d="M129 75L126.427 86.2567L137.462 82.8564L129 75ZM139.522 109.149L140.478 108.855L132.606 83.3065L131.65 83.6009L130.694 83.8954L138.567 109.444L139.522 109.149Z" fill="#0999C9"/>
+<path d="M105 106L114.375 112.741L115.525 101.251L105 106ZM139.943 109.497L140.043 108.502L114.055 105.901L113.955 106.896L113.855 107.891L139.844 110.492L139.943 109.497Z" fill="black"/>
+<path d="M168 88L156.536 89.3812L163.464 98.6188L168 88ZM140 109L140.6 109.8L161.4 94.2L160.8 93.4L160.2 92.6L139.4 108.2L140 109Z" fill="black"/>
+<line x1="54.8787" y1="93.5149" x2="198.879" y2="57.5149" stroke="black" stroke-opacity="0.3" stroke-dasharray="2 2"/>
+<line x1="96.5033" y1="172.943" x2="110.503" y2="51.9425" stroke="black" stroke-opacity="0.3" stroke-dasharray="2 2"/>
+<circle cx="140" cy="109" r="5" fill="black"/>
+<path d="M130 75L107 81" stroke="#FF003C" stroke-width="2"/>
+<text fill="black" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="120" y="102.547">&#x3b8;</tspan></text>
+<text fill="black" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" letter-spacing="0em"><tspan x="27" y="79.5469">= tan(&#x3b8;/2)</tspan></text>
+<line x1="138.671" y1="109.376" x2="106.671" y2="81.3763" stroke="black" stroke-opacity="0.25"/>
+<circle cx="139" cy="108" r="33.5" stroke="#0999C9" stroke-opacity="0.25"/>
+</svg>
