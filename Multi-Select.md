@@ -1,3 +1,5 @@
+# Multi-Select API
+
 _The feature has been merged into master on July 18, 2024 (version 1.91.0)_
 
 ![Multi-Select](https://github.com/ocornut/imgui/assets/8225057/442d5689-3e91-4771-9e25-498fbeb9ea32)
