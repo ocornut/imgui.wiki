@@ -231,7 +231,8 @@ Main repository include examples for DirectX9, DirectX10, DirectX11, DirectX12, 
 
 ### GML / GameMaker Studio 2
 - **ImGuiGML**: https://marketplace.yoyogames.com/assets/6221/imguigml
-- **ImGui_GM**: https://nommiiin.itch.io/imgui-gm / https://github.com/nommiin/ImGui_GM<br>
+- **ImGui_GM**: https://nommiiin.itch.io/imgui-gm / https://github.com/nommiin/ImGui_GM
+- **Lookout**: https://glebtsereteli.itch.io/lookout
 - Dear ImGui seems integrated in recent versions of GameMaker Studio.
 
 ### Godot
