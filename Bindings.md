@@ -131,6 +131,7 @@ Now on to the list...
 ### Nim
 
 - **nim-imgui**: cimgui bindings for Nim <br>https://github.com/nimgl/imgui
+- **imguin**: Dear Imgui / CImGui, ImPlot/CImPlot wrapper for Nim language<br>https://github.com/dinau/imguin
 
 ### Odin
 
