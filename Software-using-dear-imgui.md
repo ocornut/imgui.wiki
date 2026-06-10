@@ -244,6 +244,7 @@ Help us complete this list!
 | Game | S.T.A.L.K.E.R. 2: Heart of Chornobyl | GSC Game World | | [steam](https://store.steampowered.com/app/1643320/STALKER_2_Heart_of_Chornobyl/) / [shot](https://github.com/ocornut/imgui/issues/6478#issuecomment-1572970617)
 | Game | Star Citizen | Cloud Imperium Games | | [blog](https://starcitizenprivateer.tumblr.com/post/184141580116/star-citizen-monthly-report-march-2019) / [shot](https://user-images.githubusercontent.com/600573/76033357-58c1e500-5f3c-11ea-8c78-6299cc0f280c.png)
 | Game | Starfield | Bethesda | | [homepage](https://bethesda.net/fr/game/starfield) / [ref](https://www.reddit.com/r/Starfield/comments/166uhzb/starfield_console_command_list/)
+| Game | StarFox (2026) | Velan Studios / Nintendo | | [homepage](https://www.velanstudios.com/)
 | Game | Star Ocean: The Divine Force | Square Enix | | [ref](https://webcache.googleusercontent.com/search?q=cache:e0-aGFgkVq4J:https://www.square-enix-games.com/documents/star-ocean-the-divine-force-pc-installer-software-and-associated-plug-ins-content-protection-disclosure&cd=29)
 | Game | Star Wars Eclipse | Quantic Dream | | [homepage](https://www.starwarseclipse.com/)
 | Game | Star Wars Jedi: Survivor | Respawn | | [homepage](https://www.ea.com/games/starwars/jedi/jedi-survivor)
