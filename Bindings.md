@@ -345,8 +345,8 @@ Main repository include examples for DirectX9, DirectX10, DirectX11, DirectX12, 
 
 See [Converging toward a principal Unreal Engine backend/binding for Dear ImGui?](https://github.com/ocornut/imgui/issues/9122). The situation with the amount of Unreal Engine backends is a bit unfortunate. Here's hoping to Epic eventually spend a little bit of time maintaining a backend that ticks all the boxes. In the meanwhile, feast yourself!
 
+- **VesCodes/ImGui** (2023-2026) (w/ docking and multi-viewports) https://github.com/VesCodes/ImGui <-- RECOMMENDED.
 - **UnrealImGui (IDI-Systems fork)** (2022-2025): https://github.com/IDI-Systems/UnrealImGui
-- **VesCodes/ImGui** (2023-2025) (w/ docking and multi-viewports) https://github.com/VesCodes/ImGui
 - **Cog** (2023-2025) (w/ many ready to use tools): https://github.com/arnaud-jamin/Cog
 - **amuTBKT/ImGuiPlugin** (2025) (w/ docking and ImPlot etc.): https://github.com/amuTBKT/ImGuiPlugin
 - **DFoundryFX** (2023-2025): https://github.com/DarknessFX/DFoundryFX
