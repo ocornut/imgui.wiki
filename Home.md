@@ -4,6 +4,10 @@ New to Dear ImGui? Check out the [[Getting Started guide|Getting-Started]].
 
 ----
 
+⚠️ The website at _imgui dot org_ is a deceptive/impersonation website.<BR>:warning: It is not affiliated to Dear ImGui developers. It seems to be part of a larger scale OSS impersonation campaign. Don't link to it. ([thread](https://social.kernel.org/notice/B7ISpFrnw93eull1X6), [#9411](https://github.com/ocornut/imgui/issues/9411), [article](https://www.fullstory.com/blog/inside-a-global-campaign-hijacking-open-source-project-identities/)).
+
+----
+
 <sub>**2026-03**: You can request wiki edits at [#9292](https://github.com/ocornut/imgui/issues/9292).<BR>**2024-07: Wiki editing is unfortunately disabled because it is the only way for this wiki to be indexed by search engines. I have submitted a suggestion to GitHub to workaround this problem: [#133123](https://github.com/orgs/community/discussions/133123). Please consider upvoting to help.** GitHub is [preventing search engines from indexing editable wikis](https://github.com/orgs/community/discussions/4992). There are third-party crawlable mirrors (e.g. https://github-wiki-see.page/m/ocornut/imgui/wiki) but Google is doing a poor job surfacing the information. DuckDuckGo or Bing may occasionally do a better job, and the GitHub search bar exists. If you have meaningful Wiki edits to make you can checkout the Wiki git repo, make a change and submit it as a PR in main repo. We may need to move the Wiki elsewhere since GitHub is not cooperating by not allowing project owners to even e.g. add wiki editors.)</sub>
 
 ----
