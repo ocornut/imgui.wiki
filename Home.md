@@ -4,7 +4,7 @@ New to Dear ImGui? Check out the [[Getting Started guide|Getting-Started]].
 
 ----
 
-⚠️ The website at _imgui dot org_ is a deceptive/impersonation website.<BR>:warning: It is not affiliated to Dear ImGui developers. It seems to be part of a larger scale OSS impersonation campaign. Don't link to it. ([thread](https://social.kernel.org/notice/B7ISpFrnw93eull1X6), [#9411](https://github.com/ocornut/imgui/issues/9411), [article](https://www.fullstory.com/blog/inside-a-global-campaign-hijacking-open-source-project-identities/)).
+⚠️ The website at _imgui dot org_ is a deceptive/impersonation website. It is not affiliated to Dear ImGui developers. It seems to be part of a larger scale OSS impersonation campaign. Don't link to it. ([thread](https://social.kernel.org/notice/B7ISpFrnw93eull1X6), [#9411](https://github.com/ocornut/imgui/issues/9411), [article](https://www.fullstory.com/blog/inside-a-global-campaign-hijacking-open-source-project-identities/)).
 
 ----
 
