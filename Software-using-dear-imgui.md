@@ -471,6 +471,7 @@ Help us complete this list!
 | App | Meta XR Simulator | Meta | | [homepage](https://developer.oculus.com/downloads/package/meta-xr-simulator)
 | App | Meta Quest | Meta | | | 
 | Emu | MAME (alternate debugger) | | | [homepage](http://mamedev.org/) / [shot](https://github.com/ocornut/imgui/issues/539#issuecomment-211326923)
+| App | MemDBG | @seregonwar | | [github](https://github.com/seregonwar/MemDBG/) / [shots](https://github.com/ocornut/imgui/issues/9342#issuecomment-4753044899)
 | Emu | MetalNES | @iaddis | | [github](https://github.com/iaddis/metalnes)
 | App | Milton | | | [homepage](https://www.miltonpaint.com/)
 | App | mindmap | | | [github](https://github.com/azula1A89/mindmap) / [shots](https://github.com/ocornut/imgui/issues/8333#issuecomment-2615011919)
