@@ -53,18 +53,18 @@ You can support continued development and maintenance with one-off or recurring 
 - **[OTOY](https://www.otoy.com/)**
 - **[Tanius Technology](http://www.tanius.com)**
 - [Adobe](https://www.adobe.com/products/substance3d/apps/modeler.html)
-- [Aras Pranckevičius](http://aras-p.info/)
 - [Asobo Studio](https://www.asobostudio.com)
 - [id Software](https://www.idsoftware.com)
 - [Lucid Games](https://www.lucidgames.co.uk)
-- [MachineGames](https://www.machinegames.com/)
 - [Planestate Software](http://www.plane9.com)
 - [RocketWerkz](https://rocketwerkz.com/)
+- Aras Pranckevičius
 - Arkane Lyon
 - Avalanche Studios Group
 - Epic
 - Google
 - Noel Berry
+- MachineGames
 - Pocketwatch Games
 - RAD Game Tools
 
