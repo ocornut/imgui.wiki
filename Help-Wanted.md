@@ -15,7 +15,7 @@ Currently looking for help with those things.
 - [Open Issues/PRs related to Android](https://github.com/ocornut/imgui/issues?q=android).
 - [Open Isuses/PRs related to Linux](https://github.com/ocornut/imgui/issues?q=state%3Aopen%20label%3Alinux%2Fbsd).
 
-Standard backends are for many the gateway to access Dear ImGui. Each backend have thousands of users and sometimes many use cases. I can't just merge PR naively.
+Standard backends are for many the gateway to access Dear ImGui. Each backend have thousands of users and sometimes many use cases. I can't just merge PR naively. I need people to review/fix things and point me to safe merges.
 
 Important prerequisite to be a helpful regular contributor:
 - Need to be sitting on the right side of [the Dunning-Kruger Effect peak](https://www.editage.com/insights/the-dunning-kruger-effect-uncovering-the-concept-with-examples) for the given topic.
