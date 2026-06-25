@@ -22,7 +22,7 @@ Important prerequisite to be a helpful regular contributor:
 - Need to be careful about user experience, support for varying API versions, potential API breakage, coding style.
 - Each change to a backend should raise many questions. If a change doesn't raise a question, there's probably something that you have not considered or investigated. It is ok to not know. It is better to state what you don't know rather than be overly confident.
 - Need to be able to explain to me how/why different features are used and needed, which needs dedicated support vs which can safely cohabit with existing features or can be implemented within existing constraints.
-- You can learn all those things. All I am asking is to be careful and take time to do things and explains them clearly. If you are not careful, then the number of open PR grows even more. The goal is to reduce that number; you can help reduce it by creating confidence. 
+- You can learn all those things. All I am asking is to be careful and take time to do things and explains them clearly. If you are not careful, then the number of open PR grows even more. The goal is to reduce that number; you can help reduce it by creating confidence and quality comments/contributions.
 - You don't need to ask permission to start helping.
 
 **Documentation/Wiki**
