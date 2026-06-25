@@ -32,8 +32,7 @@ Important prerequisite to be a helpful regular contributor:
 - Helping to answer some [GitHub issues/threads](https://github.com/ocornut/imgui/issues).
 
 **Multi-Viewport**
-- Viewport: The multi-viewport feature needs users/testers to move forward! (see [#1542](https://github.com/ocornut/imgui/issues/1542), available in `docking` branch`). 
-- Viewport: In particular, Linux/OSX have issues and need some work from volunteers. See [#2117](https://github.com/ocornut/imgui/issues/2117).
+- Viewport: Linux/OSX have issues and need some work from volunteers. See [#2117](https://github.com/ocornut/imgui/issues/2117).
 
 **External Language Bindings**
 - Many language bindings are not kept up to date (see [Language Bindings](https://github.com/ocornut/imgui/wiki/Bindings))
