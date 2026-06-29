@@ -239,6 +239,7 @@ Main repository include examples for DirectX9, DirectX10, DirectX11, DirectX12, 
 ### Godot
 - **imgui-godot**: https://github.com/pkdawson/imgui-godot
 - **godot-dear-imgui**: https://github.com/Blackdrop-Interactive-AB/godot-dear-imgui
+- **shatadev's dear-imgui-godot**: https://store.godotengine.org/asset/shatadev/dear-imgui-godot/
 
 ### GTK3 + OpenGL3
 - **imgui_impl_gtk3**: Unmerged PR: [#2032](https://github.com/ocornut/imgui/pull/2032)
