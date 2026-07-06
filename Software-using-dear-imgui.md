@@ -252,6 +252,7 @@ Help us complete this list!
 | Game | Star Wars Jedi: Survivor | Respawn | | [homepage](https://www.ea.com/games/starwars/jedi/jedi-survivor)
 | Game | Star Wars: Outlaws | Massive | | [homepage](https://store.ubisoft.com/fr/star-wars-outlaws/645ba713a9ce0448bffa4c12.html)
 | Game | Stationeers | | | [steam](https://store.steampowered.com/app/544550/Stationeers)
+| Game | Steel Century Groove | Sloth Gloss Games | | [steam](https://store.steampowered.com/app/1858950/Steel_Century_Groove/)
 | Game | Stellaris | Paradox Development | | [homepage](https://www.paradoxinteractive.com/games/stellaris/about)
 | Game | Streets of Rage 4 | Guard Crush / Lizardcube | | [homepage](https://www.streets4rage.com/) / [shot](https://user-images.githubusercontent.com/8225057/68775486-d7fa7880-062e-11ea-8448-9aab3ca4837e.jpg)
 | Game | Stronghold: Warlords | FireFly Studios | | [homepage](https://www.strongholdwarlords.com/)
