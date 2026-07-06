@@ -524,6 +524,7 @@ Help us complete this list!
 | App | Pixi | | | [homepage](https://foxnne.github.io/pixi/) / [shots](https://github.com/ocornut/imgui/issues/6897#issuecomment-1871639866)
 | Engine | PhyreEngine | SIE R&D West | | [homepage](http://rdwest.playstation.com/research-technology/phyreengine)
 | App | PlayPod | | | [homepage](https://playpod.gg/en/)
+| App | Plinky | @mmalex | | [homepage](https://plinkysynth.com/) / [shot](https://github.com/ocornut/imgui/issues/9342#issuecomment-4892836763)
 | App | Project Lavina | ChaosGroup | | [homepage](https://www.chaosgroup.com/lavina) / [video](https://www.youtube.com/watch?v=eW33uFWoI-M)
 | App | Protosmasher | | | [homepage](www.protosmasher.net)
 | App | PocketTrace | Pocketwatch Games | | [github](https://github.com/PocketwatchGames/PocketTrace)
