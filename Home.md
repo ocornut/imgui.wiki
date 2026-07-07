@@ -254,7 +254,7 @@ See https://github.com/ocornut/imgui/issues/5031 for industry job offers relatin
 - 2018-04: TheChernoProject: [ImGui in OpenGL](https://www.youtube.com/watch?v=nVaQuNXueFw) / [ImGui Game Engine series](https://www.youtube.com/watch?v=st4lgNI6_F4) / [ImGui Events](https://www.youtube.com/watch?v=yBP1gSbQPPM) / [Docking & Viewport](https://www.youtube.com/watch?v=lZuje-3iyVE)
 - 2018-08: Mana Engine: Thread safety of APIs [medium/tloch34](https://medium.com/@tloch14/mana-engine-thread-safety-of-apis-7e73d482a5c6)
 - 2018-10: C++ DirectX 11 Engine Tutorial 35/36: Set up ImGui: [Part 35](https://www.youtube.com/watch?v=Btx_tujnyB4), [Part 36](https://www.youtube.com/watch?v=o5sJClp0HDY)
-- 2018-12: ImGui Tutorial #1 - Checkbox, SliderFloat, SliderInt: [video](https://www.youtube.com/watch?v=ZRE4zhotXHo)
+- 2018-12: ImGui Tutorial #1 - Checkbox, SliderFloat, SliderInt: [video](https://www.youtube.com/watch?v=ZRE4zhotXHo), #2: [video](https://www.youtube.com/watch?v=9Gognvp8BvQ)
 - 2019-01: Could ImGUI be the future of GUIs? [games.greggman.com](https://games.greggman.com/game/imgui-future/)
 - 2019-03: Rust: Making a basic game ui with imgui and ggez [blog](http://iolivia.me/posts/imgui-ggez)
 - 2019-05: Frictionless Debug UI In C++: [pdf](http://evanachahn.com/Frictionless%20Debug%20UI%20In%20C++.pdf)
