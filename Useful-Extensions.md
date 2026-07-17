@@ -82,15 +82,19 @@ _(We had to turn off wiki editing, see [Home](Home) for details. you may post sm
 <BR> [github/rokups/ImNodes](https://github.com/rokups/ImNodes)
 <BR> ![](https://user-images.githubusercontent.com/1193295/96736823-49a18180-13bd-11eb-8891-95f481fe1765.png)
 
-**imnodes**: A small, dependency-free node editor for dear imgui (2019-2024)
+**imnodes**: A small, dependency-free node editor for dear imgui (2019-2026)
 <BR> [github/Nelarius/imnodes](https://github.com/Nelarius/imnodes)
 <BR> ![](https://user-images.githubusercontent.com/1193295/96736995-78b7f300-13bd-11eb-84a1-6b8f0e4ac064.png)
 
-**ImNodeFlow**: Node based editor/blueprints for Dear ImGui (2024-2025)
+**ImNodeFlow**: Node based editor/blueprints for Dear ImGui (2024-2026)
 <BR> [github/Fattorino/ImNodeFlow](https://github.com/Fattorino/ImNodeFlow)
 <BR> ![](https://github.com/ocornut/imgui/assets/90210751/c961fc33-9ee3-4874-ba67-07c6bfe83824)
 
-More Node Editors stuff at [#306](https://github.com/ocornut/imgui/issues/306).
+**VisualNodeSystem**: framework for creating and managing visual node systems (2026)
+<BR> [github/Azzinoth/VisualNodeSystem](https://github.com/Azzinoth/VisualNodeSystem)
+<BR> <img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/03af5e0b-4b21-4227-a783-565aeecf72e0" />
+
+More legacy Node Editors and notes at [#306](https://github.com/ocornut/imgui/issues/306).
 
 # Hex / Memory Editors
 
