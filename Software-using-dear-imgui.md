@@ -321,6 +321,7 @@ Help us complete this list!
 | App | 3d Object Scatter | | | [homepage](https://cubebrush.co/3dobjectscatter?product_id=jyheqw)
 | App | 8th Wall's SLAM systems | | | [blog](https://www.8thwall.com/blog/post/45697581391/building-the-next-generation-of-slam-for-the-browser) / [shot](https://user-images.githubusercontent.com/8225057/116219141-950d6180-a74b-11eb-8af3-0bf78a84a344.jpg)
 | App | Aimation Studio | AIMation | | [homepage](https://aimation-studio.com/)
+| App | Aira Force | @howprice | | [homepage](https://howprice.itch.io/aira-force)
 | App | alphaTerm | | | [homepage](http://www.alphaticks.io) / [shot](https://user-images.githubusercontent.com/8225057/105607011-af2a5300-5d9c-11eb-9bc8-39d3310e2192.jpg)
 | Emu | Amiberry | | | [homepage](https://amiberry.com/) / [shots](https://github.com/ocornut/imgui/issues/9169#issuecomment-4066690620)
 | App | amodemGUI | | | [github](https://github.com/YD1RUH/amodemGUI)
