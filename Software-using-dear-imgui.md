@@ -49,6 +49,7 @@ Help us complete this list!
 | Game | Barbearian | Gimblll | | [homepage](http://www.gimblll.com/barbearian/) / [shot](https://user-images.githubusercontent.com/8225057/45208439-deeb6580-b28a-11e8-8e65-bcc93254e515.png)
 | Game | BeamNG.drive | **BeamNG** | 💛 | [homepage](https://www.beamng.com) / [steam](https://store.steampowered.com/app/284160/BeamNGdrive/)
 | Game | Beatblock | BubbleTabby | | [steam](https://store.steampowered.com/app/3045200/Beatblock/)
+| Game | Beat Weaver | | | [steam](https://store.steampowered.com/app/4265140/Beat_Weaver/)
 | Game | Below | Capybara Games | | [homepage](http://www.whatliesbelow.com) / [shots](https://github.com/ocornut/imgui/issues/973#issuecomment-301079827)
 | Game | Bento Blocks | Sometimes ltd | | [steam](https://store.steampowered.com/app/3311670/Bento_Blocks/) / [shot](https://github.com/ocornut/imgui/issues/9169#issuecomment-3941599091)
 | Game | Beyond Good and Evil 2 | **Ubisoft** | 💛 | [blog](https://montreal.ubisoft.com/en/ubisoft-sponsors-user-interface-library-for-c-dear-imgui/)
