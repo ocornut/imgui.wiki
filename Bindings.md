@@ -352,7 +352,7 @@ See [Converging toward a principal Unreal Engine backend/binding for Dear ImGui?
 - **VesCodes/ImGui** (2023-2026) (w/ docking and multi-viewports) https://github.com/VesCodes/ImGui <-- RECOMMENDED.
 - **UnrealImGui (IDI-Systems fork)** (2022-2025): https://github.com/IDI-Systems/UnrealImGui
 - **Cog** (2023-2026) (w/ many ready to use tools): https://github.com/arnaud-jamin/Cog
-- **Tewisscrivens/TBImGui** (2026): https://github.com/Lewisscrivens/TBImGui + https://github.com/Lewisscrivens/TBImGuiExamples
+- **Tewisscrivens/TBImGui (ImGui Toolbox)** (2026): https://github.com/Lewisscrivens/TBImGui + https://github.com/Lewisscrivens/TBImGuiExamples
 - **amuTBKT/ImGuiPlugin** (2025-2026) (w/ docking and ImPlot etc.): https://github.com/amuTBKT/ImGuiPlugin
 - **DFoundryFX** (2023-2026): https://github.com/DarknessFX/DFoundryFX
 - **ImGui_WS** (2022-2025): https://github.com/Eragon-Brisingr/ImGui_WS
