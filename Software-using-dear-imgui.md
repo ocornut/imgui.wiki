@@ -569,6 +569,7 @@ Help us complete this list!
 | App | Slic3r Prusa Edition | Prusa Research | | [github](https://github.com/prusa3d/Slic3r)
 | App | SmartPeak2 | | | [github](https://github.com/dmccloskey/SmartPeak2)
 | App | SOFA | | | [homepage](https://www.sofa-framework.org/), [shot](https://github.com/ocornut/imgui/issues/8649#issuecomment-3134720625)
+| App | SoFiSTiK BIM | SoFiSTiK | | [homepage](https://www.sofistik.com/en/) / [shots](https://github.com/ocornut/imgui/issues/9484#issuecomment-5036078661)
 | App | SoShade | @aiekick | | [shot](https://twitter.com/aiekick/status/915133246157008896)
 | App | SpecialK Modding System | | | [shot](https://github.com/ocornut/imgui/issues/973#issuecomment-295128588)
 | App | Spectrum Analyser | | | [homepage](https://colourclash.co.uk/spectrum-analyser/)
