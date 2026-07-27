@@ -224,6 +224,9 @@ Main repository include examples for DirectX9, DirectX10, DirectX11, DirectX12, 
 ### DirectX7
 - **D3D7Imgui**: https://github.com/AndenDev/D3D7Imgui
 
+### Dreamcast
+- **Custom backend**: https://bsky.app/profile/eliasdaler.bsky.social/post/3mq2qmnxczs2w
+
 ### Ebiten
 - **ebiten-imgui**: https://github.com/gabstv/ebiten-imgui
 
