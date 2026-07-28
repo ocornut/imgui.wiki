@@ -75,10 +75,14 @@ The Default Stroke Position may be overidden by passing one of the dedicated `Im
 
 ![Miter Only](drawlist/miter_only.svg)
 
-# Draw List Flags (`ImDrawFlags`)
+### Anti-Aliasing
 
 - **ImDrawFlags_AAFill**: Enable anti-aliasing for Filled shapes.
-- **ImDrawFlags_AAStrokes**: Enable anti-aliasing for Strokes.
+- **ImDrawFlags_AALines**: Enable anti-aliasing for Strokes.
+- **ImDrawFlags_AALineEnds**: Enable anti-aliasing for Strokes Ends.
+
+### Other
+
 - **ImDrawFlags_UseTexForRoundCorners**: Enable using textures instead of strokes to draw rounded corners/circles where possible (faster). Used by default unless 'ImFontAtlasFlags_NoBakedRoundCorners' is enabled in the font atlas.
 - **ImDrawFlags_UseTexForStrokeLegacy** (previously `ImDrawListFlags_AntiAliasedLinesUseTex`) now only matters for legacy strokes.
 
