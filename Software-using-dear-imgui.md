@@ -201,6 +201,7 @@ Help us complete this list!
 | Game | Paperhead EP.0 | | | [steam](https://store.steampowered.com/app/3008200/PAPERHEAD_EP0)
 | Game | Particubes | | | [homepage](https://particubes.com/) / [shots](https://github.com/ocornut/imgui/issues/3075#issuecomment-604307758)
 | Game | Path of Exile Legion | Grinding Gear Games | 💛 | [homepage](https://www.pathofexile.com/legion) / [video](https://github.com/ocornut/imgui/issues/2529#issuecomment-494933892)
+| Game | Path of Exile 2 | Grinding Gear Games | | [shot](https://github.com/ocornut/imgui/issues/9484#issuecomment-5129729006)
 | Game | Payday 3 | Starbreeze Studios | | [homepage](https://www.paydaythegame.com/payday3/) / [shot](https://github.com/user-attachments/assets/7ba69f93-c782-4849-9847-5099aee23da3)
 | Game | Penny's Big Breakaway | Evening Star | | [homepage](https://eveningstar.studio/games.html)
 | Game | Pikifen | @Espyo | | [github](https://github.com/Espyo/Pikifen), [shot](https://github.com/ocornut/imgui/issues/8649#issuecomment-3192448156)
