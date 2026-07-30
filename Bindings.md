@@ -319,6 +319,9 @@ Main repository include examples for DirectX9, DirectX10, DirectX11, DirectX12, 
 ### RGFW
 - **imgui_imp_rgfw.h**: https://github.com/ColleagueRiley/imgui_imp_rgfw.h
 
+### QNX Screen
+- **imgui_impl_screen**: https://github.com/ocornut/imgui/pull/9492
+
 ### Qt
 - **imgui-qt3d**: https://github.com/alpqr/imgui-qt3d
 - **QQuickItem (qrhiimgui2)**: Qt >= 6.4 https://github.com/alpqr/qrhiimgui2<br>Has a sample to integrate it in a QWindow if not using QtQuick. Supports imgui 1.87+
