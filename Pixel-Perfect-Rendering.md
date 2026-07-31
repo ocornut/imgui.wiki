@@ -2,6 +2,8 @@
 
 ⚠️ This documentation is valid for 1.93.0+ which will implement several ImDrawList improvements. The code is available for testing in the features/drawlist_193 branch. Some features and aspects of this document may not be valid for <1.93.0.
 
+Related: [[ImDrawList Vector Rendering Reference|Draw-List]] and [[How Anti-aliased Polyline Rendering is Implemented|Polyline-Rendering]] guides.
+
 ## How Anti-aliased Rendering Work?
 
 ![](pixel_perfect_rendering/how_aa_works.svg)
