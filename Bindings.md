@@ -320,7 +320,7 @@ Main repository include examples for DirectX9, DirectX10, DirectX11, DirectX12, 
 - **imgui_imp_rgfw.h**: https://github.com/ColleagueRiley/imgui_imp_rgfw.h
 
 ### QNX Screen
-- **imgui_impl_screen**: https://github.com/ocornut/imgui/pull/9492
+- **imgui_impl_qnx**: https://github.com/ocornut/imgui/pull/9492
 
 ### Qt
 - **imgui-qt3d**: https://github.com/alpqr/imgui-qt3d
