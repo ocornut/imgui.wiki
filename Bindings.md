@@ -187,7 +187,7 @@ Now on to the list...
 
 ## Framework/Engine Backends
 
-Main repository include examples for DirectX9, DirectX10, DirectX11, DirectX12, Metal, OpenGL2/3, Vulkan, SDL_Renderer, iOS, WebGPU, using frameworks such as GLFW, SDL2, Win32, GLUT, Android, OSX/Cocoa, Allegro. See [examples/](https://github.com/ocornut/imgui/tree/master/examples) and [BACKENDS.md](https://github.com/ocornut/imgui/blob/master/docs/BACKENDS.md) for details.
+Main repository include examples for DirectX9, DirectX10, DirectX11, DirectX12, Metal, OpenGL2/3, Vulkan, SDL_Renderer, iOS, WebGPU, using frameworks such as GLFW, SDL2, Win32, GLUT, Android, OSX/Cocoa, QNX Screen, Allegro. See [examples/](https://github.com/ocornut/imgui/tree/master/examples) and [BACKENDS.md](https://github.com/ocornut/imgui/blob/master/docs/BACKENDS.md) for details.
 
 ### AGS / Adventure Game Studio
 - **agsimgui**: https://github.com/ericoporto/agsimgui
@@ -318,9 +318,6 @@ Main repository include examples for DirectX9, DirectX10, DirectX11, DirectX12, 
 
 ### RGFW
 - **imgui_imp_rgfw.h**: https://github.com/ColleagueRiley/imgui_imp_rgfw.h
-
-### QNX Screen
-- **imgui_impl_qnx**: https://github.com/ocornut/imgui/pull/9492
 
 ### Qt
 - **imgui-qt3d**: https://github.com/alpqr/imgui-qt3d
