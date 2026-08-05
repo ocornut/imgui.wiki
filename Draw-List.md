@@ -69,8 +69,8 @@ The Default Stroke Position may be overidden by passing one of the dedicated `Im
 
 ## Stroke Options
 - **ImDrawFlags_Closed**: This option closes the path by drawing a line from first to last point. Applies to `AddPolyline()`and `PathStroke()`
-- **ImDrawFlags_MiterOnly**: This option chooses a fast path in the rendering and skips logic that tried to handle very sharp corners. Can be used for well behaved shapes to speed up rendering. Applies to all stroked shapes.
-- **ImDrawFlags_SquareCap**: Expands the ends of an open path so that they extend hand line thickess beyond the end points. Applies to `AddPolyline()`and `PathStroke()`.
+- **ImDrawFlags_JoinMiter**: This option chooses a fast path in the rendering and skips logic that tried to handle very sharp corners. Can be used for well behaved shapes to speed up rendering. Applies to all stroked shapes.
+- **ImDrawFlags_CapSquare**: Expands the ends of an open path so that they extend hand line thickess beyond the end points. Applies to `AddPolyline()`and `PathStroke()`.
 - **ImDrawFlags_AAFill**: Enable anti-aliasing for Filled shapes.
 - **ImDrawFlags_AALines**: Enable anti-aliasing for Strokes.
 - **ImDrawFlags_AALineEnds**: Enable anti-aliasing for Strokes Ends. Slightly slower but also smoother, and prevents aliasing and missed pixels. Applies to `AddPolyline()`and `PathStroke()`.
@@ -467,7 +467,7 @@ If drawing a closed shape, you can omit the last segment and use flag `ImDrawFla
 
 By default, the line ends are NOT anti-aliased for performance reasons. This can be turned on with flag `ImDrawFlags_AALineEnds`.
 
-The line ends can have square caps using flag `ImDrawFlags_SquareCap`, which will extend the line by half thickness. This can help to render widgets at various sizes.
+The line ends can have square caps using flag `ImDrawFlags_CapSquare`, which will extend the line by half thickness. This can help to render widgets at various sizes.
 
 ![Miter Only](drawlist/miter_only.svg)
 
