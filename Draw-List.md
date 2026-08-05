@@ -88,7 +88,6 @@ The Default Stroke Position may be overidden by passing one of the dedicated `Im
 ### Other
 
 - **ImDrawFlags_UseTexForRoundCorners**: Enable using textures instead of strokes to draw rounded corners/circles where possible (faster). Used by default unless 'ImFontAtlasFlags_NoBakedRoundCorners' is enabled in the font atlas.
-- **ImDrawFlags_UseTexForStrokeLegacy** (previously `ImDrawListFlags_AntiAliasedLinesUseTex`) now only matters for legacy strokes.
 
 <details>
 <summary><b>🚧 Changes from versions < 1.93</b></summary>
@@ -97,9 +96,9 @@ The Default Stroke Position may be overidden by passing one of the dedicated `Im
 
 - Renamed `ImDrawListFlags_AntiAliasedLines` to `ImDrawFlags_AAStrokes`.
 - Renamed `ImDrawListFlags_AntiAliasedFill` to `ImDrawFlags_AAFill`.
-- Renamed `ImDrawListFlags_AntiAliasedLinesUseTex` to `ImDrawFlags_UseTexForStrokeLegacy` (only meaningful for legacy stroke mode).
 - Renamed `ImDrawListFlags_AllowVtxOffset` to `ImDrawFlags_UseVtxOffset`.
 - Renamed `ImDrawListFlags_TextNoPixelSnap` to `ImDrawFlags_TextNoPixelSnap`.
+- Obsoleted `ImDrawListFlags_AntiAliasedLinesUseTex` (always used).
 
 </details>
 
