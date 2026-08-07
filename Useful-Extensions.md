@@ -234,8 +234,12 @@ More legacy Node Editors and notes at [#306](https://github.com/ocornut/imgui/is
 <BR> ![](https://user-images.githubusercontent.com/8225057/165107365-b1ee845e-a858-405d-85e9-f892a7f4545e.png)
 
 **imgui-knobs**: This is a port/adaptation of imgui-rs-knobs (2022-2023)
-<BR> ![image](https://user-images.githubusercontent.com/8225057/165107682-88d91eec-387b-493c-859b-17fcfa5b14ba.png)
 <BR> [github/altschuler/imgui-knobs](https://github.com/altschuler/imgui-knobs)
+<BR> ![](https://user-images.githubusercontent.com/8225057/165107682-88d91eec-387b-493c-859b-17fcfa5b14ba.png)
+
+**imgui-wheels**: 3D barrel-style wheel widgets for Dear ImGui.
+<BR> [github/Engineer162/imgui-wheels](https://github.com/Engineer162/imgui-wheels)
+<BR> <img width="500" height="250" alt="631459775-6ea4e5c7-2da4-484e-9ae9-74d70a0fe85d" src="https://github.com/user-attachments/assets/a62f7d9a-ecc2-4ada-96b9-7968e79e27d0" />
 
 **thread**
 <BR> [issue #942](https://github.com/ocornut/imgui/issues/942#issuecomment-268369298)
