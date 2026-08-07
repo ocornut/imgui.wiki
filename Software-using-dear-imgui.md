@@ -439,6 +439,7 @@ Help us complete this list!
 | App | ImPlay Media Player | @tsl0922 | | [github](https://github.com/tsl0922/ImPlay)
 | App | IMX HSV SDK | | | [ref](https://www.macnica.co.jp/business/semiconductor/manufacturers/d46d52bee416f49ef840e92e875642ae_9.pdf)
 | App | Inochi2D | @LunaTheFoxgirl | | [github](https://github.com/Inochi2D/inochi2d) / [shot](https://user-images.githubusercontent.com/7032834/122651408-ec6ef300-d138-11eb-93f6-af216aa32aa8.png)
+| App | ImMidiMapper | @GitBruno | | [github](https://github.com/GitBruno/ImMidiMapper)
 | App | Imogen | @CedricGuillemet | | [github](https://github.com/CedricGuillemet/Imogen)
 | Engine | Impeller  | Fluter | | [github](https://github.com/flutter/flutter/tree/master/engine/src/flutter/impeller)
 | Engine | Inertia | | | [code](https://dock-it.dev/iDENTITY-Technology/Inertia) / [shots](https://github.com/ocornut/imgui/issues/9342#issuecomment-4185901481)
