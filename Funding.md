@@ -79,6 +79,7 @@ You can support continued development and maintenance with one-off or recurring 
 - [River End Games](https://riverendgames.com/)
 - [Tuxedo Labs](https://www.tuxedolabs.com/)
 - [Vector Unit](https://www.vectorunit.com)
+- Austin R&D
 - Dirk Gregorius
 - Dotemu
 - Esoterica Engine
