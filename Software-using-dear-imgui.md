@@ -77,6 +77,7 @@ Help us complete this list!
 | Game | Crisis Core: Final Fantasy VII Reunion | Square Enix | | [ref](https://www.jp.square-enix.com/ccffvii_reunion/license.html)
 | Game | Crossout | Targem Games | | [web](https://crossout.net) / [shot](https://user-images.githubusercontent.com/8225057/51042368-65f37600-15bc-11e9-99cf-36e9f9822610.jpg)
 | Game | Cultist Astronaut | | | [steam](https://store.steampowered.com/app/1834700/Cultist_Astronaut/)
+| Game | Cursemark | | | [steam](https://store.steampowered.com/app/3219180/Cursemark/)
 | Game | Cyberpunk 2077 | CD Projekt Red | | [homepage](https://www.cyberpunk.net/)
 | Game | Dandan Z | Retsuzan | | [steam](https://store.steampowered.com/app/2729430/DANDAN_Z/)
 | Game | DCS World | Eagle Dynamics | | [homepage](https://www.digitalcombatsimulator.com/)
