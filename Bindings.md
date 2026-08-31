@@ -400,6 +400,9 @@ See [Converging toward a principal Unreal Engine backend/binding for Dear ImGui?
 - **ImFastRast** <br>https://github.com/malamanteau/ImFastRast
 - **ImSoft** <br>https://github.com/LAK132/ImSoft
 - **ImDuino** <br>https://github.com/LAK132/ImDuino
+- **imgui_impl_gdi** <br>https://github.com/ocornut/imgui/pull/9406
+
+PS: DirectX11 supports a software rasterizer called `D3D_DRIVER_TYPE_WARP`.
 
 ## Miscellaneous
 
