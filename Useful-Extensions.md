@@ -146,6 +146,9 @@ More legacy Node Editors and notes at [#306](https://github.com/ocornut/imgui/is
 **ImCurveEdit**: curve editor (2018-2022)
 <BR> [github/CedricGuillemet/ImGuizmo](https://github.com/CedricGuillemet/ImGuizmo)
 
+**ImCurve**: Unreal-style curve editor and runtime using Dear ImGui (2026)
+<BR> [github/jsoulier/imcurve](https://github.com/jsoulier/imcurve)
+
 **Gradient Color Generator** (2016)
 <BR> [gist/galloscript](https://gist.github.com/galloscript/8a5d179e432e062550972afcd1ecf112)
 
