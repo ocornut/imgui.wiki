@@ -68,6 +68,7 @@ The Default Stroke Position may be overidden by passing one of the dedicated `Im
 ![Stroke positions](drawlist/stroke_pos_all.svg)
 
 ## Stroke Options
+
 - **ImDrawFlags_Closed**: This option closes the path by drawing a line from first to last point. Applies to `AddPolyline()`and `PathStroke()`
 - **ImDrawFlags_JoinMiter**: This option chooses a fast path in the rendering and skips logic that tried to handle very sharp corners. Can be used for well behaved shapes to speed up rendering. Applies to all stroked shapes.
 - **ImDrawFlags_CapSquare**: Expands the ends of an open path so that they extend hand line thickess beyond the end points. Applies to `AddPolyline()`and `PathStroke()`.
@@ -468,7 +469,7 @@ The line ends can have square caps using flag `ImDrawFlags_CapSquare`, which wil
 
 ![Miter Only](drawlist/miter_only.svg)
 
-Shapes that do not have very sharp corners, can use `ImDrawFlags_MiterOnly` draw flag for faster rendering. When this flag is set, some safety measures are skipeed, like beveling sharp corners. A good rule of thumb is that if your shape has 90 degree or rounded corners, you should be able to use this flag.
+Shapes that do not have very sharp corners, can use `ImDrawFlags_JoinMiter` draw flag for faster rendering. When this flag is set, some safety measures are skipeed, like beveling sharp corners. A good rule of thumb is that if your shape has 90 degree or rounded corners, you should be able to use this flag.
 
 #### Stroke Position
 
@@ -509,7 +510,7 @@ The polygon must be wound in clock wise order, the shape must be convex and does
 
 The rendering expands small faded fringe around the polygon for anti-aliasing. To keep the expansion robust, the polygon rendering bevels really sharp corners, and clamps long miters in inner corners. As the fringe is 1px wide, it can cause issues when trying to render long thin polygons whose smallest extent is less than 1px.
 
-Shapes that do not have very sharp corners, can use `ImDrawFlags_MiterOnly` draw flag for faster rendering. When this flag is set, some safety measures are skipped, like beveling sharp corners. A good rule of thumb is that if your shape has 90 degree or rounded corners, you should be able to use this flag.
+Shapes that do not have very sharp corners, can use `ImDrawFlags_JoinMiter` draw flag for faster rendering. When this flag is set, some safety measures are skipped, like beveling sharp corners. A good rule of thumb is that if your shape has 90 degree or rounded corners, you should be able to use this flag.
 
 <details>
 <summary><b>🚧 Changes from versions < 1.93</b></summary>
@@ -717,7 +718,7 @@ AddPolyline()
 - New: N*2 vtx, (N-1)*2 tris   | No bevel, closed, no-AA  e.g for N=6: 12 vtx, 10 tris
 - New: N*2+4 v, (N-1)*2+4 tris | No bevel, open           e.g for N=6: 16 vtx, 14 tris
 - New: N*4+4 v, (N-1)*5+4 tris | All bevels, open         e.g for N=6: 28 vtx, 29 tris (theorical max)
-(PS: ImDrawFlags_MiterOnly implies no bevel. Each bevels adds +2 vtx, +3 tris)
+(PS: ImDrawFlags_JoinMiter implies no bevel. Each bevels adds +2 vtx, +3 tris)
 
 AddBezierCubic()
 AddBezierQuadratic()
