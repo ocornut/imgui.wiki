@@ -589,6 +589,7 @@ Help us complete this list!
 | App | Stagemaster | | | [homepage](http://cityboundsim.com/devblog/introducing-stagemaster) / [shot](https://github.com/ocornut/imgui/issues/973#issuecomment-299647845)
 | App | Storymachine | | | [homepage](https://www.trystorymachine.com) / [shots](https://github.com/ocornut/imgui/issues/7503#issuecomment-2061184265)
 | App | Substance 3D Modeler | **Adobe** | 💛 | [homepage](https://www.adobe.com/products/substance3d)
+| App | SuperDex Studio | Meta | | [homepage](https://projectsuperdex.com/studio/)
 | App | Syntacts | @epezent | | [homepage](https://www.syntacts.org)
 | App | Tacent View | @bluescan | | [homepage](https://bluescan.github.io/tacentview) / [shots](https://github.com/ocornut/imgui/issues/2847#issuecomment-570201599)
 | App | Tejotron | | | [homepage](https://www.tejotron.com)
