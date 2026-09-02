@@ -66,7 +66,7 @@ In the case of your example application, we explicitly attempt to synchronize to
 
 ## Checking Out
 
-It is preferable that your build yourself from sources.
+It is preferable that you build yourself from sources.
 
 - (1) Decide which branch to pull:
    - `master` or `docking`, the later adds support for [Docking](https://github.com/ocornut/imgui/wiki/Docking) and [Multi-viewports](https://github.com/ocornut/imgui/wiki/Multi-Viewports). 
