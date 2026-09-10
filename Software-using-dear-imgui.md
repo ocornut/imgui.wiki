@@ -548,6 +548,7 @@ Help us complete this list!
 | App | Plinky | @mmalex | | [homepage](https://plinkysynth.com/) / [shot](https://github.com/ocornut/imgui/issues/9342#issuecomment-4892836763)
 | App | Project Lavina | ChaosGroup | | [homepage](https://www.chaosgroup.com/lavina) / [video](https://www.youtube.com/watch?v=eW33uFWoI-M)
 | App | Protosmasher | | | [homepage](www.protosmasher.net)
+| App | Pulsarus | Vermon | | [homepage](https://vermon.com/oem-usb-probe/) / [shots](https://github.com/ocornut/imgui/issues/9484#issuecomment-5622356209)
 | App | Qt 3D Studio Viewer | Qt Company | | [blog](http://blog.qt.io/blog/2018/06/27/whats-qt-3d-studio-scene/) / [blog](http://blog.qt.io/blog/2018/05/16/qt-3d-studio-2-0-beta-available/)
 | App | QuantMage | | | [homepage](https://quantmage.app) / [shots](https://github.com/ocornut/imgui/issues/6897#issuecomment-1785733325)
 | Lib | Raisim | | | [github](https://github.com/leggedrobotics/raisimLib) / [video](https://raw.githubusercontent.com/leggedrobotics/raisimOgre/master/img/laikago.gif)
