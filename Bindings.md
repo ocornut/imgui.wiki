@@ -9,15 +9,15 @@ _(We had to turn off wiki editing, see [Home](Home) for details. you may post sm
 - [Miscellaneous](#Miscellaneous)
 - [Ports, Rewrites, Clones](#ports-rewrites-clones)
 
-## Binding Generators
-
-### cimgui
+## Binding Generators & C Bindings
 
 ### dear_bindings
 
 https://github.com/dearimgui/dear_bindings (2021-2026)
 <BR>Dear Bindings generates a C API for Dear ImGui, and metadata so other languages can easily generate their own bindings on top.
 <BR>Can parse imgui.h, imgui_internal.h etc. and generate neatly decorated C versions (full comments, alignment).
+
+### cimgui
 
 https://github.com/cimgui/cimgui (2015-2026)
 <BR>Output C API + output metadata (see `generator/output/` folder) which can be used to automatically generate other bindings.
