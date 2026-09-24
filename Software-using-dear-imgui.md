@@ -86,6 +86,7 @@ Help us complete this list!
 | Game | Deathloop | **Arkane Studios** | | [homepage](https://bethesda.net/fr/game/deathloop)
 | Game | Deformers | Ready at Dawn | | [homepage](https://www.deformers.com/)
 | Game | Delores: A Thimbleweed Park Mini Adventure | Terrible ToyBox | | [steam](https://store.steampowered.com/app/1305720/Delores_A_Thimbleweed_Park_MiniAdventure/)
+| Game | Demidoff Corp | | | [steam](https://store.steampowered.com/app/5089550/Demidoff_Corp/)
 | Game | Devil Daggers | Sorath | | [homepage](http://devildaggers.com/) / [steam](https://store.steampowered.com/app/422970/Devil_Daggers/)
 | Game | Diablo IV | **Blizzard** | 💛 | [homepage](https://diablo4.blizzard.com) / [shot](https://github.com/ocornut/imgui/assets/8225057/bb89c8bb-9244-438c-928f-659a92a18176)
 | Game | Diablo IV: Lord of Hatred | Blizzard | | [homepage](https://diablo4.blizzard.com/en-us/lord-of-hatred)
