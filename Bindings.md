@@ -217,7 +217,7 @@ Main repository include examples for DirectX9, DirectX10, DirectX11, DirectX12, 
 - **ImGui for axmol**: https://github.com/axmolengine/axmol/tree/dev/extensions/ImGui
 
 ### Defold
-- **extension-imgui**: https://github.com/britzl/extension-imgui
+- **extension-imgui**: https://github.com/defold/extension-imgui
 
 ### Diligent Engine
 - **DiligentTools**: [DiligentTools](https://github.com/DiligentGraphics/DiligentTools/blob/master/Imgui/src/ImGuiImplDiligent.cpp), [example](https://github.com/DiligentGraphics/DiligentSamples/tree/master/Samples/ImguiDemo)
