@@ -529,7 +529,7 @@ Help us complete this list!
 | App | OpenSim Creator | | | [github](https://github.com/ComputationalBiomechanicsLab/opensim-creator) / [shot](https://user-images.githubusercontent.com/8225057/220927964-3febebcc-a786-4a82-8851-0ed91da15d6a.png)
 | App | OpenSpace | | | [homepage](https://www.openspaceproject.com) / [github](https://github.com/OpenSpace/OpenSpace)
 | App | Orbital | @AlexAltea | | [github](https://github.com/AlexAltea/orbital)
-| App | Osiris (decompiler) | | [homepage](https://osirisdecompiler.com) / [shot](https://github.com/ocornut/imgui/issues/9342#issuecomment-4904329899)
+| App | Osiris (decompiler) | | | [homepage](https://osirisdecompiler.com) / [shot](https://github.com/ocornut/imgui/issues/9342#issuecomment-4904329899)
 | Engine | OverEngine | @OverShifted | | [github](http://github.com/OverShifted/OverEngine)
 | Engine | Overload | Overload Tech | | [github](https://github.com/adriengivry/Overload) / [homepage](http://overloadengine.org/) / [video](https://youtu.be/ARXSJh-ZMHM)
 | App | Palanteer | @dfeneyrou | | [github](https://github.com/dfeneyrou/palanteer) / [shot](https://user-images.githubusercontent.com/85834195/122688618-fd496280-d225-11eb-9f3c-e5696e2e7745.gif)
