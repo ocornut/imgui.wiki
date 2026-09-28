@@ -206,6 +206,9 @@ Embedded:
 C/C++, Python:
 - imgui_bundle: bundle including various powerful libraries [...] easily create ImGui applications in C++ and Python, under Windows, macOS, and Linux [github/pthom/imgui_bundle](https://github.com/pthom/imgui_bundle) (2022-2026)
 
+Zig:
+- imguinz: Simply and easily build Dear ImGui (CImGui) / ImPlot / ImPlot3D, Raylib, WASM, WebGL, WebGPU and many other libraries and examples with less external dependencies in Zig. [github/dinau/imguinz](https://github.com/dinau/imguinz) (2026)
+
 Other:
 - ImTemplate: Template for making a single-windowed (or not) Dear ImGui application in Nim. [github/Patitotective/ImTemplate](https://github.com/Patitotective/ImTemplate) (2022-2024)
 - Bimpy: bundled imgui for python: [github/podgorskiy/bimpy](https://github.com/podgorskiy/bimpy) (2019-2020)
