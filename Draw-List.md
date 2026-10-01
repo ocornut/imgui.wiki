@@ -41,6 +41,7 @@ When not specified and `rounding` > 0, the default is **ImDrawFlags_RoundCorners
 - **ImDrawFlags_RoundCornersLeft**: round left top and bottom corners
 - **ImDrawFlags_RoundCornersRight**: round right top and bottom corners
 
+![Corner rounding](drawlist/rect_corner_rounding.svg)
 
 ### Stroke Position
 
@@ -73,16 +74,13 @@ The Default Stroke Position may be overidden by passing one of the dedicated `Im
 - **ImDrawFlags_Closed**: This option closes the path by drawing a line from first to last point. Applies to `AddPolyline()`and `PathStroke()`
 - **ImDrawFlags_JoinMiter**: This option chooses a fast path in the rendering and skips logic that tried to handle very sharp corners. Can be used for well behaved shapes to speed up rendering. Applies to all stroked shapes.
 - **ImDrawFlags_CapSquare**: Expands the ends of an open path so that they extend hand line thickess beyond the end points. Applies to `AddPolyline()`and `PathStroke()`.
+- **ImDrawFlags_AAFill**: Enable anti-aliasing for Filled shapes.
+- **ImDrawFlags_AALines**: Enable anti-aliasing for Strokes.
+- **ImDrawFlags_AALineEnds**: Enable anti-aliasing for Strokes Ends. Slightly slower but also smoother, and prevents aliasing and missed pixels. Applies to `AddPolyline()`and `PathStroke()`.
 
 ![Line flags](drawlist/line_flags.svg)
 
 ![Miter Only](drawlist/miter_only.svg)
-
-### Anti-Aliasing
-
-- **ImDrawFlags_AAFill**: Enable anti-aliasing for Filled shapes.
-- **ImDrawFlags_AALines**: Enable anti-aliasing for Strokes.
-- **ImDrawFlags_AALineEnds**: Enable anti-aliasing for Strokes Ends. Slightly slower but also smoother, and prevents aliasing and missed pixels. Applies to `AddPolyline()`and `PathStroke()`.
 
 ### Other
 
