@@ -1,0 +1,61 @@
+<svg width="340" height="249" viewBox="0 0 340 249" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="340" height="249" fill="white"/>
+<rect x="250.6" y="12.418" width="22.4" height="22.4" rx="2" fill="#66D575" fill-opacity="0.3"/>
+<rect x="228.2" y="34.818" width="22.4" height="22.4" rx="2" fill="#66D575" fill-opacity="0.55"/>
+<rect x="250.6" y="34.818" width="22.4" height="22.4" rx="2" fill="#66D575" fill-opacity="0.88"/>
+<rect x="183.4" y="57.218" width="22.4" height="22.4" rx="2" fill="#66D575" fill-opacity="0.22"/>
+<rect x="205.8" y="57.218" width="22.4" height="22.4" rx="2" fill="#66D575" fill-opacity="0.79"/>
+<rect x="228.2" y="57.218" width="22.4" height="22.4" rx="2" fill="#66D575" fill-opacity="0.63"/>
+<rect x="250.6" y="57.218" width="22.4" height="22.4" rx="2" fill="#66D575" fill-opacity="0.06"/>
+<rect x="161" y="79.618" width="22.4" height="22.4" rx="2" fill="#66D575" fill-opacity="0.47"/>
+<rect x="183.4" y="79.618" width="22.4" height="22.4" rx="2" fill="#66D575" fill-opacity="0.96"/>
+<rect x="205.8" y="79.618" width="22.4" height="22.4" rx="2" fill="#66D575" fill-opacity="0.38"/>
+<rect x="116.2" y="102.018" width="22.4" height="22.4" rx="2" fill="#66D575" fill-opacity="0.14"/>
+<rect x="138.6" y="102.018" width="22.4" height="22.4" rx="2" fill="#66D575" fill-opacity="0.71"/>
+<rect x="161" y="102.018" width="22.4" height="22.4" rx="2" fill="#66D575" fill-opacity="0.71"/>
+<rect x="183.4" y="102.018" width="22.4" height="22.4" rx="2" fill="#66D575" fill-opacity="0.14"/>
+<rect x="93.8" y="124.418" width="22.4" height="22.4" rx="2" fill="#66D575" fill-opacity="0.38"/>
+<rect x="116.2" y="124.418" width="22.4" height="22.4" rx="2" fill="#66D575" fill-opacity="0.96"/>
+<rect x="138.6" y="124.418" width="22.4" height="22.4" rx="2" fill="#66D575" fill-opacity="0.47"/>
+<rect x="49" y="146.818" width="22.4" height="22.4" rx="2" fill="#66D575" fill-opacity="0.06"/>
+<rect x="71.4" y="146.818" width="22.4" height="22.4" rx="2" fill="#66D575" fill-opacity="0.63"/>
+<rect x="93.8" y="146.818" width="22.4" height="22.4" rx="2" fill="#66D575" fill-opacity="0.79"/>
+<rect x="116.2" y="146.818" width="22.4" height="22.4" rx="2" fill="#66D575" fill-opacity="0.22"/>
+<rect x="49" y="169.218" width="22.4" height="22.4" rx="2" fill="#66D575" fill-opacity="0.88"/>
+<rect x="71.4" y="169.218" width="22.4" height="22.4" rx="2" fill="#66D575" fill-opacity="0.55"/>
+<rect x="49" y="191.618" width="22.4" height="22.4" rx="2" fill="#66D575" fill-opacity="0.3"/>
+<path d="M26.6 12.418V214.018" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M49 12.418V214.018" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M71.4 12.418V214.018" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M93.8 12.418V214.018" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M116.2 12.418V214.018" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M138.6 12.418V214.018" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M161 12.418V214.018" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M183.4 12.418V214.018" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M205.8 12.418V214.018" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M228.2 12.418V214.018" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M250.6 12.418V214.018" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M273 12.418V214.018" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M295.4 12.418V214.018" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M26.6 12.418H295.4" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M26.6 34.818H295.4" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M26.6 57.218H295.4" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M26.6 79.618H295.4" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M26.6 102.018H295.4" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M26.6 124.418H295.4" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M26.6 146.818H295.4" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M26.6 169.218H295.4" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M26.6 191.618H295.4" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M26.6 214.018H295.4" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M62.108 182.443L259.892 43.993M257.112 59.75L259.892 43.993L244.136 41.213" stroke="#757575" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="49" cy="191.618" r="8" fill="#1E1E1E" stroke="#242424" stroke-width="4" stroke-linecap="round"/>
+<circle cx="273" cy="34.818" r="8" fill="#1E1E1E" stroke="#242424" stroke-width="4" stroke-linecap="round"/>
+<rect x="169" y="134.547" width="58.88" height="19" rx="3" fill="white"/>
+<text fill="#F849C1" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" letter-spacing="-0.011em"><tspan x="173" y="148.547">inside</tspan></text>
+<rect x="85" y="86.547" width="67.36" height="19" rx="3" fill="white"/>
+<text fill="#3DADFF" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" letter-spacing="-0.011em"><tspan x="89" y="100.547">outside</tspan></text>
+<text fill="#1E1E1E" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" font-weight="bold" letter-spacing="-0.011em"><tspan x="4" y="197.547">p1</tspan></text>
+<text fill="#1E1E1E" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" font-weight="bold" letter-spacing="-0.011em"><tspan x="300" y="36.5469">p2</tspan></text>
+<text fill="#9E9E9E" font-family="Arial" font-size="10" text-anchor="end"><tspan x="23.6" y="9.418">0,0</tspan></text>
+<text id="caption" fill="#9E9E9E" font-family="Arial" font-size="11"><tspan x="8" y="240">AddLine({ 1,8 }, { 11,1 }, col)</tspan></text>
+</svg>

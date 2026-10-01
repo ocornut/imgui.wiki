@@ -100,7 +100,7 @@ The Default Stroke Position may be overidden by passing one of the dedicated `Im
 
 ### `AddLine(p1, p2, col, thickness, flags)`
 
-![Line](drawlist/line_basics.svg)
+![Line](drawlist/line_basics.svg) ![Line rasterized](drawlist/line_basics_raster.svg)
 
 Draws line from **p1** to **p2** with specified color and thickness. Default thickness is **1.0**. Default storke positon **Center**. Stroke Position and Stroke Options flags can be used.
 
@@ -161,7 +161,7 @@ E) AddLineH( {1,5}, 2)
 
 ### `AddLineH(min_x, max_x, y, col, thickness, flags)`
 
-![Line horizontal](drawlist/lineh_basics.svg)
+![Line horizontal](drawlist/lineh_basics.svg) ![Line horizontal rasterized](drawlist/lineh_basics_raster.svg)
 
 Draws horizontal line at **y** from **min_x** to **max_x** with specified color and thickness. Default thickness is **1.0**. Default stroke positon **Inside**. Stroke Position and Stroke Options flags can be used. Prefer to use this method over the generic `AddLine()` to draw horizontal lines.
 
@@ -195,7 +195,7 @@ The default stroke position for `AddLineH()` is **Inside**, which means that 1px
 
 ### `AddLineV(x, min_y, max_y, col, thickness, flags)`
 
-![Line vertical](drawlist/linev_basics.svg)
+![Line vertical](drawlist/linev_basics.svg) ![Line vertical rasterized](drawlist/linev_basics_raster.svg)
 
 Draws vertical line at **x** from **max_y** to **min_x** with specified color and thickness. Default thickness is **1.0**. Default stroke positon **Inside**. Stroke Position and Stroke Options flags can be used. Prefer to use this method over the generic `AddLine()` to draw vertical lines.
 

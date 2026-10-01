@@ -1,0 +1,33 @@
+<svg width="195" height="288" viewBox="0 0 195 288" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="195" height="288" fill="white"/>
+<rect x="109" y="64" width="30.939" height="30.939" rx="2" fill="#66D575"/>
+<rect x="109" y="94.939" width="30.939" height="30.939" rx="2" fill="#66D575"/>
+<rect x="109" y="125.879" width="30.939" height="30.939" rx="2" fill="#66D575"/>
+<rect x="109" y="156.818" width="30.939" height="30.939" rx="2" fill="#66D575"/>
+<rect x="109" y="187.757" width="30.939" height="30.939" rx="2" fill="#66D575"/>
+<rect x="109" y="218.697" width="30.939" height="30.939" rx="2" fill="#66D575"/>
+<path d="M78.061 33.061V280.575" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M109 33.061V280.575" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M139.939 33.061V280.575" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M170.879 33.061V280.575" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M78.061 33.061H170.879" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M78.061 64H170.879" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M78.061 94.939H170.879" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M78.061 125.879H170.879" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M78.061 156.818H170.879" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M78.061 187.757H170.879" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M78.061 218.697H170.879" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M78.061 249.636H170.879" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M78.061 280.575H170.879" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M109 233.636L109 80M120.314 91.314L109 80L97.686 91.314" stroke="#757575" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="109" cy="249.636" r="8" fill="#1E1E1E" stroke="#242424" stroke-width="4" stroke-linecap="round"/>
+<circle cx="109" cy="64" r="8" fill="#1E1E1E" stroke="#242424" stroke-width="4" stroke-linecap="round"/>
+<rect x="139" y="153.547" width="58.88" height="19" rx="3" fill="white"/>
+<text fill="#F849C1" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" letter-spacing="-0.011em"><tspan x="143" y="167.547">inside</tspan></text>
+<text fill="#1E1E1E" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" font-weight="bold" letter-spacing="-0.011em"><tspan x="105" y="22.5469">x</tspan></text>
+<text fill="#1E1E1E" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" font-weight="bold" letter-spacing="-0.011em"><tspan x="30" y="65.5469">min_y</tspan></text>
+<text fill="#1E1E1E" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" font-weight="bold" letter-spacing="-0.011em"><tspan x="27" y="251.547">max_y</tspan></text>
+<text fill="#3DADFF" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" letter-spacing="-0.011em"><tspan x="17" y="167.547">outside</tspan></text>
+<text fill="#9E9E9E" font-family="Arial" font-size="10" text-anchor="end"><tspan x="75.061" y="30.061">0,0</tspan></text>
+<text id="caption" fill="#9E9E9E" font-family="Arial" font-size="10"><tspan x="4" y="11">AddLineV(1, 1, 7, col)</tspan></text>
+</svg>
