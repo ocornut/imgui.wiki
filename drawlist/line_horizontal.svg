@@ -1,0 +1,10 @@
+<svg width="342" height="148" viewBox="0 0 342 148" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="342" height="148" fill="white"/>
+<circle cx="64" cy="75.4546" r="8" fill="#1E1E1E" stroke="#242424" stroke-width="4" stroke-linecap="round"/>
+<circle cx="296" cy="75.4546" r="8" fill="#1E1E1E" stroke="#242424" stroke-width="4" stroke-linecap="round"/>
+<path d="M80 73.4546C78.8954 73.4546 78 74.35 78 75.4546C78 76.5592 78.8954 77.4546 80 77.4546V75.4546V73.4546ZM280.914 76.8688C281.695 76.0878 281.695 74.8214 280.914 74.0404L268.186 61.3125C267.405 60.5314 266.139 60.5314 265.358 61.3125C264.577 62.0935 264.577 63.3598 265.358 64.1409L276.672 75.4546L265.358 86.7683C264.577 87.5493 264.577 88.8157 265.358 89.5967C266.139 90.3778 267.405 90.3778 268.186 89.5967L280.914 76.8688ZM80 75.4546V77.4546H279.5V75.4546V73.4546H80V75.4546Z" fill="#757575"/>
+<text fill="#F849C1" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" letter-spacing="-0.011em"><tspan x="153" y="109.184">inside</tspan></text>
+<text fill="#1E1E1E" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" font-weight="bold" letter-spacing="-0.011em"><tspan x="55" y="41.5469">p1</tspan></text>
+<text fill="#1E1E1E" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" font-weight="bold" letter-spacing="-0.011em"><tspan x="287" y="41.5469">p2</tspan></text>
+<text fill="#3DADFF" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" letter-spacing="-0.011em"><tspan x="142" y="41.5469">outside</tspan></text>
+</svg>

@@ -1,20 +1,13 @@
-<svg width="392" height="260" viewBox="0 0 392 260" fill="none" xmlns="http://www.w3.org/2000/svg">
-<g clip-path="url(#clip0_280_398)">
-<rect width="392" height="260" fill="white"/>
-<ellipse cx="211" cy="129.936" rx="160" ry="102" transform="rotate(-15 211 129.936)" stroke="#242424" stroke-width="4" stroke-linecap="round"/>
-<text fill="#F849C1" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" letter-spacing="-0.011em"><tspan x="88" y="137.301">inside</tspan></text>
-<text fill="#3DADFF" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" letter-spacing="-0.011em"><tspan x="13" y="91.6641">outside</tspan></text>
-<circle cx="211" cy="129.936" r="8" transform="rotate(-15 211 129.936)" fill="#1E1E1E" stroke="#242424" stroke-width="4" stroke-linecap="round"/>
-<text fill="#1E1E1E" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" font-weight="bold" letter-spacing="-0.011em"><tspan x="186" y="160.664">center</tspan></text>
-<text fill="#1E1E1E" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" font-weight="bold" letter-spacing="-0.011em"><tspan x="243" y="91.6641">radius.x</tspan></text>
-<text fill="#1E1E1E" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" font-weight="bold" letter-spacing="-0.011em"><tspan x="126" y="91.6641">radius.y</tspan></text>
-<path d="M225.937 123.863C224.871 124.149 224.237 125.246 224.523 126.313C224.809 127.38 225.906 128.013 226.973 127.727L226.455 125.795L225.937 123.863ZM359.07 91.7246C359.622 90.768 359.294 89.5448 358.338 88.9926L342.749 79.9926C341.793 79.4403 340.57 79.7681 340.017 80.7247C339.465 81.6813 339.793 82.9044 340.749 83.4567L354.606 91.4567L346.606 105.313C346.054 106.27 346.381 107.493 347.338 108.045C348.295 108.597 349.518 108.27 350.07 107.313L359.07 91.7246ZM226.455 125.795L226.973 127.727L357.855 92.6565L357.338 90.7246L356.82 88.7928L225.937 123.863L226.455 125.795Z" fill="#757575"/>
-<path d="M204.927 114.999C205.213 116.066 206.31 116.7 207.377 116.414C208.444 116.128 209.077 115.031 208.791 113.964L206.859 114.482L204.927 114.999ZM187.8 37.89C186.844 37.3377 185.621 37.6655 185.068 38.6221L176.068 54.2105C175.516 55.1671 175.844 56.3903 176.8 56.9426C177.757 57.4949 178.98 57.1671 179.532 56.2105L187.532 42.3541L201.389 50.3541C202.345 50.9064 203.569 50.5786 204.121 49.6221C204.673 48.6655 204.345 47.4423 203.389 46.89L187.8 37.89ZM206.859 114.482L208.791 113.964L188.732 39.1044L186.8 39.6221L184.868 40.1397L204.927 114.999L206.859 114.482Z" fill="#757575"/>
-<path d="M59.7981 122.331C59.3156 123.325 59.7299 124.522 60.7235 125.004C61.7171 125.487 62.9137 125.072 63.3962 124.079L61.5972 123.205L59.7981 122.331ZM67.6368 114.006C67.2754 112.962 66.1363 112.409 65.0926 112.77L48.0832 118.659C47.0394 119.021 46.4862 120.16 46.8476 121.204C47.209 122.247 48.3481 122.801 49.3919 122.439L64.5113 117.204L69.7461 132.324C70.1075 133.368 71.2466 133.921 72.2904 133.559C73.3341 133.198 73.8873 132.059 73.5259 131.015L67.6368 114.006ZM61.5972 123.205L63.3962 124.079L67.546 115.534L65.7469 114.66L63.9478 113.786L59.7981 122.331L61.5972 123.205Z" fill="black"/>
-</g>
-<defs>
-<clipPath id="clip0_280_398">
-<rect width="392" height="260" fill="white"/>
-</clipPath>
-</defs>
+<svg width="324" height="260" viewBox="0 0 324 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="324" height="260" fill="white"/>
+<ellipse cx="162" cy="129.936" rx="126" ry="90" transform="rotate(-15 162 129.936)" stroke="#242424" stroke-width="4"/>
+<path d="M177.455 125.795L279.843 98.36M271.843 112.217L279.843 98.36L265.987 90.36" stroke="#757575" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M157.859 114.481L139.741 46.867M153.598 54.867L139.741 46.867L131.741 60.723" stroke="#757575" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M42.561 171.256L38.025 153.838M46.65 158.898L38.025 153.838L32.964 162.463" stroke="black" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="162" cy="129.936" r="8" fill="#1E1E1E" stroke="#242424" stroke-width="4" stroke-linecap="round"/>
+<text fill="#F849C1" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" letter-spacing="-0.011em"><tspan x="66" y="140">inside</tspan></text>
+<text fill="#3DADFF" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" letter-spacing="-0.011em"><tspan x="12" y="56">outside</tspan></text>
+<text fill="#1E1E1E" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" font-weight="bold" letter-spacing="-0.011em"><tspan x="138" y="160.664">center</tspan></text>
+<text fill="#1E1E1E" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" font-weight="bold" letter-spacing="-0.011em"><tspan x="188" y="97">radius.x</tspan></text>
+<text fill="#1E1E1E" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" font-weight="bold" letter-spacing="-0.011em"><tspan x="78" y="99">radius.y</tspan></text>
 </svg>

@@ -19,6 +19,10 @@ The shapes can be divided into two categories:
 
 The `PathStroke()`, `PathFillConvex()`, and `PathFillConcave()` are used along with the stateful path API, which allows to build the path to be filled or storked one feature at a time.
 
+## Quick guide to updating to 1.93.0
+
+If you have an application featuring.
+
 ## Draw Flags (`ImDrawFlags`)
 
 Some draw functions take draw flags as the last parameter. The flags define optional features, some of which are shape speicfic.
@@ -99,6 +103,8 @@ The Default Stroke Position may be overidden by passing one of the dedicated `Im
 
 ![Line](drawlist/line_basics.svg) ![Line rasterized](drawlist/line_basics_raster.svg)
 
+![Line horizontal](drawlist/line_horizontal.svg) ![Line horizontal rasterized](drawlist/line_horizontal_raster.svg)
+
 Draws line from **p1** to **p2** with specified color and thickness. Default thickness is **1.0**. Default storke positon **Center**. Stroke Position and Stroke Options flags can be used.
 
 If you need to draw a continuous line, prefer to use `AddPolyline()` or `PathStroke()` instead as they will join the lines together. For strictly horizontal or vertical lines, prefer to use `AddLineH()` and `AddLineV()`. They have additional optimizations for the cases when you are drawing pixel perfect lines.
@@ -170,9 +176,9 @@ Optimized rendering is used, if the horizontal line is drawn on integer coordina
 > Open collapsed block below for a detailed list of changes and how to update.
 
 <details>
-<summary><b>🚧 Changes in version 1.93.0</b></summary>
+<summary><b>🚧 Changes in version 1.93.0:</b></summary>
 
-`AddLineH()` used to be implemented similarly as `AddLine()` and had the same 0.5px offset.
+<BR>`AddLineH()` used to be implemented similarly as `AddLine()` and had the same 0.5px offset.
 
 ![LineH 0](drawlist/lineh_0.svg)
 
@@ -204,9 +210,9 @@ Optimized rendering is used, if the vertical line is drawn on integer coordinate
 > Open collapsed block below for a detailed list of changes and how to update.
 
 <details>
-<summary><b>🚧 Changes in version 1.93.0</b></summary>
+<summary><b>🚧 Changes in version 1.93.0:</b></summary>
 
-`AddLineV()` used to have the same 0.5px offset as AddLine(). The offset was removed.
+<BR>`AddLineV()` used to have the same 0.5px offset as AddLine(). The offset was removed.
 
 ![LineV 0](drawlist/linev_0.svg)
 
@@ -229,7 +235,7 @@ The default stroke position for `AddLineV()` is **Inside**, which means that 1px
 
 ### `AddRect(p_min, p_max, col, rounding, thickness, flags)`
 
-![Rectangle](drawlist/rect_basics.svg)
+![Rectangle](drawlist/rect_basics.svg) ![Rectangle rasterized](drawlist/rect_basics_raster.svg)
 
 Draws stroked rectangle from **p_min** (top-left) to **p_max** ( bottom-right), with specified color, rounding and thickness. The default rounding is **0.0**, default thickness is **1.0**, and default stroke position is **Inside**. Corner Rounding and Stroke Position flags can be used.
 
@@ -245,7 +251,7 @@ Optimized rendering is used if the coordinates and thickness are integer, and ro
 <details>
 <summary><b>🚧 Changes in version 1.92.8:</b> swapped last parameters of `AddRect()`</summary>
 
-Swapped the trailing parameters `flags` and `thickness`:
+<BR>Swapped the trailing parameters `flags` and `thickness`:
 
 Before 1.92.8:
 - `void AddRect(ImVec2 p_min, ImVec2 p_max, ImU32 col, float rounding = 0.0f, ImDrawFlags flags = 0, float thickness = 1.0f);`
@@ -260,10 +266,9 @@ Added inline redirection functions when `IMGUI_DISABLE_OBSOLETE_FUNCTIONS` is of
 Users of C++ and other languages with type-checking will be notified at compile-time of any mistakes. Users of high-level bindings or languages with no type-checking will be notified at runtime via an assert for invalid flags value. Refer to [Changelog](https://github.com/ocornut/imgui/blob/master/docs/CHANGELOG.txt) for more details.
 </details>
 <details>
-<summary><b>🚧 Changes in version 1.93.0</b></summary>
-🚨 **Version 1.93.0**
+<summary><b>🚧 Changes in version 1.93.0:</b></summary>
 
-`AddRect()` used to have fixed 0.5px inset. This meant that a 1px line draw was drawn inside the shape, which works well when rendering widgets.
+<BR>`AddRect()` used to have fixed 0.5px inset. This meant that a 1px line draw was drawn inside the shape, which works well when rendering widgets.
 
 As the offset was fixed, thicker lines would still render with that half pixel offset, but would not stay inside the shape unless parameters were fudged.
 
@@ -300,9 +305,9 @@ Optimized rendering is used when the coordinates are integer, and rounding is sm
 > Open collapsed block below for a detailed list of changes and how to update.
 
 <details>
-<summary><b>🚧 Change in version 1.93.0</b></summary>
+<summary><b>🚧 Change in version 1.93.0:</b></summary>
 
-`AddRectFilled()` used to always draw non-rounded rectangle without anti-aliasing. Now it renders with anti-aliasing. The optimized rendering case for integer coords matches the previous non-AA rendering.
+<BR>`AddRectFilled()` used to always draw non-rounded rectangle without anti-aliasing. Now it renders with anti-aliasing. The optimized rendering case for integer coords matches the previous non-AA rendering.
 
 ![Rect Filled 0](drawlist/rect_filled_0.svg)
 
@@ -323,7 +328,7 @@ Rectangles which are draw on non-integer coordinates are anti-aliased.
 
 ### `AddCircle(center, radius, col, num_segments, thickness, flags)`
 
-![Circle](drawlist/circle_basics.svg)
+![Circle](drawlist/circle_basics.svg) ![Circle rasterized](drawlist/circle_basics_raster.svg)
 
 Draws stroked circle at **center** using **radius**, with specified color, segment count, and thickness. 
 
@@ -335,9 +340,9 @@ The rendering code handles corners cases robustly, like stroke thickness that wo
 > Open collapsed block below for a detailed list of changes and how to update.
 
 <details>
-<summary><b>🚧 Change in version 1.93.0</b></summary>
+<summary><b>🚧 Change in version 1.93.0:</b></summary>
 
-`AddCircle()` used to have fixed 0.5px inset. This meant that a 1px line draw was drawn inside the shape.
+<BR>`AddCircle()` used to have fixed 0.5px inset. This meant that a 1px line draw was drawn inside the shape.
 
 As the offset was fixed, thicker lines would still render with that half pixel offset, but would not stay inside the shape unless parameters were fudged.
 
@@ -355,7 +360,7 @@ Draws filled circle at **center** using **radius**, with specified color.
 
 ### `AddEllipse(center, radius, col, rot, num_segments, thickness, flags)`
 
-![Ellipse](drawlist/ellipse_basics.svg)
+![Ellipse](drawlist/ellipse_basics.svg) ![Ellipse rasterized](drawlist/ellipse_basics_raster.svg)
 
 Draws stroked ellipse at **center** using **radius** (separate for x, y), with specified rotation, color, segment count and thickness.
 
@@ -367,9 +372,9 @@ Stroked ellipse drawing is more complicated than other shapes and it does not ha
 > Open collapsed block below for a detailed list of changes and how to update.
 
 <details>
-<summary><b>🚧 Changes in version 1.93.0</b></summary>
+<summary><b>🚧 Changes in version 1.93.0:</b></summary>
 
-The ellipse used to have center stroke position, it is not changed inside to be consistent with other primitive shapes.
+<BR>The ellipse used to have center stroke position, it is not changed inside to be consistent with other primitive shapes.
 
 The code did not have the 0.5px offset as other primitive drawing functions, so even 1px thick ellipses may appear smaller than before.
 
@@ -391,7 +396,7 @@ The default rotation is *0*, segment count is *0* (calculate count automatically
 
 ### `AddNgon(center, radius, col, num_segments, thickness, flags)`
 
-![Regular polygon](drawlist/ngon_basics.svg)
+![Regular polygon](drawlist/ngon_basics.svg) ![Regular polygon rasterized](drawlist/ngon_basics_raster.svg)
 
 Draws stroked regular polygon centered at **center** with circumcircle **radius**, with specified color, segment count, and thickness.
 
@@ -403,9 +408,9 @@ The rendering code handles corners cases robustly, like stroke thickness that wo
 > Open collapsed block below for a detailed list of changes and how to update.
 
 <details>
-<summary><b>🚧 Changes in version < 1.93.0</b></summary>
+<summary><b>🚧 Changes in version 1.93.0:</b></summary>
 
-`AddNGon()` used to have fixed 0.5px inset. This meant that a 1px line draw was drawn inside the shape.
+<BR>`AddNGon()` used to have fixed 0.5px inset. This meant that a 1px line draw was drawn inside the shape.
 
 As the offset was fixed, thicker lines would still render with that half pixel offset, but would not stay inside the shape unless parameters were fudged.
 
@@ -423,7 +428,7 @@ Draws filled regular polygon at **center** using circumcircle **radius**, with s
 
 ### `AddQuad(p1, p2, p3, p4, col, thickness, flags)`
 
-![Quad polygon](drawlist/quad_basics.svg)
+![Quad polygon](drawlist/quad_basics.svg) ![Quad polygon rasterized](drawlist/quad_basics_raster.svg)
 
 Draws arbitrary stroked quad (4 cornered closed polyline) described by **p1**, **p2**, **p3**, **p4**, with specified color, and thickness.
 
@@ -443,7 +448,7 @@ The points should be wound counter clockwise and should not self-intersect. Inte
 
 ### `AddTriangle(p1, p2, p3, col, thickness, flags)`
 
-![Triangle polygon](drawlist/triangle_basics.svg)
+![Triangle polygon](drawlist/triangle_basics.svg) ![Triangle polygon rasterized](drawlist/triangle_basics_raster.svg)
 
 Draws arbitrary stroked triangle (3 cornered closed polyline) described by **p1**, **p2**, **p3**, with specified color, and thickness.
 
@@ -511,12 +516,12 @@ For example, then the stroke position is inside, the stroke will be crips as lon
 
 <details>
 <summary><b>🚧 Changes in version 1.92.8:</b> swapped trailing parameters of `AddRect()`</summary>
-Swapped the trailing parameters `flags` and `thickness`. See `AddRect()` section for details.
+<BR>Swapped the trailing parameters `flags` and `thickness`. See `AddRect()` section for details.
 </details>
 
 <details>
 <summary><b>🚧 Changes in version 1.93.0</b></summary>
-The algorithm to render lines got overhauled.
+<BR>The algorithm to render lines got overhauled.
 
 ![Polyline 0](drawlist/polyline_1.svg)
 
@@ -569,21 +574,21 @@ The concave polygon fill is more expensive than convex one: it has O(N^2) comple
 
 ### `AddBezierCubic(p1, p2, p3, p4, col, thickness, num_segments, flags)`
 
-![Cubic Bezier](drawlist/bezier_cubic_basics.svg)
+![Cubic Bezier](drawlist/bezier_cubic_basics.svg) ![Cubic Bezier rasterized](drawlist/bezier_cubic_basics_raster.svg)
 
 Draws stroked cubic bezier curve described by **p1**, **p2**, **p3**, and **p4**, with specified color, thickness, and segment count.
 
-The default thickness is **1.0**, default segment count is **0** (automatic based on error tolerance), and default stroke position is **Center**. Stroke Position and Stroke Options flags can be used.
+The default segment count is **0** (automatic based on error tolerance), and default stroke position is **Center**. Stroke Position and Stroke Options flags can be used.
 
 ----
 
 ### `AddBezierQuadratic(p1, p2, p3, col, thickness, num_segments, flags)`
 
-![Quadratic Bezier](drawlist/bezier_quad_basics.svg)
+![Quadratic Bezier](drawlist/bezier_quad_basics.svg) ![Quadratic Bezier rasterized](drawlist/bezier_quad_basics_raster.svg)
 
 Draws stroked quadratic bezier curve described by **p1**, **p2**, and **p3**, with specified color, thickness, and segment count.
 
-The default thickness is **1.0**, default segment count is **0** (automatic based on error tolerance), and default stroke position is **Center**. Stroke Position and Stroke Options flags can be used.
+The default segment count is **0** (automatic based on error tolerance), and default stroke position is **Center**. Stroke Position and Stroke Options flags can be used.
 
 ----
 

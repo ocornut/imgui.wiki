@@ -1,0 +1,63 @@
+<svg width="324" height="265" viewBox="0 0 324 265" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="324" height="265" fill="white"/>
+<rect x="58" y="55.82" width="22.5" height="22.5" rx="2" fill="#66D575"/>
+<rect x="80.5" y="55.82" width="22.5" height="22.5" rx="2" fill="#66D575"/>
+<rect x="103" y="55.82" width="22.5" height="22.5" rx="2" fill="#66D575"/>
+<rect x="125.5" y="55.82" width="22.5" height="22.5" rx="2" fill="#66D575"/>
+<rect x="148" y="55.82" width="22.5" height="22.5" rx="2" fill="#66D575"/>
+<rect x="170.5" y="55.82" width="22.5" height="22.5" rx="2" fill="#66D575"/>
+<rect x="193" y="55.82" width="22.5" height="22.5" rx="2" fill="#66D575"/>
+<rect x="215.5" y="55.82" width="22.5" height="22.5" rx="2" fill="#66D575"/>
+<rect x="238" y="55.82" width="22.5" height="22.5" rx="2" fill="#66D575"/>
+<rect x="58" y="78.32" width="22.5" height="22.5" rx="2" fill="#66D575"/>
+<rect x="238" y="78.32" width="22.5" height="22.5" rx="2" fill="#66D575"/>
+<rect x="58" y="100.82" width="22.5" height="22.5" rx="2" fill="#66D575"/>
+<rect x="238" y="100.82" width="22.5" height="22.5" rx="2" fill="#66D575"/>
+<rect x="58" y="123.32" width="22.5" height="22.5" rx="2" fill="#66D575"/>
+<rect x="238" y="123.32" width="22.5" height="22.5" rx="2" fill="#66D575"/>
+<rect x="58" y="145.82" width="22.5" height="22.5" rx="2" fill="#66D575"/>
+<rect x="238" y="145.82" width="22.5" height="22.5" rx="2" fill="#66D575"/>
+<rect x="58" y="168.32" width="22.5" height="22.5" rx="2" fill="#66D575"/>
+<rect x="238" y="168.32" width="22.5" height="22.5" rx="2" fill="#66D575"/>
+<rect x="58" y="190.82" width="22.5" height="22.5" rx="2" fill="#66D575"/>
+<rect x="80.5" y="190.82" width="22.5" height="22.5" rx="2" fill="#66D575"/>
+<rect x="103" y="190.82" width="22.5" height="22.5" rx="2" fill="#66D575"/>
+<rect x="125.5" y="190.82" width="22.5" height="22.5" rx="2" fill="#66D575"/>
+<rect x="148" y="190.82" width="22.5" height="22.5" rx="2" fill="#66D575"/>
+<rect x="170.5" y="190.82" width="22.5" height="22.5" rx="2" fill="#66D575"/>
+<rect x="193" y="190.82" width="22.5" height="22.5" rx="2" fill="#66D575"/>
+<rect x="215.5" y="190.82" width="22.5" height="22.5" rx="2" fill="#66D575"/>
+<rect x="238" y="190.82" width="22.5" height="22.5" rx="2" fill="#66D575"/>
+<path d="M35.5 33.32V235.82" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M58 33.32V235.82" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M80.5 33.32V235.82" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M103 33.32V235.82" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M125.5 33.32V235.82" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M148 33.32V235.82" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M170.5 33.32V235.82" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M193 33.32V235.82" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M215.5 33.32V235.82" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M238 33.32V235.82" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M260.5 33.32V235.82" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M283 33.32V235.82" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M35.5 33.32H283" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M35.5 55.82H283" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M35.5 78.32H283" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M35.5 100.82H283" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M35.5 123.32H283" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M35.5 145.82H283" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M35.5 168.32H283" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M35.5 190.82H283" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M35.5 213.32H283" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M35.5 235.82H283" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M58 55.82L260.5 55.82L260.5 213.32L58 213.32Z" stroke="#242424" stroke-width="2"/>
+<circle cx="58" cy="55.82" r="8" fill="#1E1E1E" stroke="#242424" stroke-width="4" stroke-linecap="round"/>
+<circle cx="260.5" cy="213.32" r="8" fill="#1E1E1E" stroke="#242424" stroke-width="4" stroke-linecap="round"/>
+<rect x="132" y="86" width="58.88" height="19" rx="3" fill="white"/>
+<text fill="#F849C1" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" letter-spacing="-0.011em"><tspan x="136" y="100">inside</tspan></text>
+<text fill="#3DADFF" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" letter-spacing="-0.011em"><tspan x="131" y="26.5469">outside</tspan></text>
+<text fill="#1E1E1E" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" font-weight="bold" letter-spacing="-0.011em"><tspan x="40" y="26.5469">p_min</tspan></text>
+<text fill="#1E1E1E" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" font-weight="bold" letter-spacing="-0.011em"><tspan x="250.5" y="254">p_max</tspan></text>
+<text fill="#9E9E9E" font-family="Arial" font-size="10" text-anchor="end"><tspan x="32.5" y="30.32">0,0</tspan></text>
+<text fill="#9E9E9E" font-family="Arial" font-size="11"><tspan x="8" y="259">AddRect({ 1,1 }, { 10,8 }, col)</tspan></text>
+</svg>

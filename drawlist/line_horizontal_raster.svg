@@ -1,0 +1,37 @@
+<svg width="342" height="148" viewBox="0 0 342 148" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="342" height="148" fill="white"/>
+<rect x="64" y="60.955" width="29" height="29" rx="2" fill="#66D575"/>
+<rect x="93" y="60.955" width="29" height="29" rx="2" fill="#66D575"/>
+<rect x="122" y="60.955" width="29" height="29" rx="2" fill="#66D575"/>
+<rect x="151" y="60.955" width="29" height="29" rx="2" fill="#66D575"/>
+<rect x="180" y="60.955" width="29" height="29" rx="2" fill="#66D575"/>
+<rect x="209" y="60.955" width="29" height="29" rx="2" fill="#66D575"/>
+<rect x="238" y="60.955" width="29" height="29" rx="2" fill="#66D575"/>
+<rect x="267" y="60.955" width="29" height="29" rx="2" fill="#66D575"/>
+<path d="M35 31.955V118.955" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M64 31.955V118.955" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M93 31.955V118.955" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M122 31.955V118.955" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M151 31.955V118.955" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M180 31.955V118.955" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M209 31.955V118.955" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M238 31.955V118.955" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M267 31.955V118.955" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M296 31.955V118.955" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M325 31.955V118.955" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M35 31.955H325" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M35 60.955H325" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M35 89.955H325" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M35 118.955H325" stroke="#B3B3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M80 75.455L280 75.455M268.686 86.769L280 75.455L268.686 64.141" stroke="#757575" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="64" cy="75.455" r="8" fill="#1E1E1E" stroke="#242424" stroke-width="4" stroke-linecap="round"/>
+<circle cx="296" cy="75.455" r="8" fill="#1E1E1E" stroke="#242424" stroke-width="4" stroke-linecap="round"/>
+<rect x="149" y="96" width="58.88" height="19" rx="3" fill="white"/>
+<text fill="#F849C1" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" letter-spacing="-0.011em"><tspan x="153" y="110">inside</tspan></text>
+<text fill="#3DADFF" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" letter-spacing="-0.011em"><tspan x="142" y="25.5469">outside</tspan></text>
+<text fill="#1E1E1E" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" font-weight="bold" letter-spacing="-0.011em"><tspan x="55" y="25.5469">p1</tspan></text>
+<text fill="#1E1E1E" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="16" font-weight="bold" letter-spacing="-0.011em"><tspan x="287" y="25.5469">p2</tspan></text>
+<text fill="#9E9E9E" font-family="Arial" font-size="10" text-anchor="end"><tspan x="32" y="28.955">0,0</tspan></text>
+<text fill="#9E9E9E" font-family="Arial" font-size="11"><tspan x="8" y="131">AddLine({ 1,1.5f }, { 9,1.5f }, col)</tspan></text>
+<text fill="#9E9E9E" font-family="Arial" font-size="11"><tspan x="8" y="144">== AddLineH(1, 9, 1, col)</tspan></text>
+</svg>
