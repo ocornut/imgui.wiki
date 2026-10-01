@@ -520,7 +520,7 @@ For example, then the stroke position is inside, the stroke will be crips as lon
 </details>
 
 <details>
-<summary><b>🚧 Changes in version 1.93.0</b></summary>
+<summary><b>🚧 Changes in version 1.93.0:</b></summary>
 <BR>The algorithm to render lines got overhauled.
 
 ![Polyline 0](drawlist/polyline_1.svg)
@@ -548,7 +548,7 @@ Shapes that do not have very sharp corners, can use `ImDrawFlags_JoinMiter` draw
 > Open collapsed block below for a detailed list of changes and how to update.
 
 <details>
-<summary><b>🚧 Changes in version 1.93.0</b></summary>
+<summary><b>🚧 Changes in version 1.93.0:</b></summary>
 
 `PathFillConvex()` was improved to handle input geometry more robustly.
 
@@ -594,13 +594,11 @@ The default segment count is **0** (automatic based on error tolerance), and def
 
 ## Images and Gradients
 
-### `AddImageRounded(tex_ref, p_min, p_max, uv_min, uv_max, col, rounding, flags)`
-
-Draws rectangle filled with image **ref_ref** from **p_min** (top-left) to **p_max** ( bottom-right), with specified input image UV-coordinates, color, and rounding.
-
 ----
 
 ### `AddImage(tex_ref, p_min, p_max, uv_min, uv_max, col)`
+
+![Image](drawlist/image_basics.svg)
 
 Draws rectangle filled with image **ref_ref** from **p_min** (top-left) to **p_max** ( bottom-right), with specified input image UV-coordinates, and color.
 
@@ -610,7 +608,17 @@ Note: The method renders the image without anti-aliasing.
 
 ----
 
+### `AddImageRounded(tex_ref, p_min, p_max, uv_min, uv_max, col, rounding, flags)`
+
+![Image rounded](drawlist/image_rounded_basics.svg)
+
+Draws rectangle filled with image **ref_ref** from **p_min** (top-left) to **p_max** ( bottom-right), with specified input image UV-coordinates, color, and rounding.
+
+----
+
 ### `AddImageQuad(tex_ref, p1, p2, p3, p4, uv1, uv2, uv3, uv4, col)`
+
+![Image quad](drawlist/image_quad_basics.svg)
 
 Draws quad (4 cornered polygon) filled with image **ref_ref** described by **p1**, **p2**, **p3**, **p4**, with specified input image UV-coordinates, and color.
 
@@ -621,6 +629,8 @@ Note: The method renders the image without anti-aliasing.
 ----
 
 ### `AddRectFilledMultiColor(p_min, p_max, col_upr_left, col_upr_right, col_bot_right, col_bot_left)`
+
+![Rect filled multi-color](drawlist/rect_filled_multicolor_basics.svg)
 
 Draws filled multi-colored rectangle **p_min** (top-left) to **p_max** ( bottom-right), with specified specified colors.
 
