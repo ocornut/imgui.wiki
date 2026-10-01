@@ -288,6 +288,10 @@ More legacy Node Editors and notes at [#306](https://github.com/ocornut/imgui/is
 <BR> [github/tpecholt/imrad](https://github.com/tpecholt/imrad)
 <BR> ![](https://github.com/user-attachments/assets/342a4300-7d5d-4674-bcbb-706f08218b9c)
 
+**SwiftGUI** (2026)
+<BR> _Declarative UI framework bringing SwiftUI syntax to Dear ImGui - build beautiful cross-platform tools and editors with Swift 5.9+_
+<BR> [github.com/erickjung/SwiftGUI](https://github.com/erickjung/SwiftGUI)
+
 **ImStudio** (2021-2022)
 <BR> [github/Raais/ImStudio](https://github.com/Raais/ImStudio), [web app](https://raais.github.io/ImStudio/)
 <BR>![](https://user-images.githubusercontent.com/8225057/230587695-ed9d5e0c-8085-4a00-96f5-acc0f4e49742.png)
