@@ -54,6 +54,8 @@ These flags are used to position the stroke relative to the path of the shape. T
 - **ImDrawFlags_StrokeOutside**: stroke is expanded left of the path
 - **ImDrawFlags_StrokeLegacy**: stroke position mimicks the old API behavior (may differ per function)
 
+![Stroke positions](drawlist/stroke_pos_all.svg)
+
 ### Default Stroke Position
 
 In order to keep the common use intuitive to use (and to help with the migration from pre 1.93 API), the default stroke position is different for the two groups of shapes.
@@ -65,8 +67,6 @@ In order to keep the common use intuitive to use (and to help with the migration
 <br>The default stroke position is **StrokeCenter**.
 
 The Default Stroke Position may be overidden by passing one of the dedicated `ImDrawFlags` value to any function.
-
-![Stroke positions](drawlist/stroke_pos_all.svg)
 
 ## Stroke Options
 
