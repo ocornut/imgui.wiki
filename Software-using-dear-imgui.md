@@ -491,6 +491,7 @@ Help us complete this list!
 | App | MCUViewer | | | [homepage](https://mcuviewer.com/) / [videos](https://github.com/ocornut/imgui/issues/8333#issuecomment-2802434726)
 | App | Meta XR Simulator | Meta | | [homepage](https://developer.oculus.com/downloads/package/meta-xr-simulator)
 | App | Meta Quest | Meta | | | 
+| Lib | Metavision SDK | Prophesee | | | [ref](https://docs.prophesee.ai/stable/open_source_licenses.html)
 | Emu | MAME (alternate debugger) | | | [homepage](http://mamedev.org/) / [shot](https://github.com/ocornut/imgui/issues/539#issuecomment-211326923)
 | App | MemDBG | @seregonwar | | [github](https://github.com/seregonwar/MemDBG/) / [shots](https://github.com/ocornut/imgui/issues/9342#issuecomment-4753044899)
 | App | MeshInspector | AMV Consulting | | [homepage](https://meshinspector.com/) / [github](https://github.com/MeshInspector/MeshLib) / [shots](https://github.com/ocornut/imgui/issues/9484#issuecomment-5950284729)
