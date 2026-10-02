@@ -87,6 +87,7 @@ Help us complete this list!
 | Game | Deathloop | **Arkane Studios** | | [homepage](https://bethesda.net/fr/game/deathloop)
 | Game | Deformers | Ready at Dawn | | [homepage](https://www.deformers.com/)
 | Game | Delores: A Thimbleweed Park Mini Adventure | Terrible ToyBox | | [steam](https://store.steampowered.com/app/1305720/Delores_A_Thimbleweed_Park_MiniAdventure/)
+| Game | Dememtium: The Ward | Atooi | | |
 | Game | Demidoff Corp | | | [steam](https://store.steampowered.com/app/5089550/Demidoff_Corp/)
 | Game | Delta Force | Team Jade | | |
 | Game | Devil Daggers | Sorath | | [homepage](http://devildaggers.com/) / [steam](https://store.steampowered.com/app/422970/Devil_Daggers/)
