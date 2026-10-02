@@ -299,6 +299,7 @@ Help us complete this list!
 | Game | Victory Heat Rally | Skydevilpalm | | [steam](https://store.steampowered.com/app/1594060/Victory_Heat_Rally/)
 | Game | Voxile | VoxRay Games | | [steam](https://store.steampowered.com/app/2283580/Voxile/)
 | Game | V-Rally 4 | **Kylotonn** | 💛 | 
+| Game | Vket Cloud | Hikky | | |
 | Game | VRMONLINE-NX | | | [homepage](https://vrmcloud.net/nx/beta) 
 | Game | Warcana | 1000 Orks | | [steam](https://store.steampowered.com/app/2022930/WARCANA/)
 | Game | Warcraft III: Reforged | **Blizzard** | 💛 | [homepage](https://playwarcraft3.com)
