@@ -46,6 +46,7 @@ Help us complete this list!
 | Game | Avoyd | **Enkisoftware** | 💛 | [homepage](https://www.enkisoftware.com) / [shot](https://github.com/ocornut/imgui/issues/707#issuecomment-226993714)
 | Game | AV-Racer | | | [steam](https://store.steampowered.com/app/1978850/AVRacer/)
 | Game | Azure Striker Gunvolt | INTI Creates | | [homepage](http://gunvolt.com/en/) / [shot](https://user-images.githubusercontent.com/8225057/225102441-f0b1a97b-4acd-484b-bdf4-8749685bd389.png)
+| Game | Banjo-Kazooie/-Tooie (Evercade) | | | [ref](https://evercade.co.uk/rare-collection-oss)
 | Game | Barbearian | Gimblll | | [homepage](http://www.gimblll.com/barbearian/) / [shot](https://user-images.githubusercontent.com/8225057/45208439-deeb6580-b28a-11e8-8e65-bcc93254e515.png)
 | Game | BeamNG.drive | **BeamNG** | 💛 | [homepage](https://www.beamng.com) / [steam](https://store.steampowered.com/app/284160/BeamNGdrive/)
 | Game | Beatblock | BubbleTabby | | [steam](https://store.steampowered.com/app/3045200/Beatblock/)
