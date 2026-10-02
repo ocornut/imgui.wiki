@@ -491,6 +491,7 @@ Help us complete this list!
 | App | Meta Quest | Meta | | | 
 | Emu | MAME (alternate debugger) | | | [homepage](http://mamedev.org/) / [shot](https://github.com/ocornut/imgui/issues/539#issuecomment-211326923)
 | App | MemDBG | @seregonwar | | [github](https://github.com/seregonwar/MemDBG/) / [shots](https://github.com/ocornut/imgui/issues/9342#issuecomment-4753044899)
+| App | MeshInspector | AMV Consulting | | [homepage](https://meshinspector.com/) / [github](https://github.com/MeshInspector/MeshLib) / [shots](https://github.com/ocornut/imgui/issues/9484#issuecomment-5950284729)
 | Emu | MetalNES | @iaddis | | [github](https://github.com/iaddis/metalnes)
 | App | Milton | | | [homepage](https://www.miltonpaint.com/)
 | App | mindmap | | | [github](https://github.com/azula1A89/mindmap) / [shots](https://github.com/ocornut/imgui/issues/8333#issuecomment-2615011919)
@@ -580,6 +581,7 @@ Help us complete this list!
 | App | SHADERed | | | [homepage](https://shadered.org)
 | App | Slic3r Prusa Edition | Prusa Research | | [github](https://github.com/prusa3d/Slic3r)
 | App | SmartPeak2 | | | [github](https://github.com/dmccloskey/SmartPeak2)
+| App | SmileInspector | AMV Consulting | | [homepage](https://smileinspector.io/) / [shots](https://github.com/ocornut/imgui/issues/9484#issuecomment-5950284729)
 | App | SOFA | | | [homepage](https://www.sofa-framework.org/), [shot](https://github.com/ocornut/imgui/issues/8649#issuecomment-3134720625)
 | App | SoFiSTiK BIM | SoFiSTiK | | [homepage](https://www.sofistik.com/en/) / [shots](https://github.com/ocornut/imgui/issues/9484#issuecomment-5036078661)
 | App | SoShade | @aiekick | | [shot](https://twitter.com/aiekick/status/915133246157008896)
