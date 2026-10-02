@@ -384,8 +384,7 @@ Help us complete this list!
 | App | Desktop+ OpenVR Overlay | @elvissteinjr | | [github](https://github.com/elvissteinjr/DesktopPlus) / [shot](https://raw.githubusercontent.com/elvissteinjr/DesktopPlus/master/docs/screenshot.jpg)
 | Engine | Detis Engine | Detis Softworks | | [info](https://www.moddb.com/engines/detis-engine) 
 | Engine | DiligentEngine | | | [github](https://github.com/DiligentGraphics/DiligentEngine)
-| Engine | Spartan Engine | @PanosK92 | | [github](https://github.com/PanosK92/SpartanEngine) / [shot](https://raw.githubusercontent.com/PanosK92/SpartanEngine/master/.github/images/screenshot-v0.3_preview4.jpg)
-| Plugins | KXStudio / DISTRHO Ildaeil | | | [github](https://github.com/DISTRHO/Ildaeil/tree/v1.0#screenshots)
+| Lib | DriveWorks SDK | NVIDIA | | |
 | App | Duckstation | | | [github](https://github.com/stenzek/duckstation)
 | Emu | Dolphin Emulator | | | [homepage](https://dolphin-emu.org) / [patch note](https://dolphin-emu.org/blog/2019/02/01/dolphin-progress-report-dec-2018-and-jan-2019/)
 | App | Downhole Imaging Technology | | | [homepage](https://darkvisiontech.com/)
@@ -468,6 +467,7 @@ Help us complete this list!
 | Engine | Kit Framework | | 💛 | [shot](https://github.com/ocornut/imgui/issues/539#issuecomment-226131049)
 | App | kkpView | @ConspiracyHu | | [github](https://github.com/ConspiracyHu/kkpView-public)
 | App | Kolosal AI | Genta Technology | | [github](https://github.com/Genta-Technology/Kolosal)
+| Plugins | KXStudio / DISTRHO Ildaeil | | | [github](https://github.com/DISTRHO/Ildaeil/tree/v1.0#screenshots)
 | App | LabSound GraphToy | @meshula | | [github](https://github.com/LabSound/LabSoundGraphToy)
 | App | Lasir270 | Rekrom Optoelektronik | | [homepage](https://rekrom.com/) |
 | App | ledSynthMaster | @olekristensen | | [github](https://github.com/olekristensen/ledSynthMaster) / [shot](https://github.com/ocornut/imgui/issues/539#issuecomment-233914952)
@@ -593,6 +593,7 @@ Help us complete this list!
 | App | SpecialK Modding System | | | [shot](https://github.com/ocornut/imgui/issues/973#issuecomment-295128588)
 | App | Spectrum Analyser | | | [homepage](https://colourclash.co.uk/spectrum-analyser/)
 | Lib | Speedtree Runtime SDK | | |
+| Engine | Spartan Engine | @PanosK92 | | [github](https://github.com/PanosK92/SpartanEngine) / [shot](https://raw.githubusercontent.com/PanosK92/SpartanEngine/master/.github/images/screenshot-v0.3_preview4.jpg)
 | App | Speljongen | | | [github](https://github.com/fallahn/speljongen) / [video](https://twitter.com/TrederiaGames/status/1010566791062605824)
 | App | SpiritCalc | | | [github](https://github.com/ShrewdSpirit/SpiritCalc)
 | App | Splash | | | [homepage](https://github.com/paperManu/splash/wiki) / [shot](https://github.com/ocornut/imgui/issues/539#issuecomment-192671061)
