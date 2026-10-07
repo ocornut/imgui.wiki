@@ -3,6 +3,8 @@
 ⚠️ This documentation is valid for 1.93.0+ which will implement several ImDrawList improvements. The code is available for testing in the [features/drawlist_193](https://github.com/ocornut/imgui/tree/features/drawlist_193) branch. Some features and aspects of this document may not be valid for <1.93.0.
 <BR>🧵 Discussion thread: [#9504](https://github.com/ocornut/imgui/issues/9504). Please open new issues to diagnose your problems!
 
+**Also see: [[Interactive ImDrawList 1.93 Testbed|https://www.dearimgui.com/docs/drawlist_v193/]]!**
+
 Related: [[Pixel Perfect Anti-aliased Rendering|Pixel-Perfect-Rendering]] and [[How Anti-aliased Polyline Rendering is Implemented|Polyline-Rendering]] guides.
 
 ## Overview
