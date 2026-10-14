@@ -386,6 +386,7 @@ Help us complete this list!
 | App | DearSQL | | | [github](https://github.com/dunkbing/dearsql)
 | App | Decaf | | | [github](https://github.com/decaf-emu/decaf-emu)
 | App | DefleMask | Leonardo Demartino | | [homepage](http://www.deflemask.com/) / [ios](https://itunes.apple.com/app/deflemask/id1390797126) / [android](https://play.google.com/store/apps/details?id=com.deflemask.mobile)
+| App | Deluxe Pixel | | | [homepage](https://kage.games/dpixel)
 | App | Desktop+ OpenVR Overlay | @elvissteinjr | | [github](https://github.com/elvissteinjr/DesktopPlus) / [shot](https://raw.githubusercontent.com/elvissteinjr/DesktopPlus/master/docs/screenshot.jpg)
 | Engine | Detis Engine | Detis Softworks | | [info](https://www.moddb.com/engines/detis-engine) 
 | Engine | DiligentEngine | | | [github](https://github.com/DiligentGraphics/DiligentEngine)
