@@ -356,6 +356,10 @@ More legacy Node Editors and notes at [#306](https://github.com/ocornut/imgui/is
 <BR> [github/ggerganov/imgui-ws](https://github.com/ggerganov/imgui-ws)
 <BR> ![](https://user-images.githubusercontent.com/1193295/103754230-62105800-500c-11eb-9540-8dc7b6ad59c9.png)
 
+**WebRemoteImgui**: A lightweight, high-performance C++ library that brings Dear ImGui to the web. It executes all application logic on the server and streams the UI to any modern web browser using WebGL, while piping user interactions back in real-time. (2026)
+<BR> [github/ValentineShilov/webremoteimgui](https://github.com/ValentineShilov/webremoteimgui)
+<BR> <img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/aa03e75d-88bd-4cf2-90e8-32e1e60badc6" />
+
 **ImGui_WS**: Unreal ImGui_WS plugin provides the ability to display debugging information from the unreal engine on remote web pages and also supports packaged games. (2024)
 <BR> [github/Eragon-Brisingr/ImGui_WS](https://github.com/Eragon-Brisingr/ImGui_WS)
 
