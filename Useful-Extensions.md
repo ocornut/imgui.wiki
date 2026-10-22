@@ -212,7 +212,11 @@ More legacy Node Editors and notes at [#306](https://github.com/ocornut/imgui/is
 <BR> [github/mekhontsev/imgui_md](https://github.com/mekhontsev/imgui_md)
 <BR> ![](https://user-images.githubusercontent.com/8225057/113867323-b0b9c380-97ae-11eb-9b8d-5a0583ccebed.png)
 
-**ImHTML: Render HTML in ImGui (using litehtml) (2025)
+**imgui_rich_md**: Rich Markdown for Dear ImGui (C++ and Python): text you can select and search, tables, code, images, LaTeX math and Mermaid diagrams, rendered in your ImGui windows, mixed with your widgets (2026)
+<BR> [github/pthom/imgui_rich_md](https://github.com/pthom/imgui_rich_md)
+<BR> <img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/66568ef8-b019-4353-8688-acd047cdc59d" />
+
+**ImHTML**: Render HTML in ImGui (using litehtml) (2025)
 <BR> [github.com/BigJk/ImHTML](https://github.com/BigJk/ImHTML)
 
 **UntitledImGuiTextUtils**: small utility functions to make marking down text in ImGui easier (2023-2024)
