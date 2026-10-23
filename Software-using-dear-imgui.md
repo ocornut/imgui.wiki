@@ -62,6 +62,7 @@ Help us complete this list!
 | Game | Brigador Killers | **Stellar Jockeys** | 💛 | [steam](https://store.steampowered.com/app/903930/Brigador_Killers/) / [shots](https://store.steampowered.com/news/app/903930/view/3712700495650530761)
 | Game | Burning Knight | Rexcellent Games | | [steam](https://store.steampowered.com/app/851150/Burning_Knight/)
 | Game | Call of Duty Black Ops Cold War | Treyarch | | [tech talk](https://research.activision.com/publications/2021/10/shadows-of-cold-war--a-scalable-approach-to-shadowing) / [shots](https://github.com/ocornut/imgui/issues/4451#issuecomment-1025179064)
+| Game | Call of Duty: Modern Warfare 4 | Infinity Ward | | [video](https://www.youtube.com/watch?v=VVSw3qgy3Nc)
 | Game | Castlevania: Belmont's Curse | Evil Empire | | [homepage](https://www.konami.com/games/castlevania/belmonts_curse)
 | Game | Chessplosion | | | [steam](https://store.steampowered.com/app/1571220/Chessplosion/)
 | Game | Chef & Friends: Recipe for success | Mytona | | [shot](https://github.com/user-attachments/assets/e19ab233-3b6e-457f-a5d3-465b5e1094c5)
