@@ -455,6 +455,7 @@ Help us complete this list!
 | App | ImPlay Media Player | @tsl0922 | | [github](https://github.com/tsl0922/ImPlay)
 | App | IMX HSV SDK | | | [ref](https://www.macnica.co.jp/business/semiconductor/manufacturers/d46d52bee416f49ef840e92e875642ae_9.pdf)
 | App | Inochi2D | @LunaTheFoxgirl | | [github](https://github.com/Inochi2D/inochi2d) / [shot](https://user-images.githubusercontent.com/7032834/122651408-ec6ef300-d138-11eb-93f6-af216aa32aa8.png)
+| App | ImGui Hydra Editor | | | [github](https://github.com/raph080/ImGuiHydraEditor)
 | App | ImMidiMapper | @GitBruno | | [github](https://github.com/GitBruno/ImMidiMapper)
 | App | Imogen | @CedricGuillemet | | [github](https://github.com/CedricGuillemet/Imogen)
 | Engine | Impeller  | Fluter | | [github](https://github.com/flutter/flutter/tree/master/engine/src/flutter/impeller)
@@ -645,6 +646,7 @@ Help us complete this list!
 | App | Unknown software | Future Facilities | | [licence](https://www.futurefacilities.com/LicenseAgreement/ThirdParty/)
 | App | Unknown software | Rovio | | [licence](https://www.rovio.com/oss/license/imgui)
 | App | uscope / μscope | | | [github](https://github.com/jcalabro/uscope)
+| App | usdtweak | || [github](https://github.com/cpichard/usdtweak) / [video](https://github.com/ocornut/imgui/issues/9484#issuecomment-6440578111)
 | App | VBS4 | OneArc | | |
 | App | VBS Blue IG | OneArc | | |
 | App | vdb | | | [homepage](https://lightbits.github.io/vdb/) / [gallery](https://github.com/lightbits/vdb/blob/master/gallery.md)
