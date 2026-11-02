@@ -52,13 +52,13 @@ You can support continued development and maintenance with one-off or recurring 
 - **[G3Dvu](https://www.g3dvu.com)**
 - **[OTOY](https://www.otoy.com/)**
 - **[Tanius Technology](http://www.tanius.com)**
-- [Adobe](https://www.adobe.com/products/substance3d/apps/modeler.html)
 - [Asobo Studio](https://www.asobostudio.com)
 - [id Software](https://www.idsoftware.com)
 - [Lucid Games](https://www.lucidgames.co.uk)
 - [Planestate Software](http://www.plane9.com)
 - [RocketWerkz](https://rocketwerkz.com/)
 - [Techland](https://techland.net/)
+- Adobe
 - Aras Pranckevičius
 - Arkane Lyon
 - Avalanche Studios Group
