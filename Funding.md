@@ -58,6 +58,7 @@ You can support continued development and maintenance with one-off or recurring 
 - [Lucid Games](https://www.lucidgames.co.uk)
 - [Planestate Software](http://www.plane9.com)
 - [RocketWerkz](https://rocketwerkz.com/)
+- [Techland](https://techland.net/)
 - Aras Pranckevičius
 - Arkane Lyon
 - Avalanche Studios Group
