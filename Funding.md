@@ -51,7 +51,6 @@ You can support continued development and maintenance with one-off or recurring 
 **Chocolate sponsors**
 - **[G3Dvu](https://www.g3dvu.com)**
 - **[OTOY](https://www.otoy.com/)**
-- **[Tanius Technology](http://www.tanius.com)**
 - [Asobo Studio](https://www.asobostudio.com)
 - [id Software](https://www.idsoftware.com)
 - [Lucid Games](https://www.lucidgames.co.uk)
@@ -68,6 +67,7 @@ You can support continued development and maintenance with one-off or recurring 
 - MachineGames
 - Pocketwatch Games
 - RAD Game Tools
+- Tanius Technology
 
 **Salty-caramel sponsors**
 - [Artifex Mundi](https://www.artifexmundi.com/)
