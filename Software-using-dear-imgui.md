@@ -226,6 +226,7 @@ Help us complete this list!
 | Game | Pokémon: Let's Go, Pikachu! / Eevee! | Game Freak/ Nintendo | | [homepage](https://pokemonletsgo.pokemon.com/) / [shot 1](https://user-images.githubusercontent.com/8225057/51388476-d274f480-1b29-11e9-9573-f5986f3833dc.jpg) [2](https://user-images.githubusercontent.com/8225057/51388479-d4d74e80-1b29-11e9-8368-8ccbc09b6f25.jpg)
 | Game | Pokémon Sword and Shield | Game Freak / Nintendo | | [shots](https://github.com/ocornut/imgui/issues/3488#issuecomment-714048146)
 | Game | Pokémon Scarlet and Violet | Game Freak / Nintendo | | [homepage](https://scarletviolet.pokemon.com/en-us/)
+| Game | Pool of Radiance: Ruins of.. (Remaster) | SNEG | | [blog](https://80.lv/articles/this-forgotten-classic-d-d-rpg-was-revived-without-source-code-or-tools)
 | Game | Portal with RTX | Lightspeed Studios / NVIDIA | | [homepage](https://www.nvidia.com/en-us/geforce/campaigns/play-portal-with-rtx/) / [shot](https://user-images.githubusercontent.com/278957/206586315-2f8a8f80-b468-4236-a510-453e6a63d77d.png)
 | Game | Portal: Revolution | Second Face Software | | [steam](https://store.steampowered.com/app/601360/Portal_Revolution)
 | Game | Prince of Persia: The Lost Crown | **Ubisoft** | |
