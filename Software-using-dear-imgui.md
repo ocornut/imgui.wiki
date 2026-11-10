@@ -414,6 +414,7 @@ Help us complete this list!
 | App | Fluid FX | CodeManua | | [homepage](https://codemanu.itch.io/fluid-fx)
 | App | ftpd | @mtheall | | [github](https://github.com/mtheall/ftpd/)
 | App | Furnace (chiptune tracker) | @tildearrow | | [github](https://github.com/tildearrow/furnace) / [shot](https://github.com/ocornut/imgui/assets/8225057/bee9c9e8-04ae-4ba7-8264-3103ddd99a15)
+| App | FXCanvas | | | [homepage](https://fxc.studio/) / [shot](https://github.com/ocornut/imgui/issues/9484#issuecomment-6672201834)
 | Emu | Gearboy | @drhelius | | [github](https://github.com/drhelius/Gearboy)
 | Emu | Gearcoleco | @drhelius | | [github](https://github.com/drhelius/Gearcoleco)
 | Emu | Geargrafx | @drhelius | | [github](https://github.com/drhelius/Geargrafx)
