@@ -587,7 +587,7 @@ Legacy (pre-2018) docking extensions/snippets:
 <BR> [issue #434](https://github.com/ocornut/imgui/issues/434)
 <BR> ![](https://user-images.githubusercontent.com/1193295/96875448-82059600-1477-11eb-93be-db904ae920a8.png)
 
-**imgui-hotbox**: A hotbox with marking menus for Dear ImGui applications, inspired by the hotbox in Autodesk® Maya®
+**imgui-hotbox**: A hotbox with marking menus for Dear ImGui applications, inspired by the hotbox in Autodesk® Maya® (2026)
 <BR> [github/lateshift/imgui-hotbox](https://github.com/lateshift/imgui-hotbox)
 <BR> <img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/d60c9a62-9762-4361-a5b5-1685928b38c2" />
 
