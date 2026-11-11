@@ -49,6 +49,7 @@ Now on to the list...
 - **ImGui.NET**: An ImGui wrapper for .NET Core <br>https://github.com/mellinoe/ImGui.NET
 - **DearImGui**: imgui + implot for .NET + a controller for OpenGL (OpenTK) <br> https://github.com/aybe/DearImGui
 - **Hexa.NET.ImGui**: A .NET wrapper for the Dear ImGui.<br>https://github.com/HexaEngine/Hexa.NET.ImGui
+- **ImGui4NET**: Bare-metal .NET bindings for Dear ImGui<br>https://github.com/StArraySharp/ImGui4NET
 
 ### C++17
 
