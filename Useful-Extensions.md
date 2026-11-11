@@ -587,6 +587,10 @@ Legacy (pre-2018) docking extensions/snippets:
 <BR> [issue #434](https://github.com/ocornut/imgui/issues/434)
 <BR> ![](https://user-images.githubusercontent.com/1193295/96875448-82059600-1477-11eb-93be-db904ae920a8.png)
 
+**imgui-hotbox**: A hotbox with marking menus for Dear ImGui applications, inspired by the hotbox in Autodesk® Maya®
+<BR> [github/lateshift/imgui-hotbox](https://github.com/lateshift/imgui-hotbox)
+<BR> <img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/d60c9a62-9762-4361-a5b5-1685928b38c2" />
+
 **nnview**: a neural network viewer
 <BR> [github/lighttransport/nnview](https://github.com/lighttransport/nnview)
 <BR> ![](https://user-images.githubusercontent.com/1193295/96875679-ca24b880-1477-11eb-8d4c-022166c8a427.png)
