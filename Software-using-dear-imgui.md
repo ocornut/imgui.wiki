@@ -481,6 +481,7 @@ Help us complete this list!
 | Plugins | KXStudio / DISTRHO Ildaeil | | | [github](https://github.com/DISTRHO/Ildaeil/tree/v1.0#screenshots)
 | App | LabSound GraphToy | @meshula | | [github](https://github.com/LabSound/LabSoundGraphToy)
 | App | Lasir270 | Rekrom Optoelektronik | | [homepage](https://rekrom.com/) |
+| App | larperCord | | [github](https://github.com/RshaCuDeVidro/larperCord)
 | App | ledSynthMaster | @olekristensen | | [github](https://github.com/olekristensen/ledSynthMaster) / [shot](https://github.com/ocornut/imgui/issues/539#issuecomment-233914952)
 | App | Liberation (Laser) | | | [homepage](https://liberationlaser.com/) / [shot, video](https://github.com/ocornut/imgui/issues/9342#issuecomment-4631840418)
 | Lib | Libigl | | | [github](https://github.com/libigl/libigl)
