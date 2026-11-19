@@ -257,6 +257,7 @@ Help us complete this list!
 | Game | Skull and Bones | Ubisoft | | [homepage](https://www.ubisoft.com/en-us/game/skull-and-bones)
 | Game | Sky: Children of the Light | thatgamecompany | | [steam](https://store.steampowered.com/app/2325290/Sky_Children_of_the_Light/)
 | Game | Slitterhead | Bokeh Game Studio | | | [video](https://www.youtube.com/watch?t=136&v=zM3M3jTEAZM&feature=youtu.be)
+| Game | Slyvek | | | [shots](https://github.com/ocornut/imgui/issues/9484#issuecomment-7012924018)
 | Game | SNES Classic Mini | Nintendo | | [shot](https://user-images.githubusercontent.com/8225057/31039823-4aef87e2-a581-11e7-8329-077f5ded258d.jpg)
 | Game | SpaceBourne 2 | Burak Dabak | | [steam](https://store.steampowered.com/app/1646850/SpaceBourne_2/)
 | Game | Squarium | | | [homepage](https://bartveldstra.com/game/squarium/) / [android](https://play.google.com/store/apps/details?id=nl.ghostweb.Squarium)
