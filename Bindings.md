@@ -349,6 +349,7 @@ Main repository include examples for DirectX9, DirectX10, DirectX11, DirectX12, 
   - yCatDev's fork: https://github.com/yCatDev/uimgui-extended (2026+)
 - **dear-imgui-unity**: https://github.com/realgamessoftware/dear-imgui-unity (2020-2024)
 - **ImGuiUnityEditor**: https://github.com/Skaidd/ImGuiUnityEditor (2025)
+- **fugui**: https://github.com/Keksls/fugui (2026)
 
 ### Unreal Engine
 
