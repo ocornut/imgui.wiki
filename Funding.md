@@ -32,21 +32,14 @@ For any of the above, please e-mail _omar AT discohello dot com_ to get started!
 
 You can support continued development and maintenance with one-off or recurring donations [here](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=WGHNC6MBFLZ2S). In the event that you are an individual and wish to make an unusually large contribution, please e-mail beforehand to discuss more optimal ways to do it. 
 
-### Past and present supporters
-
-(Recent years supporters with links)
-
-**Platinum-chocolate sponsors**
-- **Blizzard**
+### Present / Recent years supporters
 
 **Double-chocolate sponsors**
-- [Supercell](http://www.supercell.com)
-- [Riot Games](http://www.riotgames.com)
-- [Valve](https://www.valvesoftware.com)
-- [Scorewarrior](https://scwr.gg/imgui)
 - [BeamNG](https://www.beamng.com)
-- NVIDIA
-- Ubisoft
+- [Riot Games](http://www.riotgames.com)
+- [Scorewarrior](https://scwr.gg/imgui)
+- [Supercell](http://www.supercell.com)
+- [Valve](https://www.valvesoftware.com)
 
 **Chocolate sponsors**
 - **[G3Dvu](https://www.g3dvu.com)**
@@ -57,6 +50,29 @@ You can support continued development and maintenance with one-off or recurring 
 - [Planestate Software](http://www.plane9.com)
 - [RocketWerkz](https://rocketwerkz.com/)
 - [Techland](https://techland.net/)
+
+**Salty-caramel sponsors**
+- [Artifex Mundi](https://www.artifexmundi.com/)
+- [Remedy Entertainment](https://www.remedygames.com)
+- [SCS Software](https://www.scssoft.com)
+- [Sofistik](https://www.sofistik.com/en/company/about-us)
+- [Thatgamecompany](https://thatgamecompany.com/)
+- [Mobigame](https://www.mobigame.net)
+- [Passtech Games](https://www.passtechgames.com/)
+- [River End Games](https://riverendgames.com/)
+- [Tuxedo Labs](https://www.tuxedolabs.com/)
+- [Vector Unit](https://www.vectorunit.com)
+
+### Past supporters
+
+**Double-chocolate sponsors**
+
+- **Blizzard**
+- NVIDIA
+- Ubisoft
+
+**Chocolate sponsors**
+
 - Adobe
 - Aras Pranckevičius
 - Arkane Lyon
@@ -70,16 +86,7 @@ You can support continued development and maintenance with one-off or recurring 
 - Tanius Technology
 
 **Salty-caramel sponsors**
-- [Artifex Mundi](https://www.artifexmundi.com/)
-- [Remedy Entertainment](https://www.remedygames.com)
-- [SCS Software](https://www.scssoft.com)
-- [Sofistik](https://www.sofistik.com/en/company/about-us)
-- [Thatgamecompany](https://thatgamecompany.com/)
-- [Mobigame](https://www.mobigame.net)
-- [Passtech Games](https://www.passtechgames.com/)
-- [River End Games](https://riverendgames.com/)
-- [Tuxedo Labs](https://www.tuxedolabs.com/)
-- [Vector Unit](https://www.vectorunit.com)
+
 - Austin R&D
 - Dirk Gregorius
 - Dotemu
