@@ -63,6 +63,8 @@ You can support continued development and maintenance with one-off or recurring 
 - [Tuxedo Labs](https://www.tuxedolabs.com/)
 - [Vector Unit](https://www.vectorunit.com)
 
+Support longevity contributes to climbing the ladder.
+
 ### Past supporters
 
 **Double-chocolate sponsors**
