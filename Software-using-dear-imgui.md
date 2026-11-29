@@ -30,6 +30,7 @@ Help us complete this list!
 | Game | Agents of Mayhem | Volition | | [homepage](https://www.aomthegame.com/)
 | Game | Alan Wake 2 | **Remedy Entertainment** | 💛 | [shots](https://github.com/ocornut/imgui/issues/6478#issuecomment-1706218873)
 | Game | Apex Legends | EA | | [homepage](https://www.ea.com/games/apex-legends)
+| Game | Appulse | Le Rado | | [steam](https://store.steampowered.com/app/3498700/Appulse/)
 | Game | A Plague Tale: Requiem | **Asobo** | 💛 | [homepage](https://www.focus-entmt.com/en/games/a-plague-tale-requiem)
 | Game | American Truck Simulator | **SCS Software** | 💛 | [steam](https://store.steampowered.com/app/270880/American_Truck_Simulator/)
 | Game | Arcane Worlds | Ranmantaru Games | | [steam](http://steamcommunity.com/app/269610) / [patch note](http://steamcommunity.com/app/269610/discussions/0/357288572127498771)
