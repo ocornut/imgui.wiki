@@ -251,6 +251,9 @@ Main repository include examples for DirectX9, DirectX10, DirectX11, DirectX12, 
 ### GTK3 + OpenGL3
 - **imgui_impl_gtk3**: Unmerged PR: [#2032](https://github.com/ocornut/imgui/pull/2032)
 
+### HydraEngine
+- **HEImGui**: https://github.com/johmani/HEImGui
+
 ### Irrlicht Engine
 - **IrrIMGUI**: https://github.com/Armmegon/Irrlicht-ImGui
 
