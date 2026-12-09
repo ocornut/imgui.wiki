@@ -2,6 +2,14 @@ This is a rarely updated, higher-level list of intent.
 <BR>
 **Section 6 of "[10 years of Dear ImGui](https://github.com/ocornut/imgui/issues/7892)" has more details on some of those topics.**
 
+## Text/Fonts
+
+- Better text primitives (1.93.x -> 1.94.0).
+
+## Layout
+
+- Variety of low and high-level layout helpers (1.93.x -> 1.94.0).
+
 ## Viewport
 
 - Improve [Multi-Viewports](https://github.com/ocornut/imgui/wiki/Multi-Viewports) feature toward merging in Master (~2.00) ([#1542](https://github.com/ocornut/imgui/issues/1542)).
@@ -22,17 +30,10 @@ This is a rarely updated, higher-level list of intent.
 
 - Improve/rewrite [Docking](https://github.com/ocornut/imgui/wiki/Docking) toward merging in v2.00. ([#2109](https://github.com/ocornut/imgui/issues/2109))
 
-## Text/Fonts
-
-- Finish work on dynamic font and incremental atlas updates (v1.92: [#8465](https://github.com/ocornut/imgui/issues/8465)).
-- Incremental font atlas updates.
-- Rewrite better text primitives.
-
 ## Styling
 
 - Improve styling support (easier to add more colors, basic inheritance system, cache float4->ImU32 conversions).
 - Improve basic render primitives (allow for gradients, etc.).
-- Optimize basic render primitives (e.g. using 8-way texture for curved shapes, borders, circles) to reduce CPU  +vertices cost.
 
 ## Bindings
 
