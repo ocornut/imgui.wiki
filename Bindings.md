@@ -330,6 +330,7 @@ Main repository include examples for DirectX9, DirectX10, DirectX11, DirectX12, 
 - **QQuickItem (imgui-qtquick)**: OpenGL only, Qt 5+: https://github.com/alpqr/imgui-qtquick
 - **QOpenGLWindow (qtimgui)**: https://github.com/seanchas116/qtimgui
 - **QtDirect3D**: https://github.com/giladreich/QtDirect3D
+- **imguiQtui**: move existing Qt Designer forms into applications built with VulkanSceneGraph (VSG) and Dear ImGui: https://github.com/leegramling/imguiQtui
 
 ### SDL_Renderer
 - ~~**imgui_sdl**: https://github.com/Tyyppi77/imgui_sdl~~
