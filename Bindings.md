@@ -415,7 +415,7 @@ PS: DirectX11 supports a software rasterizer called `D3D_DRIVER_TYPE_WARP`.
 ### Retained Frameworks over Dear ImGui
 
 - **DearPyGui** A retained framework build over Dear ImGui<BR>https://github.com/hoffstadt/DearPyGui
-- **Omniverse Kit** <BR>https://www.nvidia.com/en-us/omniverse/
+- **NVIDIA Omniverse Kit / ovui** <BR>https://www.nvidia.com/en-us/omniverse/<BR>https://github.com/NVIDIA-Omniverse/ovui
 
 ### API wrapping
 
