@@ -45,6 +45,7 @@ You can support continued development and maintenance with one-off or recurring 
 - **[G3Dvu](https://www.g3dvu.com)**
 - **[OTOY](https://www.otoy.com/)**
 - [Asobo Studio](https://www.asobostudio.com)
+- [FreeWili](https://freewili.com/) & [Intrepid Control Systems](https://intrepidcs.com/)
 - [id Software](https://www.idsoftware.com)
 - [Lucid Games](https://www.lucidgames.co.uk)
 - [Planestate Software](http://www.plane9.com)
@@ -62,14 +63,18 @@ You can support continued development and maintenance with one-off or recurring 
 - [River End Games](https://riverendgames.com/)
 - [Tuxedo Labs](https://www.tuxedolabs.com/)
 - [Vector Unit](https://www.vectorunit.com)
+- [Yacht Club Games](https://www.yachtclubgames.com/)
 
 Support longevity contributes to climbing the ladder.
 
 ### Past supporters
 
+**Platinum-chocolate sponsors**
+
+- Blizzard
+
 **Double-chocolate sponsors**
 
-- **Blizzard**
 - NVIDIA
 - Ubisoft
 
