@@ -603,6 +603,8 @@ Help us complete this list!
 | App | SdfMesher | @aiekick | | [shot](https://twitter.com/aiekick/status/975873174930907136)
 | App | SDR++ | | | [homepage](https://sdrpp.org) / [github](https://github.com/AlexandreRouma/SDRPlusPlus)
 | Misc | SEED | EA | | [homepage](https://www.ea.com/seed) 
+| App | Sentinel | OOD Labs | | [homepage](https://ood-labs.com/download/)
+| App | Sentinel 2 | OOD Labs | |
 | App | SHADERed | | | [homepage](https://shadered.org)
 | App | Slic3r Prusa Edition | Prusa Research | | [github](https://github.com/prusa3d/Slic3r)
 | App | SmartPeak2 | | | [github](https://github.com/dmccloskey/SmartPeak2)
