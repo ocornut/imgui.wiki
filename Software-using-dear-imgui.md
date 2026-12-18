@@ -304,6 +304,7 @@ Help us complete this list!
 | Game | Tortuga - A Pirate's Tale | Gaming Minds | | [store](https://store.epicgames.com/en-US/p/tortuga-a-pirates-tale-e02635)
 | Game | Total Battle | **Scorewarrior** | 💛 | [ios](https://apps.apple.com/us/app/total-battle-war-of-empires/id1274132545) / [android](https://play.google.com/store/apps/details?id=com.totalbattle&hl=en)
 | Game | Total War: Three Kingdoms | Creative Assembly | | [steam](https://store.steampowered.com/app/779340/Total_War_THREE_KINGDOMS)
+| Game | Touch Type Tale | Pumpernickel Studio | | [steam](https://store.steampowered.com/app/909470/Touch_Type_Tale__Strategic_Typing/)
 | Game | TT Isle of Man: Ride of the Edge | **Kylotonn** | 💛 | [shots](https://github.com/ocornut/imgui/issues/1269#issuecomment-322049726)
 | Game | Unravel Two | Coldwood Interactive | | [shot](https://user-images.githubusercontent.com/8225057/41195062-e06fcb4e-6c26-11e8-9ef3-0a00c9541029.jpg)
 | Game | Victoria 3 | Paradox | | [steam](https://store.steampowered.com/app/529340/Victoria_3)
