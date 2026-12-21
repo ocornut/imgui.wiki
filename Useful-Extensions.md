@@ -296,6 +296,11 @@ More legacy Node Editors and notes at [#306](https://github.com/ocornut/imgui/is
 <BR> _Declarative UI framework bringing SwiftUI syntax to Dear ImGui - build beautiful cross-platform tools and editors with Swift 5.9+_
 <BR> [github.com/erickjung/SwiftGUI](https://github.com/erickjung/SwiftGUI)
 
+**ImGui-Studio** (2026)
+<BR> _A native visual editor and code generator for Dear ImGui. Design interfaces, preview them live, and export code for your applications._
+<BR> [github.com/OpenAPI-Lab/ImGui-Studio](https://github.com/OpenAPI-Lab/ImGui-Studio)
+<BR> <img width="500" height="250" alt="image_0fd384f17f97c7ac" src="https://github.com/user-attachments/assets/a8c5de61-09df-44c8-938c-e5f9e38e77bb" />
+
 **ImStudio** (2021-2022)
 <BR> [github/Raais/ImStudio](https://github.com/Raais/ImStudio), [web app](https://raais.github.io/ImStudio/)
 <BR>![](https://user-images.githubusercontent.com/8225057/230587695-ed9d5e0c-8085-4a00-96f5-acc0f4e49742.png)
