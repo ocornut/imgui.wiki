@@ -125,7 +125,7 @@ Help us complete this list!
 | Game | F1® 24 | Codemasters | | [steam](https://store.steampowered.com/app/2488620/F1_24)
 | Game | F1 Manager 2022 | Frontier | | [homepage](https://www.f1manager.com)
 | Game | Fallout 76 | Bethesda | | [homepage](https://fallout.bethesda.net) / [shot](https://user-images.githubusercontent.com/4228359/41322748-b9756e6e-6e78-11e8-8dfc-9a3437c1fd1a.png) 
-| Game | FIA European Truck Racing Championship | N-Racing | | |
+| Game | FIA European Truck Racing Championship | N-Racing | | | [homepage](https://goodyearfiaetrc.com/)
 | Game | FightNJokes | Mental Drink | | [steam](https://store.steampowered.com/app/1328400/FightNJokes/) / [shots](https://github.com/ocornut/imgui/issues/4451#issuecomment-1049744030)
 | Game | Final Fantasy VII Remake | SquareEnix | | [video](https://www.youtube.com/watch?time_continue=675&v=DliMpiemUy8) / [talk](https://news.yahoo.co.jp/articles/50a6994718d63d323f9efb6b90f55a39b21c6f9a)
 | Game | Final Fantasy VIII Remastered | SquareEnix | | [ref](https://www.jp.square-enix.com/ffviii/license.html)
@@ -144,7 +144,7 @@ Help us complete this list!
 | Game | God of War Ragnarök | Santa Monica Studio | | [shots](https://github.com/ocornut/imgui/issues/5886#issuecomment-1514971994)
 | Game | Good Company | Chasing Carrots | | [homepage](https://www.chasing-carrots.com/)
 | Game | Graceful Explosion Machine | Vertex Pop | | [steam](https://store.steampowered.com/app/575450/Graceful_Explosion_Machine) / [eshop](https://www.nintendo.com/games/detail/graceful-explosion-machine-switch) / [shot](https://github.com/ocornut/imgui/issues/973#issuecomment-297435445)
-| Game | Grand Theft Auto VI | Rockstar Games | | 
+| Game | Grand Theft Auto VI (GTA 6) | Rockstar Games | | [homepage](https://www.rockstargames.com/VI)
 | Game | Griftlands | Klei || [steam](https://store.steampowered.com/app/601840/Griftlands)
 | Game | GunHero | Olli-Samuli Lehmus | | [steam](http://store.steampowered.com/app/568840/GunHero/)
 | Game | Half Life 2 RTX | Orbifold Studios | |
@@ -231,7 +231,7 @@ Help us complete this list!
 | Game | Pool of Radiance: Ruins of.. (Remaster) | SNEG | | [blog](https://80.lv/articles/this-forgotten-classic-d-d-rpg-was-revived-without-source-code-or-tools)
 | Game | Portal with RTX | Lightspeed Studios / NVIDIA | | [homepage](https://www.nvidia.com/en-us/geforce/campaigns/play-portal-with-rtx/) / [shot](https://user-images.githubusercontent.com/278957/206586315-2f8a8f80-b468-4236-a510-453e6a63d77d.png)
 | Game | Portal: Revolution | Second Face Software | | [steam](https://store.steampowered.com/app/601360/Portal_Revolution)
-| Game | Prince of Persia: The Lost Crown | **Ubisoft** | |
+| Game | Prince of Persia: The Lost Crown | Ubisoft | | [homepage](https://www.ubisoft.com/en-gb/game/prince-of-persia/the-lost-crown)
 | Game | Project Zomboid | The Indie Stone | | [steam](https://store.steampowered.com/app/108600/Project_Zomboid/) / [video](https://www.youtube.com/watch?v=Qy8xQC1KKh4) / [blog](https://projectzomboid.com/blog/news/2024/02/leapdoid/)
 | Game | Puzzle Catcher | BlitWise Productions | | [homepage](https://www.puzzlecatcher.com)
 | Game | Quake (2021 remaster) | Bethesda | | [homepage](https://bethesda.net/en/game/quake)
@@ -330,7 +330,7 @@ Help us complete this list!
 | Game | WRC 7 | **Kylotonn** | 💛 | |
 | Game | WRC 8 | **Kylotonn** | 💛 | |
 | Game | WRC 9 | **Kylotonn** | 💛 | |
-| Game | WRC 10 FIA World Rally Championship | **Kylotonn** | 💛 | |
+| Game | WRC 10 FIA World Rally Championship | **Kylotonn** | 💛 | | [homepage](https://www.nacongaming.com/en/wrc-10)
 | Game | WRC Generations | Kylotonn | | 
 | Game | Yo-Kai Watch 4 | Level-5 | | [shot](https://user-images.githubusercontent.com/8225057/97118313-a24c8380-1709-11eb-812d-c0bff0a3bc17.png)
 | Game | Zombie Tsunami | **Mobigame** | 💛 | [appstore](https://itunes.apple.com/us/app/zombie-tsunami/id529652920?mt=8)
