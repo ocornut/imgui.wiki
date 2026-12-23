@@ -293,6 +293,9 @@ Main repository include examples for DirectX9, DirectX10, DirectX11, DirectX12, 
 ### Nintendo Switch (homebrew)
 - **libnx/libdeko3d**: https://github.com/mtheall/ftpd/tree/master/source/switch<br>https://github.com/scturtle/imgui_deko3d_example
 
+### Nintendo Wii/Gamecube (homebrew)
+- **imgui_impl_gx**: https://github.com/ocornut/imgui/pull/9597
+
 ### Nintendo Wii U (homebrew)
 - **wut/GX2**: https://github.com/GaryOderNichts/imgui
 
